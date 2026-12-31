@@ -34,23 +34,33 @@ summary small{font-weight:400;color:#5d7268;white-space:nowrap}
 .r{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
 .r input{width:5.2em}
 .id{color:#5d7268;font-size:.8rem}.ubah{background:#fff4d6}
-footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d5e6dc;padding:10px;display:flex;gap:8px;justify-content:center}
+footer{position:fixed;z-index:3;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d5e6dc;padding:10px;display:flex;gap:8px;justify-content:center}
 footer .utama{background:#1f6f54;color:#fff;flex:1;max-width:360px}
 textarea{width:100%;min-height:160px;font-family:monospace;font-size:1rem}
-table{width:100%;border-collapse:collapse;table-layout:fixed;margin:6px 0}
-th,td{border:1px solid #d5e6dc;padding:4px;vertical-align:top;text-align:left;overflow-wrap:anywhere}
-th{background:#e8f3ec;font-size:.8rem;text-align:center}
+table{width:max-content;border-collapse:separate;border-spacing:0;table-layout:fixed;margin:6px 0;--kol1:min(12em,44vw)}
+.geser-x{overflow-x:auto;max-width:100%}
+th,td{border:solid #d5e6dc;border-width:0 1px 1px 0;padding:3px;vertical-align:middle;text-align:left;background:#fff}
+thead th{border-top-width:1px}
+th:first-child,td:first-child{border-left-width:1px}
+th{background:#e8f3ec;font-size:.8rem;text-align:center;white-space:nowrap}
+.tema tr>*:first-child{position:sticky;left:0;z-index:1;width:var(--kol1);min-width:var(--kol1);max-width:var(--kol1);box-shadow:4px 0 6px -4px #17352a40}
 .tema th:first-child{text-align:left}
-.tema th:nth-child(2),.tema th:nth-child(3){width:3.9em}
-.tema th:nth-child(4){width:2.8em}
-.tema th{overflow-wrap:normal;padding:4px 1px}
+.tema th:nth-child(2),.tema th:nth-child(3){width:3.6em;min-width:3.6em}
+.tema th:nth-child(4){width:9em;min-width:9em}
 .tema td{font-size:.9rem}
-.tema tr.sub td:first-child{padding-left:14px;box-shadow:inset 4px 0 0 #b9d3c5}
+.tema .teks{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+.tema .id{display:none}
+.tema td.buka .teks{white-space:normal}
+.tema td.buka .id{display:block}
+.tema tr.sub td:first-child{padding-left:12px;box-shadow:inset 4px 0 0 #b9d3c5,4px 0 6px -4px #17352a40}
 .tema tbody tr:not(.sub) td:first-child{font-weight:700}
-.tema td input[type=number]{width:100%;min-width:0;padding:4px 2px;text-align:center;-moz-appearance:textfield;appearance:textfield}
+.tema td:last-child{white-space:nowrap}
+.tema td input[type=number]{width:3.6em;min-width:0;min-height:38px;padding:2px;text-align:center;-moz-appearance:textfield;appearance:textfield}
 .tema td input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
-.judul{min-height:0;font-family:inherit;font-size:1em;border:1px solid #b9d3c5;border-radius:8px;resize:vertical}
-.kecil{width:100%;min-height:40px;padding:2px;margin-bottom:4px}
+.judul{width:100%;min-height:38px;padding:4px 6px}
+.tema tr.perintah-k2 td{position:static;width:auto;min-width:0;max-width:none;box-shadow:none;white-space:normal}
+.lekat{position:sticky;left:4px;width:calc(100vw - 44px);max-width:700px}
+.kecil{width:2.7em;min-height:38px;padding:2px;margin-right:3px;vertical-align:middle}
 .isian{width:100%;text-align:left;color:#5d7268}
 .k2{background:#1f6f54;color:#fff;border-color:#1f6f54;font-weight:700;font-size:.85rem}
 .perintah-k2 textarea{min-height:12em;font-size:.85rem}
@@ -114,7 +124,7 @@ function k2(S,ref,v,tema,tombol){
     (tema?", lalu baris perintah berbentuk: "+ref+" + [dari-sampai] Judul. Tunggu persetujuan saya sebelum diterapkan ke K5.":".");
   document.querySelectorAll(".perintah-k2").forEach(e=>e.remove());
   const kotak=el("textarea",{readOnly:true,value:teks}),status=el("div",{textContent:"Menyalin…"});
-  const tr=el("tr",{className:"perintah-k2"},el("td",{colSpan:4},status,kotak,el("button",{textContent:"Tutup",onclick(){tr.remove()}})));
+  const tr=el("tr",{className:"perintah-k2"},el("td",{colSpan:4},el("div",{className:"lekat"},status,kotak,el("button",{textContent:"Tutup",onclick(){tr.remove()}}))));
   tombol.closest("tr").after(tr);
   const gagal=()=>{status.textContent="Salin teks di bawah, lalu tempel di chat Claude (Project Tadabbur).";kotak.select()};
   if(navigator.clipboard)navigator.clipboard.writeText(teks).then(()=>status.textContent="Tersalin. Tempel di chat Claude (Project Tadabbur) lalu kirim.",gagal);else gagal();
@@ -134,7 +144,7 @@ function tombolSimpan(S,obj,ambil){
 }
 function kartuBaru(S,list,b,sub){
   const tr=baris(sub,
-    sel(el("textarea",{className:"judul",rows:2,placeholder:"Judul persis dari mushaf",value:b.judul||"",oninput(){b.judul=this.value.replace(/\n/g," ");simpan()}})),
+    sel(el("input",{className:"judul",placeholder:"Judul persis dari mushaf",value:b.judul||"",oninput(){b.judul=this.value;simpan()}})),
     sel(angka(b,"dari","",S.ayat,"–")),sel(angka(b,"sampai","",S.ayat,"–")),
     sel(tombolSimpan(S,b,()=>b),tombolK2(S,"(baru)",()=>({judul:b.judul,dari:b.dari,sampai:b.sampai}),!sub),el("button",{className:"kecil",textContent:"✕",title:"Hapus",ariaLabel:"Hapus",onclick(){list.splice(list.indexOf(b),1);simpan();tr.remove()}})));
   tr.addEventListener("input",()=>tr.querySelector(".simpan").cat());
@@ -163,7 +173,9 @@ function gambar(S,d){
   for(const x of S.item){
     const u=draf[x.id]=draf[x.id]||{};
     const judul=el("div",{textContent:(u.judul||x.judul)+(x.ringkas&&!u.judul?" ~":"")});
+    judul.className="teks";judul.title=x.judul;
     const isi=sel(judul,el("div",{className:"id",textContent:x.id+(x.hlm?" · hlm "+x.hlm:"")}));
+    judul.addEventListener("click",()=>isi.classList.toggle("buka"));
     if(x.ringkas){const kotak=el("input",{value:u.judul||x.judul,hidden:true,style:"width:100%",oninput(){const v=this.value.trim();u.judul=v;u.ok=!v||v===x.judul;judul.textContent=v||x.judul;simpan()}});
       judul.onclick=()=>{kotak.hidden=!kotak.hidden;if(!kotak.hidden){u.ok=!u.judul||u.judul===x.judul;kotak.focus();simpan()}};isi.append(kotak)}
     const nilai=()=>({dari:u.dari??x.dari,sampai:u.sampai??x.sampai});
@@ -174,8 +186,8 @@ function gambar(S,d){
     if(!x.sub)badan.append(...daftarBaru(S,x.id,true));
   }
   badan.append(...daftarBaru(S,kode(S.s),false));
-  d.append(el("table",{className:"tema"},
-    el("thead",{},el("tr",{},...["Tema / Subtema","Dari","Sampai","Aksi"].map(t=>el("th",{textContent:t})))),badan),
+  d.append(el("div",{className:"geser-x"},el("table",{className:"tema"},
+    el("thead",{},el("tr",{},...["Tema / Subtema","Dari","Sampai","Aksi"].map(t=>el("th",{textContent:t})))),badan)),
     el("div",{className:"r",style:"padding-bottom:10px"},el("button",{className:"tautan",textContent:"+ Tema baru",onclick:()=>ketik(S,kode(S.s),d)})));
 }
 function lapor(d,teks,...tombol){d.info.textContent="";d.info.append(el("div",{className:"hasil"},el("div",{textContent:teks}),...tombol))}
