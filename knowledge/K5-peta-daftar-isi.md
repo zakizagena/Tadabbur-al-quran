@@ -401,7 +401,9 @@ Sumber tunggal rentang ayat per tema. Diperbarui lewat `scripts/peta_depag.py`; 
   - 017.18 [?] Beberapa kisah pengalaman Nabi Musa a.s. sebagai pelipur kesusahan hati Nabi Muhammad ﷺ {hlm 438}
 
 ## 018 Al Kahfi (110 ayat) · Juz 15-16
-- 018.01 [?] ANCAMAN TERHADAP KEPERCAYAAN BAHWA TUHAN PUNYA ANAK {hlm 443}
+- 018.01 [1-8] ANCAMAN TERHADAP KEPERCAYAAN BAHWA TUHAN PUNYA ANAK {hlm 443}
+  - 018.20 [1-5] Al Qur'an sebagai Peringatan dan Kabar Gembira serta Bantahan bahwa Allah Punya Anak
+  - 018.21 [6-8] Penghiburan bagi Nabi ﷺ dan Perhiasan Dunia sebagai Ujian
 - 018.02 [?] KISAH ASHHAABUL KAHFI {hlm 444}
 - 018.03 [?] PETUNJUK TENTANG DA'WAH {hlm 448}
   - 018.04 [?] Teguran kepada Nabi agar jangan mementingkan orang-orang terkemuka saja dalam berda'wah {hlm 448}
