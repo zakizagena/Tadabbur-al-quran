@@ -8,6 +8,7 @@ Perintah (satu per baris):
   024.02 ok               judul sudah cocok dengan mushaf
   024.01 + [11-26] Teks   tambah subtema di bawah 024.01
   024 + [1-10] Teks       tambah tema di surah 024
+  ^ + [1-5] Teks          tambah subtema di bawah tema yang baru saja ditambahkan
   024.03 hapus
 """
 import json, re, sys
@@ -68,13 +69,36 @@ def rentang(teks):
     d, _, k = r.partition("-")
     return (int(d) if d.isdigit() else None), (int(k) if k.isdigit() else None)
 
+def rapikan(lines):
+    """Urutkan saudara menurut ayat awal, hanya bila semuanya sudah punya ayat awal."""
+    awal = lambda l: int(m[1]) if (m := re.search(r"\[(\d+)-", l)) else None
+    def urut(grup):
+        kunci = [awal(g[0]) for g in grup]
+        return sorted(grup, key=lambda g: awal(g[0])) if None not in kunci else grup
+    out, i = [], 0
+    while i < len(lines):
+        if not lines[i].lstrip().startswith("- "):
+            out.append(lines[i]); i += 1; continue
+        grup = []
+        while i < len(lines) and lines[i].lstrip().startswith("- "):
+            if lines[i].startswith("  ") and grup: grup[-1].append(lines[i])
+            else: grup.append([lines[i]])
+            i += 1
+        for g in urut(grup):
+            out.append(g[0]); out += [x for s in urut([[c] for c in g[1:]]) for x in s]
+    return out
+
 def terap(lines, perintah):
+    terakhir = None
     for p in (q.strip() for q in perintah.splitlines()):
         if not p or p.startswith("#"): continue
         items, nama, _ = parse(lines)
         byid = {x["id"]: x for x in items}
-        if m := re.fullmatch(r"(\d{3}(?:\.\d{2})?) \+ \[([^\]]*)\] (.+)", p):
+        if m := re.fullmatch(r"(\^|\d{3}(?:\.\d{2})?) \+ \[([^\]]*)\] (.+)", p):
             ref, (d, k) = m[1], rentang(m[2])
+            if ref == "^":
+                if not terakhir: raise ValueError(f"'^' tanpa tema baru sebelumnya: {p}")
+                ref = terakhir
             s = int(ref[:3])
             urut = max([int(x["id"][4:]) for x in items if x["s"] == s], default=0) + 1
             if "." in ref:
@@ -85,6 +109,7 @@ def terap(lines, perintah):
                 while i < len(lines) and lines[i].lstrip().startswith("- "): i += 1
             lines.insert(i, baris(dict(sub="." in ref, id=f"{s:03d}.{urut:02d}", judul=m[3].strip(),
                                        ringkas=False, hlm="", dari=d, sampai=k)))
+            if "." not in ref: terakhir = f"{s:03d}.{urut:02d}"
             continue
         m = re.fullmatch(r"(\d{3}\.\d{2}) (= .+|judul = .+|ok|hapus)", p)
         if not m or m[1] not in byid: raise ValueError(f"perintah tidak dikenali: {p}")
@@ -94,7 +119,7 @@ def terap(lines, perintah):
         elif a.startswith("judul = "): x["judul"], x["ringkas"] = a[8:].strip(), False
         else: x["dari"], x["sampai"] = rentang(a[2:])
         lines[x["baris"]] = baris(x)
-    return lines
+    return rapikan(lines)
 
 def main():
     lines = MD.read_text(encoding="utf-8").splitlines()
