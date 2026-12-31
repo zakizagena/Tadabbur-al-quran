@@ -90,7 +90,7 @@ Jalankan **satu Sesi B pada satu waktu**, atau pastikan data sebelumnya sudah te
 
 ## 8. Perubahan dari prompt ChatGPT lama
 - Prompt 01 dan 02 digabung: 02 (tema + subtema) sudah mencakup 01.
-- Aturan pecah tema: batas 7–10 ayat yang dulu kosong kini diatur (tidak dipecah bila ≤10).
+- Aturan pecah tema: ukurannya baris mushaf Utsmani Madinah 15 baris (tidak dipecah bila ≤5 baris; bagian maksimal 5 baris, keutuhan makna didahulukan).
 - Prompt web lama meminta "Penutup Tadabbur" dan rangkaian cue Arab yang tidak dihasilkan prompt tadabbur. Keduanya kini bagian dari P2.
 - Spesifikasi web 05a dipakai sebagai dasar, ditambah mode gelap dan mode uji hafalan dari 05.
 - Banyak daftar kitab tidak lagi "diklaim dipakai": hanya yang benar-benar dibaca yang dicantumkan.

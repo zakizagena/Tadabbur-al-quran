@@ -128,7 +128,7 @@ function k2(S,ref,v,tema,tombol){
   if(!v.judul||!a||!b||a<1||b<a||b>S.ayat)return alert("Isi dulu judul dan kolom Dari–Sampai (1–"+S.ayat+") pada baris ini.");
   const teks="Jalankan P1 (standar K2. Standar Peta Tema) hanya untuk satu bagian:\n"+
     "Surah "+S.nama.split(" (")[0]+"\n"+(tema?"Tema ":"Subtema ")+ref+": "+v.judul+"\nRentang: ayat "+a+"–"+b+" ("+(b-a+1)+" ayat)\n\n"+
-    "Susun sub tema di dalam rentang ini saja sesuai K2, menyambung tanpa celah, semuanya bertanda \"pecahan\". Saya setuju tanpa lampiran mushaf. Bila 10 ayat atau kurang, jangan dipecah. "+
+    "Susun sub tema di dalam rentang ini saja sesuai K2, menyambung tanpa celah, semuanya bertanda \"pecahan\". Saya setuju tanpa lampiran mushaf. Ukuran pecahan dihitung dari baris mushaf Utsmani Madinah 15 baris: 5 baris atau kurang jangan dipecah; lebih dari itu pecah maksimal 5 baris per bagian, dengan keutuhan makna didahulukan. "+
     "Jangan ubah judul dan rentang di atas, dan jangan simpan NNN.json dulu. Tampilkan blok tematiknya"+
     (tema?", lalu baris perintah berbentuk: "+ref+" + [dari-sampai] Judul. Tunggu persetujuan saya sebelum diterapkan ke K5.":".");
   document.querySelectorAll(".perintah-k2").forEach(e=>e.remove());

@@ -8,9 +8,14 @@
 - Jangan tampilkan nama berkas, nomor halaman, header/footer.
 
 ## Pecahan untuk hafalan
-- Subtema (atau tema tanpa subtema) sepanjang ≤10 ayat tidak dipecah.
-- Lebih dari 10 ayat dipecah menjadi bagian kira-kira 4–10 ayat.
-- Potong pada pergantian topik, khithab, adegan kisah, atau alur argumen, dengan memperhatikan waqaf tamm/kafi. Jangan memotong kalimat yang masih terkait lafazh atau makna, walau bagiannya jadi lebih panjang.
+- Ukuran pecahan dihitung dari **baris mushaf Utsmani Madinah 15 baris** (acuan hafalan), bukan jumlah ayat.
+- Hitung dengan `python3 scripts/baris.py <s> <awal> <akhir>`. Hasilnya perkiraan (tandai "±"); kasus yang mendekati 5 baris dicek di mushaf.
+- Subtema (atau tema tanpa subtema) sepanjang ≤5 baris tidak dipecah.
+- Lebih dari 5 baris dipecah menjadi bagian maksimal 5 baris (idealnya 3–5), selalu pada batas ayat.
+- Potong pada pergantian topik, khithab, adegan kisah, atau alur argumen, dengan memperhatikan waqaf tamm/kafi.
+- Keutuhan makna didahulukan daripada batas 5 baris. Jangan memotong ayat, atau kalimat yang masih terkait lafazh atau makna.
+- Bagian yang terpaksa lebih dari 5 baris diberi alasan di "Perlu dicek".
+- Berlaku untuk peta baru. Rentang yang sudah ada di peta tidak diubah.
 - Judul pecahan: Title Case (kata hubung dan depan huruf kecil), bahasa baku, bergaya Kemenag.
 - Nomor sub `x.y` berurutan dalam tema x. Setiap tema punya minimal satu sub.
 
