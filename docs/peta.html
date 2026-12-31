@@ -73,6 +73,9 @@ th{background:#e8f3ec;font-size:.8rem;text-align:center;white-space:nowrap}
 .tema tr.induk .teks{line-height:32px}
 .tema tr.induk td.buka .teks{line-height:1.4}
 .salin-k2{display:block;margin:4px 0 4px auto;min-width:3em;font-size:1.2rem}
+.k2-surah{width:100%;min-height:40px;margin:4px 0;font-size:.95rem}
+div.perintah-k2{margin:6px 0}
+div.perintah-k2 textarea{width:100%;box-sizing:border-box}
 </style>
 </head>
 <body>
@@ -120,6 +123,7 @@ const kode=s=>String(s).padStart(3,"0");
 const urut=l=>l.every(a=>+a.dari)?[...l].sort((a,b)=>a.dari-b.dari):[...l];
 const sel=(...c)=>el("td",{},...c);
 const baris=(sub,...td)=>el("tr",{className:sub?"sub":""},...td);
+const UKURAN="Ukuran pecahan dihitung dari baris mushaf Utsmani Madinah 15 baris: 5 baris atau kurang jangan dipecah; lebih dari itu pecah maksimal 5 baris per bagian, dengan keutuhan makna didahulukan. ";
 function tombolK2(S,ref,ambil,tema){
   return el("button",{className:"kecil k2",textContent:"K2",title:"Susun sub tema (standar K2)",ariaLabel:"Susun sub tema dengan standar K2",onclick(){k2(S,ref,ambil(),tema,this)}});
 }
@@ -128,19 +132,44 @@ function k2(S,ref,v,tema,tombol){
   if(!v.judul||!a||!b||a<1||b<a||b>S.ayat)return alert("Isi dulu judul dan kolom Dari–Sampai (1–"+S.ayat+") pada baris ini.");
   const teks="Jalankan P1 (standar K2. Standar Peta Tema) hanya untuk satu bagian:\n"+
     "Surah "+S.nama.split(" (")[0]+"\n"+(tema?"Tema ":"Subtema ")+ref+": "+v.judul+"\nRentang: ayat "+a+"–"+b+" ("+(b-a+1)+" ayat)\n\n"+
-    "Susun sub tema di dalam rentang ini saja sesuai K2, menyambung tanpa celah, semuanya bertanda \"pecahan\". Saya setuju tanpa lampiran mushaf. Ukuran pecahan dihitung dari baris mushaf Utsmani Madinah 15 baris: 5 baris atau kurang jangan dipecah; lebih dari itu pecah maksimal 5 baris per bagian, dengan keutuhan makna didahulukan. "+
+    "Susun sub tema di dalam rentang ini saja sesuai K2, menyambung tanpa celah, semuanya bertanda \"pecahan\". Saya setuju tanpa lampiran mushaf. "+UKURAN+""+
     "Jangan ubah judul dan rentang di atas, dan jangan simpan NNN.json dulu. Tampilkan blok tematiknya"+
     (tema?", lalu baris perintah berbentuk: "+ref+" + [dari-sampai] Judul. Tunggu persetujuan saya sebelum diterapkan ke K5.":".");
   document.querySelectorAll(".perintah-k2").forEach(e=>e.remove());
+  const tr=el("tr",{className:"perintah-k2"});
+  tr.append(el("td",{colSpan:4},kotakPerintah(teks,"lekat",()=>tr.remove())));
+  tombol.closest("tr").after(tr);tr.querySelector(".salin-k2").click();
+}
+function kotakPerintah(teks,kelas,tutup){
   const kotak=el("textarea",{readOnly:true,value:teks}),status=el("div",{textContent:"Menyalin…"});
-  const tr=el("tr",{className:"perintah-k2"},el("td",{colSpan:4},el("div",{className:"lekat"},status,kotak,el("button",{textContent:"Tutup",onclick(){tr.remove()}}))));
-  tombol.closest("tr").after(tr);
   const ikon=el("button",{className:"salin-k2",textContent:"📋",title:"Salin",ariaLabel:"Salin perintah"});
   const berhasil=()=>{status.textContent="Tersalin. Tempel di chat Claude (Project Tadabbur) lalu kirim.";ikon.textContent="✅";setTimeout(()=>ikon.textContent="📋",2000)};
   const gagal=()=>{status.textContent="Salin teks di bawah, lalu tempel di chat Claude (Project Tadabbur).";kotak.focus();kotak.select();
     let ok=false;try{ok=document.execCommand("copy")}catch(e){}if(ok)berhasil()};
-  const salin=()=>navigator.clipboard?navigator.clipboard.writeText(teks).then(berhasil,gagal):gagal();
-  ikon.onclick=salin;kotak.before(ikon);salin();
+  ikon.onclick=()=>navigator.clipboard?navigator.clipboard.writeText(teks).then(berhasil,gagal):gagal();
+  return el("div",{className:kelas},status,ikon,kotak,el("button",{textContent:"Tutup",onclick:tutup}));
+}
+/* satu perintah untuk semua baris satu surah yang rentangnya sudah lengkap */
+function k2Surah(S,d,tombol){
+  const baris=[];let jumlah=0,induk=null;
+  for(const tr of d.querySelectorAll("tr[data-baris]")){
+    const {obj,asal,isSub}=tr.baris,judul=obj.judul||asal.judul;
+    const a=+(obj.dari??asal.dari??(obj.sampai?obj.usul:0)),b=+(obj.sampai??asal.sampai);
+    const lengkap=judul&&a>=1&&b>=a&&b<=S.ayat,ref=tr.kunci??"(baru)";
+    if(!isSub)induk={ref,judul,ditulis:false};
+    if(!lengkap)continue;
+    if(isSub&&induk&&!induk.ditulis){baris.push("Tema "+induk.ref+": "+(induk.judul||"")+" (rentang belum diisi)");induk.ditulis=true}
+    baris.push((isSub?"  Subtema ":"Tema ")+ref+" [ayat "+a+"–"+b+"]: "+judul);jumlah++;
+    if(!isSub)induk.ditulis=true;
+  }
+  d.querySelectorAll(".perintah-k2").forEach(e=>e.remove());
+  if(!jumlah)return alert("Belum ada baris di surah ini yang Dari–Sampai-nya lengkap.");
+  const teks="Jalankan P1 (standar K2. Standar Peta Tema) untuk semua bagian berikut:\nSurah "+S.nama.split(" (")[0]+"\n\n"+baris.join("\n")+
+    "\n\nSusun sub tema sesuai K2, hanya di dalam rentang yang tercantum, menyambung tanpa celah, semuanya bertanda \"pecahan\". Saya setuju tanpa lampiran mushaf. "+UKURAN+
+    "Tema yang subtemanya tercantum di bawahnya: pecah pada tingkat subtema saja. Jangan ubah judul dan rentang di atas, dan jangan simpan NNN.json dulu. "+
+    "Tampilkan blok tematiknya, lalu baris perintah \"ID tema + [dari-sampai] Judul\" hanya untuk tema yang belum punya subtema. Tunggu persetujuan saya sebelum diterapkan ke K5.";
+  const kotak=kotakPerintah(teks,"perintah-k2",()=>kotak.remove());
+  tombol.after(kotak);kotak.querySelector(".salin-k2").click();
 }
 function tombolSimpan(S,obj,ambil){
   const btn=el("button",{className:"kecil simpan"});
@@ -227,7 +256,7 @@ function pilih(teks,label,accept,kelas,jalankan){
 function gambar(S,d){
   while(d.children.length>1)d.lastChild.remove();
   const info=el("div",{className:"info"});d.info=info;
-  d.append(info);
+  d.append(el("button",{className:"k2 k2-surah",textContent:"K2 seluruh surah",onclick(){k2Surah(S,d,this)}}),info);
   const badan=el("tbody");
   for(const x of S.item){
     const u=draf[x.id]=draf[x.id]||{};
