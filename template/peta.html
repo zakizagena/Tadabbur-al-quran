@@ -119,11 +119,25 @@ function k2(S,ref,v,tema,tombol){
   const gagal=()=>{status.textContent="Salin teks di bawah, lalu tempel di chat Claude (Project Tadabbur).";kotak.select()};
   if(navigator.clipboard)navigator.clipboard.writeText(teks).then(()=>status.textContent="Tersalin. Tempel di chat Claude (Project Tadabbur) lalu kirim.",gagal);else gagal();
 }
+function tombolSimpan(S,obj,ambil){
+  const btn=el("button",{className:"kecil simpan"});
+  const kunci=()=>{const v=ambil();return (v.dari??"")+"-"+(v.sampai??"")};
+  const cat=()=>{const sudah=obj.cek===kunci();btn.textContent=sudah?"✅":"💾";btn.title=btn.ariaLabel=sudah?"Tersimpan":"Simpan rentang ayat"};
+  btn.onclick=()=>{
+    const v=ambil(),a=+v.dari,b=+v.sampai;
+    if(!a||!b||a<1||b<a||b>S.ayat)return alert("Rentang belum benar. Isi Dari dan Sampai (1–"+S.ayat+").");
+    obj.cek=kunci();simpan();
+    let ada=false;try{ada=!!JSON.parse(localStorage.getItem(KUNCI))}catch(e){}
+    if(!ada)return alert("Browser tidak mengizinkan penyimpanan. Tekan Salin perubahan sebelum menutup halaman.");
+    cat()};
+  btn.cat=cat;cat();return btn;
+}
 function kartuBaru(S,list,b,sub){
   const tr=baris(sub,
     sel(el("textarea",{className:"judul",rows:2,placeholder:"Judul persis dari mushaf",value:b.judul||"",oninput(){b.judul=this.value.replace(/\n/g," ");simpan()}})),
     sel(angka(b,"dari","",S.ayat,"–")),sel(angka(b,"sampai","",S.ayat,"–")),
-    sel(tombolK2(S,"(baru)",()=>({judul:b.judul,dari:b.dari,sampai:b.sampai}),!sub),el("button",{className:"kecil",textContent:"✕",title:"Hapus",ariaLabel:"Hapus",onclick(){list.splice(list.indexOf(b),1);simpan();tr.remove()}})));
+    sel(tombolSimpan(S,b,()=>b),tombolK2(S,"(baru)",()=>({judul:b.judul,dari:b.dari,sampai:b.sampai}),!sub),el("button",{className:"kecil",textContent:"✕",title:"Hapus",ariaLabel:"Hapus",onclick(){list.splice(list.indexOf(b),1);simpan();tr.remove()}})));
+  tr.addEventListener("input",()=>tr.querySelector(".simpan").cat());
   return tr;
 }
 function daftarBaru(S,ref,sub){
@@ -152,14 +166,16 @@ function gambar(S,d){
     const isi=sel(judul,el("div",{className:"id",textContent:x.id+(x.hlm?" · hlm "+x.hlm:"")}));
     if(x.ringkas){const kotak=el("input",{value:u.judul||x.judul,hidden:true,style:"width:100%",oninput(){const v=this.value.trim();u.judul=v;u.ok=!v||v===x.judul;judul.textContent=v||x.judul;simpan()}});
       judul.onclick=()=>{kotak.hidden=!kotak.hidden;if(!kotak.hidden){u.ok=!u.judul||u.judul===x.judul;kotak.focus();simpan()}};isi.append(kotak)}
-    const tambah=sel(tombolK2(S,x.id,()=>({judul:u.judul||x.judul,dari:u.dari??x.dari,sampai:u.sampai??x.sampai}),!x.sub));
+    const nilai=()=>({dari:u.dari??x.dari,sampai:u.sampai??x.sampai});
+    const tambah=sel(tombolSimpan(S,u,nilai),tombolK2(S,x.id,()=>({judul:u.judul||x.judul,dari:u.dari??x.dari,sampai:u.sampai??x.sampai}),!x.sub));
     if(!x.sub)tambah.append(el("button",{className:"kecil",textContent:"＋",title:"Ketik subtema",ariaLabel:"Ketik subtema untuk "+x.judul,onclick:()=>ketik(S,x.id,d)}));
-    badan.append(baris(x.sub,isi,sel(angka(u,"dari",x.dari,S.ayat,"–")),sel(angka(u,"sampai",x.sampai,S.ayat,"–")),tambah));
+    const tr=baris(x.sub,isi,sel(angka(u,"dari",x.dari,S.ayat,"–")),sel(angka(u,"sampai",x.sampai,S.ayat,"–")),tambah);
+    tr.addEventListener("input",()=>tr.querySelector(".simpan").cat());badan.append(tr);
     if(!x.sub)badan.append(...daftarBaru(S,x.id,true));
   }
   badan.append(...daftarBaru(S,kode(S.s),false));
   d.append(el("table",{className:"tema"},
-    el("thead",{},el("tr",{},...["Tema / Subtema","Dari","Sampai","Sub"].map(t=>el("th",{textContent:t})))),badan),
+    el("thead",{},el("tr",{},...["Tema / Subtema","Dari","Sampai","Aksi"].map(t=>el("th",{textContent:t})))),badan),
     el("div",{className:"r",style:"padding-bottom:10px"},el("button",{className:"tautan",textContent:"+ Tema baru",onclick:()=>ketik(S,kode(S.s),d)})));
 }
 function lapor(d,teks,...tombol){d.info.textContent="";d.info.append(el("div",{className:"hasil"},el("div",{textContent:teks}),...tombol))}
