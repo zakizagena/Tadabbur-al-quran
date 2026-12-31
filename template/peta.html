@@ -26,8 +26,8 @@ header{display:flex;gap:10px;align-items:flex-start;justify-content:space-betwee
 .alat{position:sticky;top:0;background:#fbf8ef;padding:8px 12px;display:flex;gap:8px;z-index:2;border-bottom:1px solid #d5e6dc}
 input,select,button{font:inherit;min-height:44px;border:1px solid #b9d3c5;border-radius:10px;padding:6px 10px;background:#fff;color:inherit}
 button{cursor:pointer}
-main{max-width:760px;margin:auto;padding:12px}
-details{background:#fff;border:1px solid #d5e6dc;border-radius:12px;margin-bottom:8px;padding:0 12px}
+main{max-width:760px;margin:auto;padding:8px}
+details{background:#fff;border:1px solid #d5e6dc;border-radius:12px;margin-bottom:8px;padding:0 6px}
 summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:700;cursor:pointer}
 summary small{font-weight:400;color:#5d7268;white-space:nowrap}
 .i{border-top:1px solid #e6efe9;padding:10px 0}.sub{padding-left:16px;border-left:3px solid #b9d3c5}
@@ -37,6 +37,21 @@ summary small{font-weight:400;color:#5d7268;white-space:nowrap}
 footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d5e6dc;padding:10px;display:flex;gap:8px;justify-content:center}
 footer .utama{background:#1f6f54;color:#fff;flex:1;max-width:360px}
 textarea{width:100%;min-height:160px;font-family:monospace;font-size:1rem}
+table{width:100%;border-collapse:collapse;table-layout:fixed;margin:6px 0}
+th,td{border:1px solid #d5e6dc;padding:4px;vertical-align:top;text-align:left;overflow-wrap:anywhere}
+th{background:#e8f3ec;font-size:.8rem;text-align:center}
+.tema th:first-child{text-align:left}
+.tema th:nth-child(2),.tema th:nth-child(3){width:3.9em}
+.tema th:nth-child(4){width:2.8em}
+.tema th{overflow-wrap:normal;padding:4px 1px}
+.tema td{font-size:.9rem}
+.tema tr.sub td:first-child{padding-left:14px;box-shadow:inset 4px 0 0 #b9d3c5}
+.tema tbody tr:not(.sub) td:first-child{font-weight:700}
+.tema td input[type=number]{width:100%;min-width:0;padding:4px 2px;text-align:center;-moz-appearance:textfield;appearance:textfield}
+.tema td input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.judul{min-height:0;font-family:inherit;font-size:1em;border:1px solid #b9d3c5;border-radius:8px;resize:vertical}
+.kecil{width:100%;min-height:40px;padding:2px;margin-bottom:4px}
+.isian{width:100%;text-align:left;color:#5d7268}
 </style>
 </head>
 <body>
@@ -82,47 +97,55 @@ function angka(obj,kunci,nilai,maks,ph){
 }
 const kode=s=>String(s).padStart(3,"0");
 const urut=l=>l.every(a=>+a.dari)?[...l].sort((a,b)=>a.dari-b.dari):[...l];
+const sel=(...c)=>el("td",{},...c);
+const baris=(sub,...td)=>el("tr",{className:sub?"sub":""},...td);
 function kartuBaru(S,list,b,sub){
-  const wadah=el("div",{className:"i"+(sub?" sub":"")},
-    el("input",{placeholder:"Judul persis dari mushaf",value:b.judul||"",style:"width:100%",oninput(){b.judul=this.value;simpan()}}),
-    el("div",{className:"r"},angka(b,"dari","",S.ayat,"dari"),angka(b,"sampai","",S.ayat,"sampai"),
-      el("button",{textContent:"Hapus",onclick(){list.splice(list.indexOf(b),1);simpan();wadah.remove()}})));
-  return wadah;
+  const tr=baris(sub,
+    sel(el("textarea",{className:"judul",rows:2,placeholder:"Judul persis dari mushaf",value:b.judul||"",oninput(){b.judul=this.value.replace(/\n/g," ");simpan()}})),
+    sel(angka(b,"dari","",S.ayat,"–")),sel(angka(b,"sampai","",S.ayat,"–")),
+    sel(el("button",{className:"kecil",textContent:"✕",title:"Hapus",ariaLabel:"Hapus",onclick(){list.splice(list.indexOf(b),1);simpan();tr.remove()}})));
+  return tr;
 }
 function daftarBaru(S,ref,sub){
-  const list=draf["+"+ref]=draf["+"+ref]||[],w=el("div");
+  const list=draf["+"+ref]=draf["+"+ref]||[],w=[];
   for(const b of urut(list)){
-    w.append(kartuBaru(S,list,b,sub));
-    for(const a of urut(b.anak||[]))w.append(kartuBaru(S,b.anak,a,true));
+    w.push(kartuBaru(S,list,b,sub));
+    for(const a of urut(b.anak||[]))w.push(kartuBaru(S,b.anak,a,true));
   }
   return w;
 }
 function ketik(S,ref,d){const l=draf["+"+ref]=draf["+"+ref]||[];l.push({});simpan();gambar(S,d)}
-/* satu tombol pilih berkas */
-function pilih(teks,kecil,accept,multiple,kelas,jalankan){
-  const f=el("input",{type:"file",accept,multiple,hidden:true,onchange(){const files=[...this.files];this.value="";if(files.length)jalankan(files)}});
-  const b=el("button",{className:kelas,onclick:()=>f.click()},el("span",{textContent:teks}));
-  if(kecil)b.append(el("small",{textContent:kecil}));
+/* kolom unggah berkas */
+function pilih(teks,label,accept,kelas,jalankan){
+  const f=el("input",{type:"file",accept,multiple:true,hidden:true,onchange(){const files=[...this.files];this.value="";if(files.length)jalankan(files)}});
+  const b=el("button",{className:kelas,textContent:teks,title:label,ariaLabel:label,onclick:()=>f.click()});
   return el("span",{style:"display:contents"},b,f);
 }
 function gambar(S,d){
   while(d.children.length>1)d.lastChild.remove();
   const info=el("div",{className:"info"});d.info=info;
-  d.append(el("div",{className:"aksi"},
-    pilih("📝 Unggah .md","susun tema & subtema",".md,.txt,.json,text/markdown,text/plain,application/json",true,"tombol",f=>unggahMd(S,d,f)),
-    pilih("📄 PDF / foto","boleh beberapa bagian","application/pdf,image/*",true,"tombol",f=>bacaPdf(S,d,f))),info);
+  d.append(el("table",{className:"berkas"},
+    el("thead",{},el("tr",{},el("th",{textContent:"Unggah .md"}),el("th",{textContent:"PDF / foto"}))),
+    el("tbody",{},el("tr",{},
+      sel(pilih("Pilih berkas…","Unggah .md hasil prompting","." +"md,.txt,.json,text/markdown,text/plain,application/json","isian",f=>unggahMd(S,d,f))),
+      sel(pilih("Pilih berkas…","Unggah PDF atau foto, boleh beberapa bagian","application/pdf,image/*","isian",f=>bacaPdf(S,d,f)))))),info);
+  const badan=el("tbody");
   for(const x of S.item){
     const u=draf[x.id]=draf[x.id]||{};
     const judul=el("div",{textContent:(u.judul||x.judul)+(x.ringkas&&!u.judul?" ~":"")});
-    const r=el("div",{className:"r"},angka(u,"dari",x.dari,S.ayat,"dari"),angka(u,"sampai",x.sampai,S.ayat,"sampai"));
+    const isi=sel(judul,el("div",{className:"id",textContent:x.id+(x.hlm?" · hlm "+x.hlm:"")}));
     if(x.ringkas){const kotak=el("input",{value:u.judul||x.judul,hidden:true,style:"width:100%",oninput(){const v=this.value.trim();u.judul=v;u.ok=!v||v===x.judul;judul.textContent=v||x.judul;simpan()}});
-      r.append(el("button",{textContent:"Ubah judul",onclick(){kotak.hidden=!kotak.hidden;if(!kotak.hidden){u.ok=!u.judul||u.judul===x.judul;kotak.focus();simpan()}}}),kotak)}
-    if(!x.sub)r.append(pilih("+ Subtema (.md)","","*/*",true,"utama2",f=>unggahMd(S,d,f,x)),
-      el("button",{className:"tautan",textContent:"ketik manual",onclick:()=>ketik(S,x.id,d)}));
-    d.append(el("div",{className:"i"+(x.sub?" sub":"")},el("div",{className:"id",textContent:x.id+(x.hlm?" · hlm "+x.hlm:"")}),judul,r));
-    if(!x.sub)d.append(daftarBaru(S,x.id,true));
+      judul.onclick=()=>{kotak.hidden=!kotak.hidden;if(!kotak.hidden){u.ok=!u.judul||u.judul===x.judul;kotak.focus();simpan()}};isi.append(kotak)}
+    const tambah=sel();
+    if(!x.sub)tambah.append(pilih("📄","Unggah subtema (.md) untuk "+x.judul,"*/*","kecil",f=>unggahMd(S,d,f,x)),
+      el("button",{className:"kecil",textContent:"＋",title:"Ketik subtema",ariaLabel:"Ketik subtema untuk "+x.judul,onclick:()=>ketik(S,x.id,d)}));
+    badan.append(baris(x.sub,isi,sel(angka(u,"dari",x.dari,S.ayat,"–")),sel(angka(u,"sampai",x.sampai,S.ayat,"–")),tambah));
+    if(!x.sub)badan.append(...daftarBaru(S,x.id,true));
   }
-  d.append(daftarBaru(S,kode(S.s),false),el("div",{className:"r",style:"padding-bottom:10px"},el("button",{className:"tautan",textContent:"+ Tema (ketik manual)",onclick:()=>ketik(S,kode(S.s),d)})));
+  badan.append(...daftarBaru(S,kode(S.s),false));
+  d.append(el("table",{className:"tema"},
+    el("thead",{},el("tr",{},...["Tema / Subtema","Dari","Sampai","Sub"].map(t=>el("th",{textContent:t})))),badan),
+    el("div",{className:"r",style:"padding-bottom:10px"},el("button",{className:"tautan",textContent:"+ Tema baru",onclick:()=>ketik(S,kode(S.s),d)})));
 }
 function lapor(d,teks,...tombol){d.info.textContent="";d.info.append(el("div",{className:"hasil"},el("div",{textContent:teks}),...tombol))}
 
