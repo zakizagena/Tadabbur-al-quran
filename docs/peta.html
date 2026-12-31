@@ -68,6 +68,10 @@ th{background:#e8f3ec;font-size:.8rem;text-align:center;white-space:nowrap}
 .tema tr:has(.simpan.sudah) input[type=number]{background:#1f6f54;border-color:#1f6f54;color:#fff;font-weight:700}
 .tema td input.usul{color:#8a9b93;font-style:italic;border-style:dashed}
 .tema td input.beda{border:2px solid #c0392b!important}
+.panah{float:left;min-height:32px;min-width:2.8em;padding:0 4px;margin-right:6px;border:0;border-radius:8px;background:#e8f3ec;color:#1f6f54;font-weight:700;font-size:.8rem}
+.tema tr.induk td{background:#f1f8f4}
+.tema tr.induk .teks{line-height:32px}
+.tema tr.induk td.buka .teks{line-height:1.4}
 </style>
 </head>
 <body>
@@ -173,6 +177,25 @@ function pasang(S,d,tr,obj,asal,isSub){
   tr.querySelector(".simpan").addEventListener("click",()=>usulkan(S,d));
   return tr;
 }
+/* tema utama bisa dilipat; bawaannya tertutup */
+function lipat(d,badan){
+  d.buka=d.buka||new Set();
+  let induk=null;const grup=[];
+  for(const tr of badan.children){
+    if(tr.classList.contains("sub")){if(induk)induk.anak.push(tr)}
+    else grup.push(induk={tr,anak:[]});
+  }
+  for(const {tr,anak} of grup){
+    if(!anak.length)continue;
+    const kunci=tr.kunci??tr.obj,td=tr.firstChild;tr.classList.add("induk");
+    const btn=el("button",{className:"panah"});
+    const atur=()=>{const b=d.buka.has(kunci);btn.textContent=(b?"▾ ":"▸ ")+anak.length;btn.ariaExpanded=b;btn.ariaLabel=(b?"Tutup ":"Buka ")+anak.length+" subtema";td.classList.toggle("buka",b);for(const a of anak)a.hidden=!b};
+    const balik=()=>{d.buka.has(kunci)?d.buka.delete(kunci):d.buka.add(kunci);atur()};
+    btn.onclick=balik;td.prepend(btn);
+    const t=td.querySelector(".teks");if(t)t.onclick=balik;
+    atur();
+  }
+}
 function kartuBaru(S,list,b,sub){
   const tr=baris(sub,
     sel(el("input",{className:"judul",placeholder:"Judul persis dari mushaf",value:b.judul||"",oninput(){b.judul=this.value;simpan()}})),
@@ -189,7 +212,7 @@ function daftarBaru(S,ref,sub){
   }
   return w;
 }
-function ketik(S,ref,d){const l=draf["+"+ref]=draf["+"+ref]||[];l.push({});simpan();gambar(S,d)}
+function ketik(S,ref,d){(d.buka=d.buka||new Set()).add(ref);const l=draf["+"+ref]=draf["+"+ref]||[];l.push({});simpan();gambar(S,d)}
 /* kolom unggah berkas */
 function pilih(teks,label,accept,kelas,jalankan){
   const f=el("input",{type:"file",accept,multiple:true,hidden:true,onchange(){const files=[...this.files];this.value="";if(files.length)jalankan(files)}});
@@ -206,14 +229,14 @@ function gambar(S,d){
     const judul=el("div",{textContent:(u.judul||x.judul)+(x.ringkas&&!u.judul?" ~":"")});
     judul.className="teks";judul.title=x.judul;
     const isi=sel(judul,el("div",{className:"id",textContent:x.id+(x.hlm?" · hlm "+x.hlm:"")}));
-    judul.addEventListener("click",()=>isi.classList.toggle("buka"));
+    judul.onclick=()=>isi.classList.toggle("buka");
     if(x.ringkas){const kotak=el("input",{value:u.judul||x.judul,hidden:true,style:"width:100%",oninput(){const v=this.value.trim();u.judul=v;u.ok=!v||v===x.judul;judul.textContent=v||x.judul;simpan()}});
       judul.onclick=()=>{kotak.hidden=!kotak.hidden;if(!kotak.hidden){u.ok=!u.judul||u.judul===x.judul;kotak.focus();simpan()}};isi.append(kotak)}
     const nilai=()=>({dari:u.dari??x.dari??u.usul,sampai:u.sampai??x.sampai});
     const tambah=sel(tombolSimpan(S,u,nilai),tombolK2(S,x.id,()=>({judul:u.judul||x.judul,dari:u.dari??x.dari??u.usul,sampai:u.sampai??x.sampai}),!x.sub));
     if(!x.sub)tambah.append(el("button",{className:"kecil",textContent:"＋",title:"Ketik subtema",ariaLabel:"Ketik subtema untuk "+x.judul,onclick:()=>ketik(S,x.id,d)}));
     const tr=baris(x.sub,isi,sel(angka(u,"dari",x.dari,S.ayat,"–")),sel(angka(u,"sampai",x.sampai,S.ayat,"–")),tambah);
-    badan.append(pasang(S,d,tr,u,x,!!x.sub));
+    tr.kunci=x.id;badan.append(pasang(S,d,tr,u,x,!!x.sub));
     if(!x.sub)badan.append(...daftarBaru(S,x.id,true));
   }
   badan.append(...daftarBaru(S,kode(S.s),false));
@@ -221,7 +244,7 @@ function gambar(S,d){
     el("thead",{},el("tr",{},...["Tema / Subtema","Dari","Sampai","Aksi"].map(t=>el("th",{textContent:t})))),badan)),
     el("div",{className:"r",style:"padding-bottom:10px"},el("button",{className:"tautan",textContent:"+ Tema baru",onclick:()=>ketik(S,kode(S.s),d)})));
   for(const tr of badan.querySelectorAll("tr[data-baru]"))pasang(S,d,tr,tr.obj,{},tr.classList.contains("sub"));
-  usulkan(S,d);
+  usulkan(S,d);lipat(d,badan);
 }
 function lapor(d,teks,...tombol){d.info.textContent="";d.info.append(el("div",{className:"hasil"},el("div",{textContent:teks}),...tombol))}
 
