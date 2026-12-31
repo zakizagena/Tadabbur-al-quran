@@ -73,7 +73,8 @@ th{background:#e8f3ec;font-size:.8rem;text-align:center;white-space:nowrap}
 .tema tr.induk .teks{line-height:32px}
 .tema tr.induk td.buka .teks{line-height:1.4}
 .salin-k2{display:block;margin:4px 0 4px auto;min-width:3em;font-size:1.2rem}
-.k2-surah{width:100%;min-height:40px;margin:4px 0;font-size:.95rem}
+summary>span{flex:1}
+.k2-surah{flex:none;min-width:2.6em;min-height:34px;padding:0 8px;font-size:.85rem;border-radius:8px}
 div.perintah-k2{margin:6px 0}
 div.perintah-k2 textarea{width:100%;box-sizing:border-box}
 </style>
@@ -256,7 +257,7 @@ function pilih(teks,label,accept,kelas,jalankan){
 function gambar(S,d){
   while(d.children.length>1)d.lastChild.remove();
   const info=el("div",{className:"info"});d.info=info;
-  d.append(el("button",{className:"k2 k2-surah",textContent:"K2 seluruh surah",onclick(){k2Surah(S,d,this)}}),info);
+  d.append(info);
   const badan=el("tbody");
   for(const x of S.item){
     const u=draf[x.id]=draf[x.id]||{};
@@ -359,7 +360,10 @@ function tampil(){
     const penuh=S.item.filter(x=>x.dari&&x.sampai).length;
     if(f&&penuh===S.item.length)continue;
     if(q&&!(S.nama+" "+S.item.map(x=>x.judul).join(" ")).toLowerCase().includes(q))continue;
-    const d=el("details",{},el("summary",{},el("span",{textContent:S.nama}),el("small",{textContent:penuh+"/"+S.item.length})));
+    const tbl=el("button",{className:"k2 k2-surah",textContent:"K2",title:"K2 seluruh surah",ariaLabel:"K2 seluruh surah "+S.nama});
+    const kepala=el("summary",{},el("span",{textContent:S.nama}),el("small",{textContent:penuh+"/"+S.item.length}),tbl);
+    const d=el("details",{},kepala);
+    tbl.onclick=e=>{e.preventDefault();e.stopPropagation();d.open=true;if(!d.dataset.ok){d.dataset.ok=1;gambar(S,d)}k2Surah(S,d,kepala)};
     d.addEventListener("toggle",()=>{if(d.open&&!d.dataset.ok){d.dataset.ok=1;gambar(S,d)}});
     m.append(d);
   }
