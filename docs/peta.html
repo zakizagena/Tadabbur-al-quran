@@ -64,6 +64,8 @@ th{background:#e8f3ec;font-size:.8rem;text-align:center;white-space:nowrap}
 .isian{width:100%;text-align:left;color:#5d7268}
 .k2{background:#1f6f54;color:#fff;border-color:#1f6f54;font-weight:700;font-size:.85rem}
 .perintah-k2 textarea{min-height:12em;font-size:.85rem}
+.tema tr:has(.simpan.sudah) td:nth-child(2),.tema tr:has(.simpan.sudah) td:nth-child(3){background:#cdebd8}
+.tema tr:has(.simpan.sudah) input[type=number]{background:#1f6f54;border-color:#1f6f54;color:#fff;font-weight:700}
 </style>
 </head>
 <body>
@@ -132,7 +134,7 @@ function k2(S,ref,v,tema,tombol){
 function tombolSimpan(S,obj,ambil){
   const btn=el("button",{className:"kecil simpan"});
   const kunci=()=>{const v=ambil();return (v.dari??"")+"-"+(v.sampai??"")};
-  const cat=()=>{const sudah=obj.cek===kunci();btn.textContent=sudah?"✅":"💾";btn.title=btn.ariaLabel=sudah?"Tersimpan":"Simpan rentang ayat"};
+  const cat=()=>{const sudah=obj.cek===kunci();btn.textContent=sudah?"✅":"💾";btn.classList.toggle("sudah",sudah);btn.title=btn.ariaLabel=sudah?"Tersimpan":"Simpan rentang ayat"};
   btn.onclick=()=>{
     const v=ambil(),a=+v.dari,b=+v.sampai;
     if(!a||!b||a<1||b<a||b>S.ayat)return alert("Rentang belum benar. Isi Dari dan Sampai (1–"+S.ayat+").");
