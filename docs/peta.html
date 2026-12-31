@@ -52,10 +52,12 @@ th{background:#e8f3ec;font-size:.8rem;text-align:center}
 .judul{min-height:0;font-family:inherit;font-size:1em;border:1px solid #b9d3c5;border-radius:8px;resize:vertical}
 .kecil{width:100%;min-height:40px;padding:2px;margin-bottom:4px}
 .isian{width:100%;text-align:left;color:#5d7268}
+.k2{background:#1f6f54;color:#fff;border-color:#1f6f54;font-weight:700;font-size:.85rem}
+.perintah-k2 textarea{min-height:12em;font-size:.85rem}
 </style>
 </head>
 <body>
-<header><div><h1>Isi Rentang Ayat per Tema</h1><div>Isi → Salin perubahan → tempel di chat Claude. Judul mengikuti Daftar Judul terjemahan Depag.</div></div><button id="aa" class="bulat" aria-label="Ukuran huruf">Aa</button></header>
+<header><div><h1>Isi Rentang Ayat per Tema</h1><div>Isi ayat → Salin perubahan → tempel di chat Claude. Tombol K2 menyusun sub tema dari baris itu. Judul mengikuti Daftar Judul terjemahan Depag.</div></div><button id="aa" class="bulat" aria-label="Ukuran huruf">Aa</button></header>
 <div id="panel-huruf" class="panel" hidden>
   <div class="r"><button id="kecil" aria-label="Perkecil">A−</button><input id="geser" type="range" min="13" max="28" step="1" aria-label="Ukuran huruf"><button id="besar" aria-label="Perbesar">A+</button></div>
   <div class="r" style="justify-content:space-between;margin-top:6px"><span id="angka-huruf" class="contoh"></span><button id="normal">Normal</button></div>
@@ -99,11 +101,29 @@ const kode=s=>String(s).padStart(3,"0");
 const urut=l=>l.every(a=>+a.dari)?[...l].sort((a,b)=>a.dari-b.dari):[...l];
 const sel=(...c)=>el("td",{},...c);
 const baris=(sub,...td)=>el("tr",{className:sub?"sub":""},...td);
+function tombolK2(S,ref,ambil,tema){
+  return el("button",{className:"kecil k2",textContent:"K2",title:"Susun sub tema (standar K2)",ariaLabel:"Susun sub tema dengan standar K2",onclick(){k2(S,ref,ambil(),tema,this)}});
+}
+function k2(S,ref,v,tema,tombol){
+  const a=+v.dari,b=+v.sampai;
+  if(!v.judul||!a||!b||a<1||b<a||b>S.ayat)return alert("Isi dulu judul dan kolom Dari–Sampai (1–"+S.ayat+") pada baris ini.");
+  const teks="Jalankan P1 (standar K2. Standar Peta Tema) hanya untuk satu bagian:\n"+
+    "Surah "+S.nama.split(" (")[0]+"\n"+(tema?"Tema ":"Subtema ")+ref+": "+v.judul+"\nRentang: ayat "+a+"–"+b+" ("+(b-a+1)+" ayat)\n\n"+
+    "Susun sub tema di dalam rentang ini saja sesuai K2, menyambung tanpa celah, semuanya bertanda \"pecahan\". Saya setuju tanpa lampiran mushaf. Bila 10 ayat atau kurang, jangan dipecah. "+
+    "Jangan ubah judul dan rentang di atas, dan jangan simpan NNN.json dulu. Tampilkan blok tematiknya"+
+    (tema?", lalu baris perintah berbentuk: "+ref+" + [dari-sampai] Judul. Tunggu persetujuan saya sebelum diterapkan ke K5.":".");
+  document.querySelectorAll(".perintah-k2").forEach(e=>e.remove());
+  const kotak=el("textarea",{readOnly:true,value:teks}),status=el("div",{textContent:"Menyalin…"});
+  const tr=el("tr",{className:"perintah-k2"},el("td",{colSpan:4},status,kotak,el("button",{textContent:"Tutup",onclick(){tr.remove()}})));
+  tombol.closest("tr").after(tr);
+  const gagal=()=>{status.textContent="Salin teks di bawah, lalu tempel di chat Claude (Project Tadabbur).";kotak.select()};
+  if(navigator.clipboard)navigator.clipboard.writeText(teks).then(()=>status.textContent="Tersalin. Tempel di chat Claude (Project Tadabbur) lalu kirim.",gagal);else gagal();
+}
 function kartuBaru(S,list,b,sub){
   const tr=baris(sub,
     sel(el("textarea",{className:"judul",rows:2,placeholder:"Judul persis dari mushaf",value:b.judul||"",oninput(){b.judul=this.value.replace(/\n/g," ");simpan()}})),
     sel(angka(b,"dari","",S.ayat,"–")),sel(angka(b,"sampai","",S.ayat,"–")),
-    sel(el("button",{className:"kecil",textContent:"✕",title:"Hapus",ariaLabel:"Hapus",onclick(){list.splice(list.indexOf(b),1);simpan();tr.remove()}})));
+    sel(tombolK2(S,"(baru)",()=>({judul:b.judul,dari:b.dari,sampai:b.sampai}),!sub),el("button",{className:"kecil",textContent:"✕",title:"Hapus",ariaLabel:"Hapus",onclick(){list.splice(list.indexOf(b),1);simpan();tr.remove()}})));
   return tr;
 }
 function daftarBaru(S,ref,sub){
@@ -124,11 +144,7 @@ function pilih(teks,label,accept,kelas,jalankan){
 function gambar(S,d){
   while(d.children.length>1)d.lastChild.remove();
   const info=el("div",{className:"info"});d.info=info;
-  d.append(el("table",{className:"berkas"},
-    el("thead",{},el("tr",{},el("th",{textContent:"Unggah .md"}),el("th",{textContent:"PDF / foto"}))),
-    el("tbody",{},el("tr",{},
-      sel(pilih("Pilih berkas…","Unggah .md hasil prompting","." +"md,.txt,.json,text/markdown,text/plain,application/json","isian",f=>unggahMd(S,d,f))),
-      sel(pilih("Pilih berkas…","Unggah PDF atau foto, boleh beberapa bagian","application/pdf,image/*","isian",f=>bacaPdf(S,d,f)))))),info);
+  d.append(info);
   const badan=el("tbody");
   for(const x of S.item){
     const u=draf[x.id]=draf[x.id]||{};
@@ -136,9 +152,8 @@ function gambar(S,d){
     const isi=sel(judul,el("div",{className:"id",textContent:x.id+(x.hlm?" · hlm "+x.hlm:"")}));
     if(x.ringkas){const kotak=el("input",{value:u.judul||x.judul,hidden:true,style:"width:100%",oninput(){const v=this.value.trim();u.judul=v;u.ok=!v||v===x.judul;judul.textContent=v||x.judul;simpan()}});
       judul.onclick=()=>{kotak.hidden=!kotak.hidden;if(!kotak.hidden){u.ok=!u.judul||u.judul===x.judul;kotak.focus();simpan()}};isi.append(kotak)}
-    const tambah=sel();
-    if(!x.sub)tambah.append(pilih("📄","Unggah subtema (.md) untuk "+x.judul,"*/*","kecil",f=>unggahMd(S,d,f,x)),
-      el("button",{className:"kecil",textContent:"＋",title:"Ketik subtema",ariaLabel:"Ketik subtema untuk "+x.judul,onclick:()=>ketik(S,x.id,d)}));
+    const tambah=sel(tombolK2(S,x.id,()=>({judul:u.judul||x.judul,dari:u.dari??x.dari,sampai:u.sampai??x.sampai}),!x.sub));
+    if(!x.sub)tambah.append(el("button",{className:"kecil",textContent:"＋",title:"Ketik subtema",ariaLabel:"Ketik subtema untuk "+x.judul,onclick:()=>ketik(S,x.id,d)}));
     badan.append(baris(x.sub,isi,sel(angka(u,"dari",x.dari,S.ayat,"–")),sel(angka(u,"sampai",x.sampai,S.ayat,"–")),tambah));
     if(!x.sub)badan.append(...daftarBaru(S,x.id,true));
   }
