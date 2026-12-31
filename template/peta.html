@@ -5,9 +5,20 @@
 <title>Isi Rentang Ayat · Peta Tema</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,sans-serif;background:#fbf8ef;color:#17352a;line-height:1.5;overflow-x:clip;padding-bottom:88px}
+html{font-size:var(--huruf,16px)}
+[hidden]{display:none!important}
+body{margin:0;font-size:1rem;font-family:system-ui,sans-serif;background:#fbf8ef;color:#17352a;line-height:1.5;overflow-x:clip;padding-bottom:88px}
 header{background:linear-gradient(135deg,#1f6f54,#6fae8f);color:#fff;padding:16px}
 h1{margin:0;font-size:1.2rem}
+header{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.bulat{border-radius:999px;border:0;background:#ffffff2b;color:#fff;font-weight:700;min-width:48px;flex:none}
+.panel{background:#fff;border:1px solid #d5e6dc;border-radius:14px;padding:12px;margin:8px 12px;box-shadow:0 6px 18px #17352a1f}
+.panel .r{flex-wrap:nowrap}.panel input[type=range]{flex:1;min-width:0;accent-color:#1f6f54;border:0;padding:0}
+.contoh{margin-top:6px;color:#5d7268}
+.baca summary{justify-content:flex-start}.baca input[type=file]{width:100%}
+.hasil{border:1px solid #d5e6dc;border-radius:10px;padding:10px;margin:8px 0;background:#f4faf6}
+.hasil input,.hasil select{width:100%}.hasil .r input{width:5em}
+.peringatan{color:#8a5a00;font-size:.85rem}
 .alat{position:sticky;top:0;background:#fbf8ef;padding:8px 12px;display:flex;gap:8px;z-index:2;border-bottom:1px solid #d5e6dc}
 input,select,button{font:inherit;min-height:44px;border:1px solid #b9d3c5;border-radius:10px;padding:6px 10px;background:#fff;color:inherit}
 button{cursor:pointer}
@@ -17,22 +28,37 @@ summary{min-height:48px;display:flex;align-items:center;justify-content:space-be
 summary small{font-weight:400;color:#5d7268;white-space:nowrap}
 .i{border-top:1px solid #e6efe9;padding:10px 0}.sub{padding-left:16px;border-left:3px solid #b9d3c5}
 .r{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
-.r input{width:76px}
+.r input{width:5.2em}
 .id{color:#5d7268;font-size:.8rem}.ubah{background:#fff4d6}
 footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d5e6dc;padding:10px;display:flex;gap:8px;justify-content:center}
 footer .utama{background:#1f6f54;color:#fff;flex:1;max-width:360px}
-textarea{width:100%;min-height:160px;font-family:monospace}
+textarea{width:100%;min-height:160px;font-family:monospace;font-size:1rem}
 </style>
 </head>
 <body>
-<header><h1>Isi Rentang Ayat per Tema</h1><div>Isi → Salin perubahan → tempel di chat Claude. ~ = judul ringkasan, belum dicocokkan.</div></header>
+<header><div><h1>Isi Rentang Ayat per Tema</h1><div>Isi → Salin perubahan → tempel di chat Claude. ~ = judul ringkasan, belum dicocokkan.</div></div><button id="aa" class="bulat" aria-label="Ukuran huruf">Aa</button></header>
+<div id="panel-huruf" class="panel" hidden>
+  <div class="r"><button id="kecil" aria-label="Perkecil">A−</button><input id="geser" type="range" min="13" max="28" step="1" aria-label="Ukuran huruf"><button id="besar" aria-label="Perbesar">A+</button></div>
+  <div class="r" style="justify-content:space-between;margin-top:6px"><span id="angka-huruf" class="contoh"></span><button id="normal">Normal</button></div>
+</div>
 <div class="alat"><input id="cari" placeholder="Cari surah atau judul" style="flex:1;min-width:0"><select id="filter"><option value="">Semua</option><option value="kosong">Belum lengkap</option></select></div>
+<main style="padding-bottom:0"><details class="baca"><summary>📄 Isi otomatis dari PDF / foto mushaf</summary>
+  <p>Pilih PDF atau gambar halaman terjemahan Depag, satu surah atau sebagian. Berkas dibaca di perangkat ini dan tidak diunggah. Perlu internet.</p>
+  <input id="berkas" type="file" accept="application/pdf,image/*" multiple>
+  <div class="r"><label>Surah</label><select id="surah" style="flex:1;min-width:0"><option value="">Deteksi otomatis</option></select></div>
+  <div class="r"><label>Halaman PDF</label><input id="h1" type="number" min="1" placeholder="awal"><input id="h2" type="number" min="1" placeholder="akhir"></div>
+  <div class="r"><button id="baca">Baca berkas</button><span id="status" role="status"></span></div>
+  <div id="hasil" style="padding-bottom:10px"></div>
+</details></main>
 <main id="daftar"></main>
 <main><textarea id="keluar" hidden readonly></textarea></main>
 <footer><button id="salin" class="utama">Salin perubahan (0)</button><button id="reset">Reset</button></footer>
 <script>
 const DATA=/*DATA*/null, KUNCI="peta-depag";
 let draf={};try{draf=JSON.parse(localStorage.getItem(KUNCI))||{}}catch(e){}
+const norm=t=>(t||"").toLowerCase().replace(/[^a-z0-9]/g,"");
+for(const S of DATA)for(const ref of [String(S.s).padStart(3,"0"),...S.item.map(x=>x.id)])
+  if(draf["+"+ref])draf["+"+ref]=draf["+"+ref].filter(b=>!S.item.some(x=>norm(x.judul)===norm(b.judul)&&String(x.dari??"")===String(b.dari??"")));
 const simpan=()=>{try{localStorage.setItem(KUNCI,JSON.stringify(draf))}catch(e){}hitung()};
 const el=(t,a={},...c)=>{const e=Object.assign(document.createElement(t),a);e.append(...c);return e};
 const teksRentang=(d,k)=>d?d+"-"+(k||"?"):"?";
@@ -71,7 +97,8 @@ function isi(S,d){
     const tambahan=el("div");
     const tambah=x.sub?null:baru(x.id,S,tambahan);
     const r=el("div",{className:"r"},angka(u,"dari",x.dari,S.ayat,"dari"),angka(u,"sampai",x.sampai,S.ayat,"sampai"));
-    if(x.ringkas)r.append(el("button",{textContent:"Ubah judul",onclick(){const v=prompt("Judul persis dari mushaf",u.judul||x.judul);if(v){u.judul=v.trim();judul.textContent=u.judul;simpan()}}}));
+    if(x.ringkas){const kotak=el("input",{value:u.judul||x.judul,hidden:true,style:"width:100%",oninput(){const v=this.value.trim();u.judul=v;u.ok=!v||v===x.judul;judul.textContent=v||x.judul;simpan()}});
+      r.append(el("button",{textContent:"Ubah / cocokkan judul",onclick(){kotak.hidden=!kotak.hidden;if(!kotak.hidden){u.ok=!u.judul||u.judul===x.judul;kotak.focus();simpan()}}}),kotak)}
     if(tambah)r.append(el("button",{textContent:"+ Subtema",onclick:tambah}));
     const judul=el("div",{textContent:(u.judul||x.judul)+(x.ringkas&&!u.judul?" ~":"")});
     d.append(el("div",{className:"i"+(x.sub?" sub":"")},el("div",{className:"id",textContent:x.id+(x.hlm?" · hlm "+x.hlm:"")}),judul,r),tambahan);
@@ -100,6 +127,156 @@ document.getElementById("salin").onclick=()=>{
 };
 document.getElementById("reset").onclick=()=>{if(confirm("Hapus semua isian yang belum dikirim?")){draf={};simpan();tampil()}};
 tampil();hitung();
+
+/* ukuran huruf */
+const $=id=>document.getElementById(id);
+function huruf(n){n=Math.min(28,Math.max(13,+n||16));document.documentElement.style.setProperty("--huruf",n+"px");$("geser").value=n;$("angka-huruf").textContent="Ukuran "+n+" px";try{localStorage.setItem("peta-huruf",n)}catch(e){}}
+let hurufAwal=16;try{hurufAwal=localStorage.getItem("peta-huruf")||16}catch(e){}
+huruf(hurufAwal);
+$("aa").onclick=()=>$("panel-huruf").hidden=!$("panel-huruf").hidden;
+$("geser").oninput=e=>huruf(e.target.value);
+$("kecil").onclick=()=>huruf(+$("geser").value-1);$("besar").onclick=()=>huruf(+$("geser").value+1);$("normal").onclick=()=>huruf(16);
+
+/* baca PDF / foto */
+const CDN="https://cdn.jsdelivr.net/npm/";
+const muat=src=>new Promise((ok,no)=>{if(document.querySelector('script[src="'+src+'"]'))return ok();const s=el("script",{src,onload:ok,onerror(){s.remove();no(new Error("Pustaka gagal dimuat. Periksa internet."))}});document.head.append(s)});
+for(const S of DATA)$("surah").append(el("option",{value:S.s,textContent:S.nama}));
+async function halamanGambar(files,h1,h2,lapor){
+  const out=[];
+  for(const f of files){
+    if(f.type==="application/pdf"||/\.pdf$/i.test(f.name)){
+      await muat(CDN+"pdfjs-dist@3.11.174/build/pdf.min.js");
+      pdfjsLib.GlobalWorkerOptions.workerSrc=CDN+"pdfjs-dist@3.11.174/build/pdf.worker.min.js";
+      const pdf=await pdfjsLib.getDocument({data:await f.arrayBuffer()}).promise;
+      for(let n=h1||1;n<=Math.min(h2||pdf.numPages,pdf.numPages);n++)out.push(async()=>{
+        const p=await pdf.getPage(n),v0=p.getViewport({scale:1}),v=p.getViewport({scale:Math.min(1800/v0.width,5000/v0.height)});
+        const c=el("canvas",{width:v.width,height:v.height});await p.render({canvasContext:c.getContext("2d"),viewport:v}).promise;return c});
+    }else out.push(async()=>{
+      const g=await createImageBitmap(f),k=Math.min(1800/g.width,6000/g.height);
+      const c=el("canvas",{width:g.width*k,height:g.height*k}),x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);x.drawImage(g,0,0,c.width,c.height);return c});
+  }
+  return out;
+}
+/* cari kolom terjemahan: posisi awal baris yang paling sering muncul di separuh kiri */
+function potongKolom(c,data){
+  const W=c.width,xs=[];
+  for(const l of data.lines){
+    const w=l.words.find(w=>w.confidence>75&&/[a-z]{3,}/i.test(w.text)&&w.bbox.x0<W*.45);
+    if(w)xs.push(w.bbox.x0/W);
+  }
+  if(xs.length<4)return null;
+  const dekat=v=>xs.filter(x=>Math.abs(x-v)<.008);
+  const g=dekat(xs.reduce((a,v)=>dekat(v).length>dekat(a).length?v:a,xs[0]));
+  const indent=g.reduce((a,v)=>a+v,0)/g.length;
+  const x0=Math.max(0,indent-.072)*W,lebar=.397*W,k=1.6;
+  const o=el("canvas",{width:lebar*k,height:c.height*k}),x=o.getContext("2d");
+  x.fillStyle="#fff";x.fillRect(0,0,o.width,o.height);x.drawImage(c,x0,0,lebar,c.height,0,0,o.width,o.height);
+  return o;
+}
+/* baris bersih: tanpa header, catatan kaki, dan sisa bingkai */
+function barisKolom(data,lebar){
+  const out=[];let kaki=false;
+  for(const l of data.lines){
+    const w=l.words.filter(w=>w.confidence>25);
+    while(w.length&&!((/^\d{1,3}[.,]$/.test(w[0].text)||/^\d{1,3}$/.test(w[0].text)&&w[0].confidence>85)||(/[A-Za-z]{2,}/.test(w[0].text)&&w[0].confidence>30)))w.shift();
+    if(!w.length)continue;
+    const t=w.map(w=>w.text).join(" ").trim();
+    if(/JUZ\s*\d+/i.test(l.text)){kaki=false;continue}
+    if(/^\d{3,4}\s*[)\].]/.test(t))kaki=true;
+    if(kaki||t.length<3||/^\d+\s*\.\s*[A-Z'’ ]{3,}$/.test(t))continue;
+    out.push({t,x:w[0].bbox.x0/lebar,y:l.bbox.y0,h:l.bbox.y1-l.bbox.y0});
+  }
+  return out;
+}
+/* judul = baris berhuruf awal kapital yang menjorok lebih ke kiri daripada teks terjemahan */
+function temukanJudul(halaman){
+  const hasil=[];let ayat=0,tunggu=[],akhir=null;
+  for(const baris of halaman){
+    const xs=baris.map(b=>b.x).sort((a,b)=>a-b),tengah=xs[xs.length>>1]||0;
+    let lalu=null;
+    for(const b of baris){
+      const m=b.t.match(/^(\d{1,3})\s*[.,]\s*\S/);
+      if(m){
+        let n=+m[1];if(ayat&&(n<=ayat||n>ayat+3))n=ayat+1;
+        for(const j of tunggu){j.dari=ayat?ayat+1:n;j.ragu=!!ayat&&n!==ayat+1}
+        tunggu=[];ayat=n;lalu=null;continue;
+      }
+      const judul=b.x<tengah-.075&&/^['’]?[A-Z]/.test(b.t)&&b.t.replace(/[^A-Za-z]/g,"").length>=5&&b.t.length<70&&/[A-Za-z]{4}/.test(b.t);
+      const sambungan=lalu&&b.y-lalu.y<b.h*2.2&&b.x<tengah-.075;
+      if(sambungan){lalu.judul+=" "+b.t;lalu.y=b.y}
+      else if(judul){lalu={judul:b.t,y:b.y};tunggu.push(lalu);hasil.push(lalu)}
+      else lalu=null;
+    }
+  }
+  for(const j of tunggu)if(ayat){j.dari=ayat+1;j.ragu=true}
+  return {judul:hasil,ayatTerakhir:ayat};
+}
+function mirip(a,b){
+  a=norm(a);b=norm(b);if(!a||!b)return 0;
+  const g=s=>{const m=new Map;for(let i=0;i<s.length-1;i++){const k=s.slice(i,i+2);m.set(k,(m.get(k)||0)+1)}return m};
+  const A=g(a),B=g(b);let n=0;for(const [k,v] of A)n+=Math.min(v,B.get(k)||0);
+  return 2*n/Math.max(1,a.length+b.length-2);
+}
+function tinjau(S,r){
+  const w=$("hasil");w.textContent="";
+  if(!r.judul.length){w.append(el("p",{textContent:"Tidak ada judul tema yang terbaca. Coba gambar yang lebih jelas, atau kirim ke chat."}));return}
+  w.append(el("p",{textContent:S.nama+": "+r.judul.length+" judul terbaca. Periksa dulu, lalu terapkan."}));
+  const ref=String(S.s).padStart(3,"0"),temaList=S.item.filter(x=>!x.sub),kartu=[];
+  r.judul.forEach((j,i)=>{
+    const next=r.judul[i+1];
+    const sampai=next?(next.dari?next.dari-1:""):(r.ayatTerakhir===S.ayat?S.ayat:"");
+    const cocok=S.item.map(x=>[mirip(x.judul,j.judul),x]).sort((a,b)=>b[0]-a[0])[0];
+    const sel=el("select",{},el("option",{value:"",textContent:"Abaikan"}));
+    for(const x of S.item)sel.append(el("option",{value:"="+x.id,textContent:"Isi ke "+x.id+" "+x.judul}));
+    for(const x of temaList)sel.append(el("option",{value:"+"+x.id,textContent:"Subtema baru di bawah "+x.id+" "+x.judul}));
+    sel.append(el("option",{value:"+"+ref,textContent:"Tema baru"}));
+    const kapital=j.judul===j.judul.toUpperCase();
+    const induk=temaList.find(x=>x.dari&&x.sampai&&j.dari>=x.dari&&j.dari<=x.sampai)||temaList[0];
+    sel.value=cocok&&cocok[0]>=.72?"="+cocok[1].id:kapital||!induk?"+"+ref:"+"+induk.id;
+    const t=el("input",{value:j.judul}),d=el("input",{type:"number",value:j.dari||"",placeholder:"dari"}),s=el("input",{type:"number",value:sampai,placeholder:"sampai"});
+    const catatan=[j.ragu&&"Nomor ayat awal perlu dicek.",!sampai&&"Akhir ayat belum terlihat di berkas.",sel.value[0]==="+"&&sel.value!=="+"+ref&&"Cek induk temanya."].filter(Boolean).join(" ");
+    w.append(el("div",{className:"hasil"},t,el("div",{className:"r"},d,s),el("div",{className:"r"},sel),el("div",{className:"peringatan",textContent:catatan})));
+    kartu.push({sel,t,d,s});
+  });
+  w.append(el("button",{textContent:"Terapkan ke formulir",onclick(){
+    let n=0;
+    for(const k of kartu){
+      const v=k.sel.value,id=v.slice(1),judul=k.t.value.trim();if(!v)continue;n++;
+      if(v[0]==="="){const x=S.item.find(x=>x.id===id),u=draf[id]=draf[id]||{};
+        if(k.d.value)u.dari=k.d.value;if(k.s.value)u.sampai=k.s.value;
+        if(x.ringkas&&judul){u.judul=judul;u.ok=judul===x.judul}}
+      else{const list=draf["+"+id]=draf["+"+id]||[];
+        const ada=list.find(b=>norm(b.judul)===norm(judul)),b=ada||{};Object.assign(b,{judul,dari:k.d.value,sampai:k.s.value});if(!ada)list.push(b)}
+    }
+    simpan();$("cari").value=S.nama;$("filter").value="";tampil();
+    const d=$("daftar").querySelector("details");if(d){d.open=true;d.scrollIntoView()}
+    $("status").textContent=n+" judul masuk ke formulir. Periksa, lalu Salin perubahan.";
+  }}));
+}
+$("baca").onclick=async()=>{
+  const files=[...$("berkas").files].sort((a,b)=>a.name.localeCompare(b.name,undefined,{numeric:true}));
+  const st=$("status");if(!files.length){st.textContent="Pilih berkas dulu.";return}
+  $("baca").disabled=true;$("hasil").textContent="";let worker;
+  try{
+    st.textContent="Menyiapkan pembaca…";
+    await muat(CDN+"tesseract.js@5.1.1/dist/tesseract.min.js");
+    const hal=await halamanGambar(files,+$("h1").value,+$("h2").value);
+    if(!hal.length)throw new Error("Tidak ada halaman pada rentang itu.");
+    worker=await Tesseract.createWorker("ind");
+    const semua=[];let nomor=+$("surah").value;
+    for(let i=0;i<hal.length;i++){
+      st.textContent="Membaca halaman "+(i+1)+" dari "+hal.length+"…";
+      const c=await hal[i](),{data}=await worker.recognize(c);
+      if(!nomor)for(const l of data.lines){const m=l.text.match(/(\d{1,3})\s*\.\s*[A-Z'’ ]{4,}/);if(m&&+m[1]>=1&&+m[1]<=114){nomor=+m[1];break}}
+      const kol=potongKolom(c,data);
+      if(kol){const r2=await worker.recognize(kol);semua.push(barisKolom(r2.data,kol.width))}
+    }
+    const S=DATA.find(x=>x.s===nomor);
+    if(!S)throw new Error("Surah tidak terdeteksi. Pilih surahnya, lalu baca lagi.");
+    st.textContent="Selesai.";tinjau(S,temukanJudul(semua));
+  }catch(e){st.textContent=e.message||String(e)}
+  finally{if(worker)await worker.terminate();$("baca").disabled=false}
+};
 </script>
 </body>
 </html>
