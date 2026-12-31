@@ -50,7 +50,7 @@ textarea{width:100%;min-height:160px;font-family:monospace;font-size:1rem}
 <main><textarea id="keluar" hidden readonly></textarea></main>
 <footer><button id="salin" class="utama">Salin perubahan (0)</button><button id="reset">Reset</button></footer>
 <script>
-const DATA=/*DATA*/null, KUNCI="peta-depag-v2";
+const DATA=/*DATA*/null, KUNCI="peta-depag-v3";
 let draf={};try{draf=JSON.parse(localStorage.getItem(KUNCI))||{}}catch(e){}
 const norm=t=>(t||"").toLowerCase().replace(/[^a-z0-9]/g,"");
 for(const S of DATA)for(const ref of [String(S.s).padStart(3,"0"),...S.item.map(x=>x.id)])

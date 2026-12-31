@@ -401,19 +401,19 @@ Sumber tunggal rentang ayat per tema. Diperbarui lewat `scripts/peta_depag.py`; 
   - 017.18 [?] Beberapa kisah pengalaman Nabi Musa a.s. sebagai pelipur kesusahan hati Nabi Muhammad ﷺ {hlm 438}
 
 ## 018 Al Kahfi (110 ayat) · Juz 15-16
-- 018.01 [1-8] ANCAMAN TERHADAP KEPERCAYAAN BAHWA TUHAN PUNYA ANAK {hlm 443}
-- 018.02 [9-26] KISAH ASHHAABUL KAHFI {hlm 444}
-- 018.03 [27-59] PETUNJUK TENTANG DA'WAH {hlm 448}
-  - 018.04 [27-31] Teguran kepada Nabi agar jangan mementingkan orang-orang terkemuka saja dalam berda'wah {hlm 448}
-  - 018.05 [32-46] Tamsil kehidupan dunia dan orang-orang yang tertipu padanya {hlm 449}
-  - 018.06 [47-53] Beberapa kejadian pada hari kiamat dan kedurhakaan iblis {hlm 451}
-  - 018.07 [54-59] Akibat tidak mengindahkan peringatan-peringatan Allah ﷻ {hlm 452}
-- 018.08 [60-82] NABI MUSA A.S. MENCARI ILMU {hlm 453}
-  - 018.09 [60-70] Nabi Musa a.s. bertemu dengan Khidhr a.s. {hlm 453}
-  - 018.10 [71-73] Khidhr a.s. membocorkan perahu {hlm 454}
-  - 018.11 [74-76] Khidhr membunuh seorang pemuda {hlm 455}
-  - 018.12 [77-78] Khidhr a.s. membetulkan dinding rumah {hlm 455}
-  - 018.13 [79-82] Hikmah-hikmah dari perbuatan-perbuatan Khidhr a.s. {hlm 455}
+- 018.01 [?] ANCAMAN TERHADAP KEPERCAYAAN BAHWA TUHAN PUNYA ANAK {hlm 443}
+- 018.02 [?] KISAH ASHHAABUL KAHFI {hlm 444}
+- 018.03 [?] PETUNJUK TENTANG DA'WAH {hlm 448}
+  - 018.04 [?] Teguran kepada Nabi agar jangan mementingkan orang-orang terkemuka saja dalam berda'wah {hlm 448}
+  - 018.05 [?] Tamsil kehidupan dunia dan orang-orang yang tertipu padanya {hlm 449}
+  - 018.06 [?] Beberapa kejadian pada hari kiamat dan kedurhakaan iblis {hlm 451}
+  - 018.07 [?] Akibat tidak mengindahkan peringatan-peringatan Allah ﷻ {hlm 452}
+- 018.08 [?] NABI MUSA A.S. MENCARI ILMU {hlm 453}
+  - 018.09 [?] Nabi Musa a.s. bertemu dengan Khidhr a.s. {hlm 453}
+  - 018.10 [?] Khidhr a.s. membocorkan perahu {hlm 454}
+  - 018.11 [?] Khidhr membunuh seorang pemuda {hlm 455}
+  - 018.12 [?] Khidhr a.s. membetulkan dinding rumah {hlm 455}
+  - 018.13 [?] Hikmah-hikmah dari perbuatan-perbuatan Khidhr a.s. {hlm 455}
 - 018.14 [?] DZUL QURNAIN DENGAN YA'JUJ DAN MA'JUJ {hlm 456}
 - 018.15 [?] AZAB BAGI ORANG-ORANG MUSYRIK DAN PAHALA BAGI ORANG-ORANG BERIMAN {hlm 459}
   - 018.16 [?] Celakalah orang-orang musyrik {hlm 459}
@@ -503,8 +503,8 @@ Sumber tunggal rentang ayat per tema. Diperbarui lewat `scripts/peta_depag.py`; 
 - 024.01 [?] HUKUM-HUKUM PERZINAAN DAN HUKUM-HUKUM PERGAULAN {hlm 543}
   - 024.02 [?] Hukum perzinaan {hlm 543}
   - 024.03 [?] Hukum menuduh wanita yang baik-baik berzina {hlm 543}
-  - 024.04 [6-10] Hukum Li'an {hlm 544}
-  - 024.05 [11-?] Tuduhan yang bohong terhadap Aisyah r.a., Ummul Mu'minin {hlm 544}
+  - 024.04 [?] Hukum Li'an {hlm 544}
+  - 024.05 [?] Tuduhan yang bohong terhadap Aisyah r.a., Ummul Mu'minin {hlm 544}
   - 024.06 [?] Pedoman untuk memasuki rumah orang lain {hlm 547}
   - 024.07 [?] Pedoman pergaulan antara lain-laki dan wanita yang bukan mahram {hlm 548}
   - 024.08 [?] Anjuran berkawin {hlm 549}
