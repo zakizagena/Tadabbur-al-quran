@@ -404,24 +404,41 @@ Sumber tunggal rentang ayat per tema. Diperbarui lewat `scripts/peta_depag.py`; 
 - 018.01 [1-8] ANCAMAN TERHADAP KEPERCAYAAN BAHWA TUHAN PUNYA ANAK {hlm 443}
   - 018.20 [1-5] Al Qur'an sebagai Peringatan dan Kabar Gembira serta Bantahan bahwa Allah Punya Anak
   - 018.21 [6-8] Penghiburan bagi Nabi ﷺ dan Perhiasan Dunia sebagai Ujian
-- 018.02 [?] KISAH ASHHAABUL KAHFI {hlm 444}
-- 018.03 [?] PETUNJUK TENTANG DA'WAH {hlm 448}
-  - 018.04 [?] Teguran kepada Nabi agar jangan mementingkan orang-orang terkemuka saja dalam berda'wah {hlm 448}
-  - 018.05 [?] Tamsil kehidupan dunia dan orang-orang yang tertipu padanya {hlm 449}
-  - 018.06 [?] Beberapa kejadian pada hari kiamat dan kedurhakaan iblis {hlm 451}
-  - 018.07 [?] Akibat tidak mengindahkan peringatan-peringatan Allah ﷻ {hlm 452}
-- 018.08 [?] NABI MUSA A.S. MENCARI ILMU {hlm 453}
-  - 018.09 [?] Nabi Musa a.s. bertemu dengan Khidhr a.s. {hlm 453}
-  - 018.10 [?] Khidhr a.s. membocorkan perahu {hlm 454}
-  - 018.11 [?] Khidhr membunuh seorang pemuda {hlm 455}
-  - 018.12 [?] Khidhr a.s. membetulkan dinding rumah {hlm 455}
-  - 018.13 [?] Hikmah-hikmah dari perbuatan-perbuatan Khidhr a.s. {hlm 455}
-- 018.14 [?] DZUL QURNAIN DENGAN YA'JUJ DAN MA'JUJ {hlm 456}
-- 018.15 [?] AZAB BAGI ORANG-ORANG MUSYRIK DAN PAHALA BAGI ORANG-ORANG BERIMAN {hlm 459}
-  - 018.16 [?] Celakalah orang-orang musyrik {hlm 459}
-  - 018.17 [?] Amat merugilah orang-orang yang terpedaya oleh dirinya sendiri {hlm 459}
-  - 018.18 [?] Syurga Firdaus bagi orang-orang yang beramal shaleh {hlm 459}
-- 018.19 [?] LUASNYA ILMU ALLAH TIDAK TERHINGGA {hlm 459}
+- 018.02 [9-26] KISAH ASHHAABUL KAHFI {hlm 444}
+  - 018.22 [9-12] Pengantar Kisah dan Doa para Pemuda di dalam Gua
+  - 018.23 [13-14] Keimanan para Pemuda dan Keteguhan Hati Mereka
+  - 018.24 [15-16] Penolakan terhadap Kesyirikan Kaumnya dan Berlindung ke Gua
+  - 018.25 [17-17] Penjagaan Allah dari Sinar Matahari di dalam Gua
+  - 018.26 [18-18] Keadaan para Pemuda selama Tertidur
+  - 018.27 [19-20] Bangun dari Tidur dan Kehati-hatian Mencari Makanan
+  - 018.28 [21-21] Tersingkapnya Keadaan Mereka sebagai Bukti Kebangkitan
+  - 018.29 [22-22] Perselisihan tentang Jumlah para Pemuda
+  - 018.30 [23-24] Adab Mengucapkan Insya Allah
+  - 018.31 [25-26] Lama Tinggal di Gua dan Ilmu Allah tentangnya
+- 018.03 [27-59] PETUNJUK TENTANG DA'WAH {hlm 448}
+  - 018.04 [27-31] Teguran kepada Nabi agar jangan mementingkan orang-orang terkemuka saja dalam berda'wah {hlm 448}
+  - 018.05 [32-46] Tamsil kehidupan dunia dan orang-orang yang tertipu padanya {hlm 449}
+  - 018.06 [47-51] Beberapa kejadian pada hari kiamat dan kedurhakaan iblis {hlm 451}
+  - 018.07 [52-59] Akibat tidak mengindahkan peringatan-peringatan Allah ﷻ {hlm 452}
+- 018.08 [60-82] NABI MUSA A.S. MENCARI ILMU {hlm 453}
+  - 018.09 [60-70] Nabi Musa a.s. bertemu dengan Khidhr a.s. {hlm 453}
+  - 018.10 [71-73] Khidhr a.s. membocorkan perahu {hlm 454}
+  - 018.11 [74-76] Khidhr membunuh seorang pemuda {hlm 455}
+  - 018.12 [77-77] Khidhr a.s. membetulkan dinding rumah {hlm 455}
+  - 018.13 [78-82] Hikmah-hikmah dari perbuatan-perbuatan Khidhr a.s. {hlm 455}
+- 018.14 [83-101] DZUL QURNAIN DENGAN YA'JUJ DAN MA'JUJ {hlm 456}
+  - 018.32 [83-85] Kekuasaan yang Allah Berikan kepada Dzulqarnain
+  - 018.33 [86-88] Perjalanan ke Barat dan Keadilan Dzulqarnain
+  - 018.34 [89-91] Perjalanan ke Timur
+  - 018.35 [92-94] Aduan Kaum di antara Dua Gunung
+  - 018.36 [95-97] Pembangunan Dinding Penghalang
+  - 018.37 [98-101] Janji Allah tentang Hancurnya Dinding dan Hari Kiamat
+- 018.15 [102-108] AZAB BAGI ORANG-ORANG MUSYRIK DAN PAHALA BAGI ORANG-ORANG BERIMAN {hlm 459}
+  - 018.16 [102-102] Celakalah orang-orang musyrik {hlm 459}
+  - 018.17 [103-106] Amat merugilah orang-orang yang terpedaya oleh dirinya sendiri {hlm 459}
+  - 018.18 [107-108] Syurga Firdaus bagi orang-orang yang beramal shaleh {hlm 459}
+- 018.19 [109-110] LUASNYA ILMU ALLAH TIDAK TERHINGGA {hlm 459}
+  - 018.38 [109-110] Luasnya Kalimat Allah serta Tauhid dan Amal Saleh
 
 ## 019 Maryam (98 ayat) · Juz 16
 - 019.01 [?] KISAH NABI ZAKARIYA A.S. DAN NABI YAHYA A.S. {hlm 462}
