@@ -72,6 +72,7 @@ th{background:#e8f3ec;font-size:.8rem;text-align:center;white-space:nowrap}
 .tema tr.induk td{background:#f1f8f4}
 .tema tr.induk .teks{line-height:32px}
 .tema tr.induk td.buka .teks{line-height:1.4}
+.salin-k2{display:block;margin:4px 0 4px auto;min-width:3em;font-size:1.2rem}
 </style>
 </head>
 <body>
@@ -134,8 +135,12 @@ function k2(S,ref,v,tema,tombol){
   const kotak=el("textarea",{readOnly:true,value:teks}),status=el("div",{textContent:"Menyalin…"});
   const tr=el("tr",{className:"perintah-k2"},el("td",{colSpan:4},el("div",{className:"lekat"},status,kotak,el("button",{textContent:"Tutup",onclick(){tr.remove()}}))));
   tombol.closest("tr").after(tr);
-  const gagal=()=>{status.textContent="Salin teks di bawah, lalu tempel di chat Claude (Project Tadabbur).";kotak.select()};
-  if(navigator.clipboard)navigator.clipboard.writeText(teks).then(()=>status.textContent="Tersalin. Tempel di chat Claude (Project Tadabbur) lalu kirim.",gagal);else gagal();
+  const ikon=el("button",{className:"salin-k2",textContent:"📋",title:"Salin",ariaLabel:"Salin perintah"});
+  const berhasil=()=>{status.textContent="Tersalin. Tempel di chat Claude (Project Tadabbur) lalu kirim.";ikon.textContent="✅";setTimeout(()=>ikon.textContent="📋",2000)};
+  const gagal=()=>{status.textContent="Salin teks di bawah, lalu tempel di chat Claude (Project Tadabbur).";kotak.focus();kotak.select();
+    let ok=false;try{ok=document.execCommand("copy")}catch(e){}if(ok)berhasil()};
+  const salin=()=>navigator.clipboard?navigator.clipboard.writeText(teks).then(berhasil,gagal):gagal();
+  ikon.onclick=salin;kotak.before(ikon);salin();
 }
 function tombolSimpan(S,obj,ambil){
   const btn=el("button",{className:"kecil simpan"});
