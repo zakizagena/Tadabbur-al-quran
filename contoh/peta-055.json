@@ -1,0 +1,36 @@
+{
+ "surah": 55,
+ "nama": "AR-RAHMAN",
+ "tema": [
+  {
+   "no": 1,
+   "judul": "CONTOH: Nikmat Allah ﷻ",
+   "dari": 1,
+   "sampai": 4,
+   "sub": [
+    {
+     "no": "1.1",
+     "judul": "Contoh Uji: Pengajaran Al-Qur'an dan Penciptaan Manusia",
+     "dari": 1,
+     "sampai": 4,
+     "asal": "pecahan"
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "judul": "CONTOH: sisa surah belum dipetakan",
+   "dari": 5,
+   "sampai": 78,
+   "sub": [
+    {
+     "no": "2.1",
+     "judul": "Belum dipetakan",
+     "dari": 5,
+     "sampai": 78,
+     "asal": "pecahan"
+    }
+   ]
+  }
+ ]
+}
