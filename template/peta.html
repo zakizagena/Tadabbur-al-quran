@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Isi Rentang Ayat · Peta Tema</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;background:#fbf8ef;color:#17352a;line-height:1.5;overflow-x:clip;padding-bottom:88px}
+header{background:linear-gradient(135deg,#1f6f54,#6fae8f);color:#fff;padding:16px}
+h1{margin:0;font-size:1.2rem}
+.alat{position:sticky;top:0;background:#fbf8ef;padding:8px 12px;display:flex;gap:8px;z-index:2;border-bottom:1px solid #d5e6dc}
+input,select,button{font:inherit;min-height:44px;border:1px solid #b9d3c5;border-radius:10px;padding:6px 10px;background:#fff;color:inherit}
+button{cursor:pointer}
+main{max-width:760px;margin:auto;padding:12px}
+details{background:#fff;border:1px solid #d5e6dc;border-radius:12px;margin-bottom:8px;padding:0 12px}
+summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:700;cursor:pointer}
+summary small{font-weight:400;color:#5d7268;white-space:nowrap}
+.i{border-top:1px solid #e6efe9;padding:10px 0}.sub{padding-left:16px;border-left:3px solid #b9d3c5}
+.r{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
+.r input{width:76px}
+.id{color:#5d7268;font-size:.8rem}.ubah{background:#fff4d6}
+footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d5e6dc;padding:10px;display:flex;gap:8px;justify-content:center}
+footer .utama{background:#1f6f54;color:#fff;flex:1;max-width:360px}
+textarea{width:100%;min-height:160px;font-family:monospace}
+</style>
+</head>
+<body>
+<header><h1>Isi Rentang Ayat per Tema</h1><div>Isi → Salin perubahan → tempel di chat Claude. ~ = judul ringkasan, belum dicocokkan.</div></header>
+<div class="alat"><input id="cari" placeholder="Cari surah atau judul" style="flex:1;min-width:0"><select id="filter"><option value="">Semua</option><option value="kosong">Belum lengkap</option></select></div>
+<main id="daftar"></main>
+<main><textarea id="keluar" hidden readonly></textarea></main>
+<footer><button id="salin" class="utama">Salin perubahan (0)</button><button id="reset">Reset</button></footer>
+<script>
+const DATA=/*DATA*/null, KUNCI="peta-depag";
+let draf={};try{draf=JSON.parse(localStorage.getItem(KUNCI))||{}}catch(e){}
+const simpan=()=>{try{localStorage.setItem(KUNCI,JSON.stringify(draf))}catch(e){}hitung()};
+const el=(t,a={},...c)=>{const e=Object.assign(document.createElement(t),a);e.append(...c);return e};
+const teksRentang=(d,k)=>d?d+"-"+(k||"?"):"?";
+function perintah(){
+  const out=[];
+  for(const S of DATA){
+    for(const x of S.item){
+      const u=draf[x.id];if(!u)continue;
+      const d=u.dari??x.dari??"", k=u.sampai??x.sampai??"";
+      const r=teksRentang(d,k);
+      if(r!==teksRentang(x.dari,x.sampai))out.push(x.id+" = "+r);
+      if(u.judul&&u.judul!==x.judul)out.push(x.id+" judul = "+u.judul);
+      else if(u.ok&&x.ringkas)out.push(x.id+" ok");
+    }
+    for(const ref of [String(S.s).padStart(3,"0"),...S.item.map(x=>x.id)])
+      for(const b of (draf["+"+ref]||[]))if(b.judul)out.push(ref+" + ["+teksRentang(b.dari,b.sampai)+"] "+b.judul);
+  }
+  return out;
+}
+function hitung(){document.getElementById("salin").textContent="Salin perubahan ("+perintah().length+")"}
+function angka(obj,kunci,nilai,maks,ph){
+  return el("input",{type:"number",inputMode:"numeric",min:1,max:maks,placeholder:ph,value:obj[kunci]??nilai??"",
+    oninput(){obj[kunci]=this.value;this.classList.add("ubah");simpan()}});
+}
+function baru(ref,S,wadah){
+  const list=draf["+"+ref]=draf["+"+ref]||[];
+  const tampil=b=>wadah.append(el("div",{className:"i sub"},
+    el("input",{placeholder:"Judul persis dari mushaf",value:b.judul||"",style:"width:100%",oninput(){b.judul=this.value;simpan()}}),
+    el("div",{className:"r"},angka(b,"dari","",S.ayat,"dari"),angka(b,"sampai","",S.ayat,"sampai"))));
+  list.forEach(tampil);
+  return ()=>{const b={};list.push(b);tampil(b)};
+}
+function isi(S,d){
+  for(const x of S.item){
+    const u=draf[x.id]=draf[x.id]||{};
+    const tambahan=el("div");
+    const tambah=x.sub?null:baru(x.id,S,tambahan);
+    const r=el("div",{className:"r"},angka(u,"dari",x.dari,S.ayat,"dari"),angka(u,"sampai",x.sampai,S.ayat,"sampai"));
+    if(x.ringkas)r.append(el("button",{textContent:"Ubah judul",onclick(){const v=prompt("Judul persis dari mushaf",u.judul||x.judul);if(v){u.judul=v.trim();judul.textContent=u.judul;simpan()}}}));
+    if(tambah)r.append(el("button",{textContent:"+ Subtema",onclick:tambah}));
+    const judul=el("div",{textContent:(u.judul||x.judul)+(x.ringkas&&!u.judul?" ~":"")});
+    d.append(el("div",{className:"i"+(x.sub?" sub":"")},el("div",{className:"id",textContent:x.id+(x.hlm?" · hlm "+x.hlm:"")}),judul,r),tambahan);
+  }
+  const ref=String(S.s).padStart(3,"0"),w=el("div"),t=baru(ref,S,w);
+  d.append(w,el("div",{className:"r",style:"padding-bottom:10px"},el("button",{textContent:"+ Tema",onclick:t})));
+}
+function tampil(){
+  const q=document.getElementById("cari").value.toLowerCase(),f=document.getElementById("filter").value,m=document.getElementById("daftar");
+  m.textContent="";
+  for(const S of DATA){
+    const penuh=S.item.filter(x=>x.dari&&x.sampai).length;
+    if(f&&penuh===S.item.length)continue;
+    if(q&&!(S.nama+" "+S.item.map(x=>x.judul).join(" ")).toLowerCase().includes(q))continue;
+    const d=el("details",{},el("summary",{},el("span",{textContent:S.nama}),el("small",{textContent:penuh+"/"+S.item.length})));
+    d.addEventListener("toggle",()=>{if(d.open&&!d.dataset.ok){d.dataset.ok=1;isi(S,d)}});
+    m.append(d);
+  }
+}
+document.getElementById("cari").oninput=tampil;document.getElementById("filter").onchange=tampil;
+document.getElementById("salin").onclick=()=>{
+  const t=perintah().join("\n"),a=document.getElementById("keluar");if(!t)return alert("Belum ada perubahan.");
+  a.value=t;a.hidden=false;a.select();a.scrollIntoView();
+  if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>alert("Tersalin. Tempel di chat Claude."),()=>alert("Salin teks dari kotak di bawah."));
+  else alert("Salin teks dari kotak di bawah.");
+};
+document.getElementById("reset").onclick=()=>{if(confirm("Hapus semua isian yang belum dikirim?")){draf={};simpan();tampil()}};
+tampil();hitung();
+</script>
+</body>
+</html>
