@@ -40,7 +40,7 @@ textarea{width:100%;min-height:160px;font-family:monospace;font-size:1rem}
 </style>
 </head>
 <body>
-<header><div><h1>Isi Rentang Ayat per Tema</h1><div>Isi → Salin perubahan → tempel di chat Claude. ~ = judul ringkasan, belum dicocokkan.</div></div><button id="aa" class="bulat" aria-label="Ukuran huruf">Aa</button></header>
+<header><div><h1>Isi Rentang Ayat per Tema</h1><div>Isi → Salin perubahan → tempel di chat Claude. Judul mengikuti Daftar Judul terjemahan Depag.</div></div><button id="aa" class="bulat" aria-label="Ukuran huruf">Aa</button></header>
 <div id="panel-huruf" class="panel" hidden>
   <div class="r"><button id="kecil" aria-label="Perkecil">A−</button><input id="geser" type="range" min="13" max="28" step="1" aria-label="Ukuran huruf"><button id="besar" aria-label="Perbesar">A+</button></div>
   <div class="r" style="justify-content:space-between;margin-top:6px"><span id="angka-huruf" class="contoh"></span><button id="normal">Normal</button></div>
@@ -50,7 +50,7 @@ textarea{width:100%;min-height:160px;font-family:monospace;font-size:1rem}
 <main><textarea id="keluar" hidden readonly></textarea></main>
 <footer><button id="salin" class="utama">Salin perubahan (0)</button><button id="reset">Reset</button></footer>
 <script>
-const DATA=/*DATA*/null, KUNCI="peta-depag";
+const DATA=/*DATA*/null, KUNCI="peta-depag-v2";
 let draf={};try{draf=JSON.parse(localStorage.getItem(KUNCI))||{}}catch(e){}
 const norm=t=>(t||"").toLowerCase().replace(/[^a-z0-9]/g,"");
 for(const S of DATA)for(const ref of [String(S.s).padStart(3,"0"),...S.item.map(x=>x.id)])
@@ -81,7 +81,7 @@ function angka(obj,kunci,nilai,maks,ph){
     oninput(){obj[kunci]=this.value;this.classList.add("ubah");simpan()}});
 }
 const kode=s=>String(s).padStart(3,"0");
-const urut=l=>[...l].sort((a,b)=>(+a.dari||999)-(+b.dari||999));
+const urut=l=>l.every(a=>+a.dari)?[...l].sort((a,b)=>a.dari-b.dari):[...l];
 function kartuBaru(S,list,b,sub){
   const wadah=el("div",{className:"i"+(sub?" sub":"")},
     el("input",{placeholder:"Judul persis dari mushaf",value:b.judul||"",style:"width:100%",oninput(){b.judul=this.value;simpan()}}),
