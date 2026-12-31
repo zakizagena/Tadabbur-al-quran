@@ -2,8 +2,8 @@
 
 Sumber tunggal rentang ayat per tema. Diperbarui lewat `scripts/peta_depag.py`; formulir isian: `docs/peta.html`.
 
-- Format: `- ID [dari-sampai] Judul ~ {hlm}`. Baris menjorok = subtema.
 - `[?]` rentang belum diisi. `[11-?]` awal sudah diketahui, akhir belum.
+- Format: `- ID [dari-sampai] Judul ~ {hlm}`. Baris menjorok = subtema.
 - `~` judul masih ringkasan dari daftar awal; cocokkan dengan mushaf sebelum dipakai sebagai judul Kemenag/Depag.
 - `{hlm}` halaman mushaf terjemahan Depag. Bila beberapa entri memakai angka yang sama, itu rentang halaman gabungan.
 - Jangan menebak rentang. Jumlah ayat per surah diambil dari data/quran/.
@@ -103,9 +103,18 @@ Sumber tunggal rentang ayat per tema. Diperbarui lewat `scripts/peta_depag.py`; 
 - 017.04 [?] Kisah Musa ~ {hlm 424–441}
 
 ## 018 Al-Kahfi (110 ayat) · Juz 15-16
-- 018.01 [?] Ashhaabul Kahfi ~ {hlm 443–455}
-- 018.02 [?] Da'wah ~ {hlm 443–455}
-- 018.03 [?] Musa & Khidhr ~ {hlm 443–455}
+- 018.07 [1-8] ANCAMAN TERHADAP TUHAN PUNYA ANAK. ~
+- 018.01 [9-26] KISAH ASHHAABUL KAHFI. ~ {hlm 443–455}
+- 018.02 [27-31] PETUNJUK-PETUNJUK TENTANG DA'WAH. ~ {hlm 443–455}
+- 018.08 [32-46] Tamsil kehidupan dunia dan orang-orang yang tertipu padanya. ~
+- 018.09 [47-53] Beberapa kejadian pada hari kiamat dan kedurhakaan iblis. ~
+- 018.10 [54-59] Akibat tidak mengindahkan peringatan-peringatan Allah ﷻ. ~
+- 018.03 [60-82] NABI MUSA A.S. MENCARI ILMU. ~ {hlm 443–455}
+  - 018.11 [60-70] Nabi Musa a.s. bertemu dengan Khidhr a.s. ~
+  - 018.12 [71-73] Khidhr membocorkan perahu. ~
+  - 018.13 [74-76] Khidhr membunuh seorang anak. ~
+  - 018.14 [77-78] Khidhr membetulkan dinding rumah. ~
+  - 018.15 [79-82] Hikmah-hikmah dari perbuatan Khidhr. ~
 - 018.04 [?] Dzul Qurnain ~ {hlm 455–460}
 - 018.05 [?] Balasan Amal ~ {hlm 455–460}
 - 018.06 [?] Ilmu Allah ~ {hlm 455–460}

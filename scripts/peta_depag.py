@@ -70,11 +70,10 @@ def rentang(teks):
     return (int(d) if d.isdigit() else None), (int(k) if k.isdigit() else None)
 
 def rapikan(lines):
-    """Urutkan saudara menurut ayat awal, hanya bila semuanya sudah punya ayat awal."""
+    """Urutkan saudara menurut ayat awal; yang belum berentang tetap di belakang sesuai urutan semula."""
     awal = lambda l: int(m[1]) if (m := re.search(r"\[(\d+)-", l)) else None
     def urut(grup):
-        kunci = [awal(g[0]) for g in grup]
-        return sorted(grup, key=lambda g: awal(g[0])) if None not in kunci else grup
+        return sorted(grup, key=lambda g: awal(g[0]) or 999)
     out, i = [], 0
     while i < len(lines):
         if not lines[i].lstrip().startswith("- "):
