@@ -151,6 +151,17 @@ function tombolP2(S,x){
     this.closest("tr").after(tr);tr.querySelector(".salin-k2").click();
   }});
 }
+/* tombol daftar tema: salin perintah untuk menampilkan daftar tema satu surah */
+function tombolDaftar(S,d,kepala){
+  return el("button",{className:"k2 k2-surah",textContent:"☰",title:"Salin perintah daftar tema",ariaLabel:"Salin perintah daftar tema "+S.nama,onclick(e){
+    e.preventDefault();e.stopPropagation();d.open=true;if(!d.dataset.ok){d.dataset.ok=1;gambar(S,d)}
+    const nama=S.nama.split(" (")[0].replace(/^\d+\s+/,"");
+    const teks="Tampilkan daftar tema Surah "+nama+" (surah "+S.s+") dari knowledge/K5-peta-daftar-isi.md versi terbaru di repo: ID, judul persis, rentang ayat, semua subtema, dan pecahan hafalan dari data/pecahan/ bila ada (ditandai \"pecahan\"). Jadikan baseline sesi ini dan jangan mengubah rentang.";
+    d.querySelectorAll(".perintah-k2").forEach(e=>e.remove());
+    const kotak=kotakPerintah(teks,"perintah-k2",()=>kotak.remove());
+    kepala.after(kotak);kotak.querySelector(".salin-k2").click();
+  }});
+}
 function kotakPerintah(teks,kelas,tutup){
   const kotak=el("textarea",{readOnly:true,value:teks}),status=el("div",{textContent:"Menyalin…"});
   const ikon=el("button",{className:"salin-k2",textContent:"📋",title:"Salin",ariaLabel:"Salin perintah"});
@@ -375,6 +386,7 @@ function tampil(){
     const kepala=el("summary",{},el("span",{textContent:S.nama}),el("small",{textContent:penuh+"/"+S.item.length}),tbl);
     const d=el("details",{},kepala);
     tbl.onclick=e=>{e.preventDefault();e.stopPropagation();d.open=true;if(!d.dataset.ok){d.dataset.ok=1;gambar(S,d)}k2Surah(S,d,kepala)};
+    tbl.before(tombolDaftar(S,d,kepala));
     d.addEventListener("toggle",()=>{if(d.open&&!d.dataset.ok){d.dataset.ok=1;gambar(S,d)}});
     m.append(d);
   }
