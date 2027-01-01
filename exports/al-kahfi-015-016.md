@@ -32,19 +32,27 @@
 * كَذِبًا = kebohongan
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **بِسُلْطَٰنٍۭ** Hujah atau bukti. _(saddi, katsir)_
+➡️ Lafaz **بِسُلْطَٰنٍۭ بَيِّنٍ** Sulthan bayyin berarti hujah yang jelas. As-Sa'di dan Al-Baghawi menjelaskan para pemuda menuntut bukti atas peribadatan kaumnya, dan bukti itu tidak mungkin mereka datangkan. _(saddi, baghawi, thabari)_
 
-➡️ Lafaz **ٱفْتَرَىٰ** Mengada-adakan dusta, yaitu menisbatkan sekutu kepada Allah. _(muyassar, saddi)_
+➡️ Lafaz **فَمَنْ أَظْلَمُ** Fa man azhlamu berarti siapakah yang lebih zalim. Bentuknya pertanyaan, maksudnya tidak ada yang lebih zalim; Al-Muyassar menerangkannya demikian. _(muyassar, saddi)_
+
+➡️ Lafaz **ٱفْتَرَىٰ** Iftara berarti mengada-adakan dusta. Ath-Thabari menjelaskannya sebagai mereka-reka kebohongan atas Allah dengan menjadikan sekutu bagi-Nya. _(thabari, muyassar)_
 
 #### **🧠💭 TADABBUR AYAT 15**
-Keyakinan harus berdiri di atas dalil, bukan kebiasaan orang banyak.
+Banyaknya orang yang melakukan sesuatu bukan dalil. Ibadah harus berdiri di atas bukti yang jelas.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Syirik adalah kedustaan atas nama Allah dan kezaliman paling besar.
+➡️ **Pesan Utama:** As-Sa'di menjelaskan bahwa setelah menyebut nikmat iman, para pemuda itu menoleh kepada keadaan kaumnya dan membenci kesyirikan mereka. Keyakinan tanpa hujah itu adalah kedustaan atas nama Allah dan kezaliman paling besar.
 
-➡️ **Muhasabah:** Adakah kebiasaan yang saya ikuti hanya karena lingkungan melakukannya?
+➡️ **Ma'rifatullah:** Hanya Allah yang berhak diibadahi, dan tidak ada sekutu bagi-Nya. Menetapkan hak itu kepada selain-Nya berarti berdusta atas-Nya.
 
-➡️ **Amal:** Periksa dalil satu kebiasaan ibadah Anda.
+➡️ **Dimensi Hati:** Iman membuat hati berani menilai kebiasaan lingkungan dengan timbangan dalil, sekalipun itu kebiasaan kaum sendiri.
+
+➡️ **Muhasabah:** Adakah keyakinan atau kebiasaan ibadah yang saya ikuti hanya karena keluarga atau lingkungan melakukannya? Pernahkah saya berbicara tentang agama tanpa dasar?
+
+➡️ **Amal:** Periksa dalil satu kebiasaan ibadah Anda kepada sumber yang tepercaya. Sebelum menyampaikan hal agama, pastikan dulu dasarnya.
+
+➡️ **Kaitan Ayat:** Ayat 14 memuat ikrar tauhid, ayat 15 menolak lawannya karena tanpa dalil.
 
 ---
 
@@ -76,18 +84,26 @@ Keyakinan harus berdiri di atas dalil, bukan kebiasaan orang banyak.
 * مِّرْفَقًا = sesuatu yang berguna
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **ٱعْتَزَلْتُمُوهُمْ** Memisahkan diri, dalam agama dan kemudian secara fisik. _(saddi, katsir)_
+➡️ Lafaz **ٱعْتَزَلْتُمُوهُمْ** I'tazaltumuhum berarti kalian menjauhi mereka. As-Sa'di dan Ibnu Katsir menjelaskan perpisahan dalam agama disusul perpisahan secara badan. _(saddi, katsir)_
 
-➡️ Lafaz **مِّرْفَقًا** Sesuatu yang bermanfaat untuk urusan hidup. _(muyassar, katsir)_
+➡️ Lafaz **يَنشُرْ لَكُمْ رَبُّكُم مِّن رَّحْمَتِهِۦ** Yansyur lakum rabbukum min rahmatihi berarti Rabb kalian membentangkan rahmat-Nya. Al-Muyassar dan Ibnu Katsir menerangkan rahmat itu melindungi mereka. _(muyassar, katsir, baghawi)_
+
+➡️ Lafaz **مِّرْفَقًا** Mirfaq berarti sesuatu yang dimanfaatkan dan memudahkan. Al-Muyassar menjelaskannya sebagai kemudahan urusan berupa sebab-sebab penghidupan. _(muyassar, baghawi, gharib)_
 
 #### **🧠💭 TADABBUR AYAT 16**
-Meninggalkan sesuatu demi Allah ﷻ disertai keyakinan bahwa Dia akan mencukupi.
+Siapa meninggalkan sesuatu demi menjaga agamanya, hendaknya berharap penuh kepada Allah ﷻ. Gua yang sempit menjadi tempat turunnya rahmat dan kemudahan.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** As-Sa'di: mereka berlepas dari daya sendiri, berlindung kepada Allah, dan yakin Dia akan menolong.
+➡️ **Pesan Utama:** As-Sa'di menjelaskan mereka menggabungkan tiga hal: berlepas dari daya dan kekuatan sendiri, berdoa memohon kebaikan urusan, dan yakin Allah akan melakukannya. Allah pun menjaga agama dan badan mereka.
 
-➡️ **Dimensi Hati:** Ibnu Katsir: menjauh disyariatkan saat agama terancam fitnah; di luar itu tidak, karena akan meninggalkan jamaah dan Jum'at. Beliau membawakan hadis Bukhari dari Abu Sa'id tentang lari membawa agama dari fitnah.
+➡️ **Ma'rifatullah:** Allah Maha Pemberi rahmat dan kemudahan. Dia menyiapkan sebab yang tidak disangka bagi hamba yang berlindung kepada-Nya.
 
-➡️ **Amal:** Jauhi satu sumber maksiat hari ini, misalnya satu akun atau tempat.
+➡️ **Dimensi Hati:** Tawakal tidak meninggalkan ikhtiar: mereka tetap bergerak ke gua, lalu menggantungkan hasilnya kepada Allah.
+
+➡️ **Muhasabah:** Apa yang berat saya tinggalkan padahal merusak agama saya? Ketika mengambil keputusan demi taat, apakah saya lebih banyak cemas daripada berharap kepada Allah?
+
+➡️ **Amal:** Jauhi satu sumber maksiat hari ini, misalnya satu akun atau tempat. Setelah itu berdoalah memohon rahmat dan kemudahan urusan.
+
+➡️ **Kaitan Ayat:** Doa pada ayat 10 dijawab dalam keyakinan pada ayat ini. Ibnu Katsir menegaskan menyendiri disyariatkan ketika agama terancam fitnah, bukan di luar itu, karena akan meninggalkan shalat jamaah dan Jum'at.
 
 ---
