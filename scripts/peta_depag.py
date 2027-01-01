@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Kelola knowledge/K5-peta-daftar-isi.md (sumber tunggal rentang ayat per tema).
+Setiap dijalankan juga merakit docs/peta.html dan knowledge/K6-peta-daftar-isi-depag.md.
   python3 scripts/peta_depag.py                 cek lalu rakit docs/peta.html
   python3 scripts/peta_depag.py terap ubah.txt  terapkan perintah, cek, rakit
 Perintah (satu per baris):
@@ -121,6 +122,41 @@ def terap(lines, perintah):
         lines[x["baris"]] = baris(x)
     return rapikan(lines)
 
+K6 = ROOT / "knowledge/K6-peta-daftar-isi-depag.md"
+def rakit_k6(items, nama):
+    penuh = lambda g: sum(1 for x in g if x["dari"] and x["sampai"])
+    out = ["# K6. Peta Tema Al-Qur'an dan Rentang Ayat (Depag)", "",
+           "Berkas ini dirakit otomatis dari K5 oleh `scripts/peta_depag.py`. **Jangan diedit langsung**; "
+           "isi rentang lewat formulir `docs/peta.html`.", "",
+           "- Baris **tebal** = tema; baris berawalan ↳ = subtema.",
+           "- Ayat `?` = belum diisi; `11-?` = ayat akhir belum diketahui.",
+           "- *(pecahan)* = entri tanpa halaman Daftar Judul, yaitu bukan judul dari daftar Depag.",
+           "- Hlm = halaman awal judul di mushaf terjemahan. Muqaddimah dan Penutup tidak dimasukkan.", "",
+           f"**Progres:** {penuh(items)} dari {len(items)} entri sudah berentang lengkap."]
+    kepala = {s: re.fullmatch(r"\d{3} (.*?) \(\d+ ayat\) · Juz (\d+)(?:-(\d+))?", n) for s, n in nama.items()}
+    out += ["", "## Indeks Juz", "", "| Juz | Surah |", "|---|---|"]
+    for j in range(1, 31):
+        isi = [f"{s:03d} {m[1]}" for s, m in sorted(kepala.items()) if int(m[2]) <= j <= int(m[3] or m[2])]
+        out.append(f"| {j} | {', '.join(isi)} |")
+    for s, n in sorted(nama.items()):
+        g = [x for x in items if x["s"] == s]
+        m = kepala[s]
+        juz = f"Juz {m[2]}" + (f"-{m[3]}" if m[3] else "")
+        out += ["", f"## {s:03d}. {m[1]}", "",
+                f"{jumlah_ayat(s)} ayat · {juz} · terisi {penuh(g)}/{len(g)}"]
+        if not g:
+            out += ["", "Belum ada tema di Daftar Judul."]
+            continue
+        out += ["", "| ID | Tema / Subtema | Ayat | Hlm |", "|---|---|---|---|"]
+        for x in g:
+            judul = x["judul"].replace("|", "\\|")
+            judul = f"↳ {judul}" if x["sub"] else f"**{judul}**"
+            if not x["hlm"]: judul += " *(pecahan)*"
+            if x["ringkas"]: judul += " ~"
+            r = f"{x['dari']}-{x['sampai'] or '?'}" if x["dari"] else "?"
+            out.append(f"| {x['id']} | {judul} | {r} | {x['hlm'].replace('hlm ', '')} |")
+    K6.write_text("\n".join(out) + "\n", encoding="utf-8")
+
 def main():
     lines = MD.read_text(encoding="utf-8").splitlines()
     if len(sys.argv) > 2 and sys.argv[1] == "terap":
@@ -135,6 +171,7 @@ def main():
     tpl = (ROOT / "template/peta.html").read_text(encoding="utf-8")
     js = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
     (ROOT / "docs/peta.html").write_text(tpl.replace("/*DATA*/null", js), encoding="utf-8")
+    rakit_k6(items, nama)
     penuh = sum(1 for x in items if x["dari"] and x["sampai"])
     print(f"OK: {len(nama)} surah, {len(items)} entri, {penuh} rentang lengkap, "
           f"{sum(x['ringkas'] for x in items)} judul belum diverifikasi")

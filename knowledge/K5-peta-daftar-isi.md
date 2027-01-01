@@ -522,8 +522,8 @@ Sumber tunggal rentang ayat per tema. Diperbarui lewat `scripts/peta_depag.py`; 
 - 024.01 [?] HUKUM-HUKUM PERZINAAN DAN HUKUM-HUKUM PERGAULAN {hlm 543}
   - 024.02 [?] Hukum perzinaan {hlm 543}
   - 024.03 [?] Hukum menuduh wanita yang baik-baik berzina {hlm 543}
-  - 024.04 [?] Hukum Li'an {hlm 544}
-  - 024.05 [?] Tuduhan yang bohong terhadap Aisyah r.a., Ummul Mu'minin {hlm 544}
+  - 024.04 [6-10] Hukum Li'an {hlm 544}
+  - 024.05 [11-?] Tuduhan yang bohong terhadap Aisyah r.a., Ummul Mu'minin {hlm 544}
   - 024.06 [?] Pedoman untuk memasuki rumah orang lain {hlm 547}
   - 024.07 [?] Pedoman pergaulan antara lain-laki dan wanita yang bukan mahram {hlm 548}
   - 024.08 [?] Anjuran berkawin {hlm 549}

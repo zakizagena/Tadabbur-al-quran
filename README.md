@@ -14,3 +14,9 @@ Sumber tunggal: [knowledge/K5-peta-daftar-isi.md](knowledge/K5-peta-daftar-isi.m
 1. Isi rentang di formulir `docs/peta.html`, lalu **Salin perubahan**.
 2. Tempel di chat, atau simpan ke berkas lalu jalankan `python3 scripts/peta_depag.py terap ubah.txt`.
 3. Bila K5 diedit langsung, jalankan `python3 scripts/peta_depag.py` untuk memeriksa dan merakit ulang.
+
+## K6 (tampilan baca)
+
+[knowledge/K6-peta-daftar-isi-depag.md](knowledge/K6-peta-daftar-isi-depag.md) dirakit otomatis dari K5 setiap kali `scripts/peta_depag.py` dijalankan. Jangan diedit langsung. Setelah berubah, unggah ulang ke Project Knowledge.
+
+Siklus berkala: lihat mushaf terjemahan, isi `docs/peta.html`, **Salin perubahan**, tempel di chat dengan pesan "terapkan dan push".
