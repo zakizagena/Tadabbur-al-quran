@@ -46,7 +46,7 @@ th{background:#e8f3ec;font-size:.8rem;text-align:center;white-space:nowrap}
 .tema tr>*:first-child{position:sticky;left:0;z-index:1;width:var(--kol1);min-width:var(--kol1);max-width:var(--kol1);box-shadow:4px 0 6px -4px #17352a40}
 .tema th:first-child{text-align:left}
 .tema th:nth-child(2),.tema th:nth-child(3){width:3.6em;min-width:3.6em}
-.tema th:nth-child(4){width:9em;min-width:9em}
+.tema th:nth-child(4){width:12em;min-width:12em}
 .tema td{font-size:.9rem}
 .tema .teks{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
 .tema .id{display:none}
@@ -140,6 +140,16 @@ function k2(S,ref,v,tema,tombol){
   const tr=el("tr",{className:"perintah-k2"});
   tr.append(el("td",{colSpan:4},kotakPerintah(teks,"lekat",()=>tr.remove())));
   tombol.closest("tr").after(tr);tr.querySelector(".salin-k2").click();
+}
+/* tombol P2: salin perintah tadabbur satu sub-tema (atau tema tanpa sub-tema) */
+function tombolP2(S,x){
+  return el("button",{className:"kecil k2",textContent:"P2",title:"Salin perintah tadabbur",ariaLabel:"Salin perintah P2 "+x.id,onclick(){
+    const teks="Jalankan P2: Surah "+S.nama.split(" (")[0].replace(/^\d+\s+/,"")+", Subtema "+x.id;
+    document.querySelectorAll(".perintah-k2").forEach(e=>e.remove());
+    const tr=el("tr",{className:"perintah-k2"});
+    tr.append(el("td",{colSpan:4},kotakPerintah(teks,"lekat",()=>tr.remove())));
+    this.closest("tr").after(tr);tr.querySelector(".salin-k2").click();
+  }});
 }
 function kotakPerintah(teks,kelas,tutup){
   const kotak=el("textarea",{readOnly:true,value:teks}),status=el("div",{textContent:"Menyalin…"});
@@ -270,6 +280,7 @@ function gambar(S,d){
     const nilai=()=>({dari:u.dari??x.dari??u.usul,sampai:u.sampai??x.sampai});
     const tambah=sel(tombolSimpan(S,u,nilai),tombolK2(S,x.id,()=>({judul:u.judul||x.judul,dari:u.dari??x.dari??u.usul,sampai:u.sampai??x.sampai}),!x.sub));
     if(!x.sub)tambah.append(el("button",{className:"kecil",textContent:"＋",title:"Ketik subtema",ariaLabel:"Ketik subtema untuk "+x.judul,onclick:()=>ketik(S,x.id,d)}));
+    if(x.dari&&x.sampai&&(x.sub||!S.item[S.item.indexOf(x)+1]?.sub))tambah.prepend(tombolP2(S,x));
     const tr=baris(x.sub,isi,sel(angka(u,"dari",x.dari,S.ayat,"–")),sel(angka(u,"sampai",x.sampai,S.ayat,"–")),tambah);
     tr.kunci=x.id;badan.append(pasang(S,d,tr,u,x,!!x.sub));
     if(!x.sub)badan.append(...daftarBaru(S,x.id,true));
