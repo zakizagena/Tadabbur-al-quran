@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 107-108 ↠ (2)**
+### **✍️ Sub-Tema 30 : Ayat 107-108 ↠ (2)**
 ➥ Syurga Firdaus bagi orang-orang yang beramal shaleh
 
 > **💫✧ Alur Memori Hafalan:** (107) Surga Firdaus → (108) Tak ingin pindah

@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 83-85 ↠ (3)**
+### **✍️ Sub-Tema 22 : Ayat 83-85 ↠ (3)**
 ➥ Kekuasaan yang Allah Berikan kepada Dzulqarnain _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (83) Pertanyaan tentang Dzulqarnain → (84) Diberi sarana → (85) Maka ia menempuh jalan

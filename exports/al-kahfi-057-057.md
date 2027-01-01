@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 57-57 ↠ (1)**
+### **✍️ Sub-Tema 16 : Ayat 57-57 ↠ (1)**
 ➥ Akibat Berpaling dari Peringatan _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (57) Berpaling lalu lupa

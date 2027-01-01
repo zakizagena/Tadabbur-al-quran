@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 22-22 ↠ (1)**
+### **✍️ Sub-Tema 10 : Ayat 22-22 ↠ (1)**
 ➥ Perselisihan tentang Jumlah para Pemuda _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (22) Perselisihan jumlah mereka

@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 52-53 ↠ (2)**
+### **✍️ Sub-Tema 16 : Ayat 52-53 ↠ (2)**
 ➥ Tidak Berdayanya Sekutu dan Neraka di Hadapan Pendosa _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (52) Panggil sekutu-sekutu itu → (53) Melihat neraka

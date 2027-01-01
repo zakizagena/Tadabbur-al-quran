@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 98-101 ↠ (4)**
+### **✍️ Sub-Tema 27 : Ayat 98-101 ↠ (4)**
 ➥ Janji Allah tentang Hancurnya Dinding dan Hari Kiamat _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (98) Ini rahmat dari Rabbku → (99) Sangkakala ditiup → (100) Jahannam ditampakkan → (101) Mata tertutup, tak mau mendengar

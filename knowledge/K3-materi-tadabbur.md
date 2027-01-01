@@ -25,6 +25,12 @@ Satu berkas per unit hafalan (sub-tema atau pecahan): `data/tadabbur/NNN/aaa-bbb
 - **cue_arab** dan **mufradat.kata**: `[mulai dari kata ke-, banyaknya]`.
 - **cue_arab**: pembuka ayat yang paling membantu mengingat (1–3 kata). **cue_makna**: 2–5 kata.
 - **mufradat**: hanya lafaz kunci. Jelaskan makna bahasa lalu kaitkan dengan tafsir.
-- **mendalam**: pilih yang relevan dari Pesan Utama, Ma'rifatullah, Dimensi Hati, Muhasabah, Amal. Sambungan dengan ayat sebelumnya disebut bila membantu hafalan.
+- **mufradat** tiap lafaz: 2–3 kalimat (makna bahasa, makna dalam ayat ini, faedahnya).
+- **tadabbur**: 1–2 kalimat inti.
+- **mendalam** (syarat kedalaman): tiap ayat memuat Pesan Utama, Ma'rifatullah, Dimensi Hati, Muhasabah, dan Amal, masing-masing 2–4 kalimat.
+  - Pesan Utama menyebut apa yang dijelaskan tafsir dan nama kitabnya.
+  - Muhasabah berupa pertanyaan kepada diri; Amal konkret dan bisa dilakukan hari itu.
+  - Tambahkan "Kaitan Ayat" untuk hubungan dengan ayat sebelum atau sesudahnya.
+  - Poin yang tidak didukung tafsir dilewati dan disebut di "Perlu dicek". Jangan memanjangkan dengan pengulangan.
 
 Jangan menulis teks Arab ayat atau terjemahan di JSON; skrip yang mengisinya.

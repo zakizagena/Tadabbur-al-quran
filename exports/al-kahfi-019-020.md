@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 19-20 ↠ (2)**
+### **✍️ Sub-Tema 8 : Ayat 19-20 ↠ (2)**
 ➥ Bangun dari Tidur dan Kehati-hatian Mencari Makanan _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (19) Bangun dan saling bertanya → (20) Bahaya bila ketahuan

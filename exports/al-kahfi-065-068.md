@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 65-68 ↠ (4)**
+### **✍️ Sub-Tema 17 : Ayat 65-68 ↠ (4)**
 ➥ Pertemuan dengan Khidhr dan Permohonan Berguru _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (65) Hamba yang diberi rahmat → (66) Bolehkah aku mengikutimu? → (67) Tidak akan sanggup bersabar → (68) Bagaimana bisa sabar

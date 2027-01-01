@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 58-59 ↠ (2)**
+### **✍️ Sub-Tema 16 : Ayat 58-59 ↠ (2)**
 ➥ Ampunan Allah dan Penangguhan Azab _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (58) Maha Pengampun, penuh rahmat → (59) Negeri yang dibinasakan

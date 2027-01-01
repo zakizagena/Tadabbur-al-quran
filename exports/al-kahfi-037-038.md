@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 37-38 ↠ (2)**
+### **✍️ Sub-Tema 14 : Ayat 37-38 ↠ (2)**
 ➥ Nasihat Sahabat yang Beriman tentang Tauhid _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (37) Ingat asal penciptaan → (38) Dia Rabbku

@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 95-97 ↠ (3)**
+### **✍️ Sub-Tema 26 : Ayat 95-97 ↠ (3)**
 ➥ Pembangunan Dinding Penghalang _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (95) Pemberian Rabbku lebih baik → (96) Besi lalu tembaga → (97) Tak bisa didaki atau dilubangi

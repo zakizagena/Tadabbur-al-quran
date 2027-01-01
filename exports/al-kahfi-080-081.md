@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 80-81 ↠ (2)**
+### **✍️ Sub-Tema 21 : Ayat 80-81 ↠ (2)**
 ➥ Hikmah Terbunuhnya Anak Muda _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (80) Iman orang tua terjaga → (81) Pengganti yang lebih baik

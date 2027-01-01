@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 35-36 ↠ (2)**
+### **✍️ Sub-Tema 14 : Ayat 35-36 ↠ (2)**
 ➥ Pengingkaran Pemilik Kebun terhadap Hari Kiamat _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (35) Mengira kebun abadi → (36) Mengingkari Kiamat

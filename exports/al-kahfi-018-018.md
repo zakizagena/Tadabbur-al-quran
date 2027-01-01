@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 18-18 ↠ (1)**
+### **✍️ Sub-Tema 7 : Ayat 18-18 ↠ (1)**
 ➥ Keadaan para Pemuda selama Tertidur _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (18) Disangka terjaga, padahal tidur

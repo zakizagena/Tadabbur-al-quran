@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 6-8 ↠ (3)**
+### **✍️ Sub-Tema 2 : Ayat 6-8 ↠ (3)**
 ➥ Penghiburan bagi Nabi ﷺ dan Perhiasan Dunia sebagai Ujian _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (6) Jangan binasa karena sedih → (7) Bumi dihias untuk ujian → (8) Semua akan jadi tandus

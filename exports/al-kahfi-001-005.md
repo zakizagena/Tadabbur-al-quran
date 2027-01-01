@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 1-5 ↠ (5)**
+### **✍️ Sub-Tema 1 : Ayat 1-5 ↠ (5)**
 ➥ Al Qur'an sebagai Peringatan dan Kabar Gembira serta Bantahan bahwa Allah Punya Anak _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (1) Pujian atas turunnya Al-Qur'an → (2) Lurus, memberi peringatan → (3) Kekal selamanya → (4) Peringatan atas klaim "anak" → (5) Tanpa ilmu, hanya dusta

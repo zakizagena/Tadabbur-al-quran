@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 78-79 ↠ (2)**
+### **✍️ Sub-Tema 21 : Ayat 78-79 ↠ (2)**
 ➥ Perpisahan dan Hikmah Perahu _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (78) Inilah perpisahan → (79) Perahu orang miskin

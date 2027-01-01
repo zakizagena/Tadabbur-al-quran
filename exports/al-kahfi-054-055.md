@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 54-55 ↠ (2)**
+### **✍️ Sub-Tema 16 : Ayat 54-55 ↠ (2)**
 ➥ Sifat Manusia yang Suka Membantah _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (54) Paling banyak membantah → (55) Menunggu azab nyata

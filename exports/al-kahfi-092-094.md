@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 92-94 ↠ (3)**
+### **✍️ Sub-Tema 25 : Ayat 92-94 ↠ (3)**
 ➥ Aduan Kaum di antara Dua Gunung _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (92) Perjalanan ketiga → (93) Di antara dua gunung → (94) Aduan tentang Ya'juj dan Ma'juj

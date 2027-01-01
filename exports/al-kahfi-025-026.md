@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 25-26 ↠ (2)**
+### **✍️ Sub-Tema 12 : Ayat 25-26 ↠ (2)**
 ➥ Lama Tinggal di Gua dan Ilmu Allah tentangnya _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (25) Tiga ratus tambah sembilan → (26) Allah lebih tahu

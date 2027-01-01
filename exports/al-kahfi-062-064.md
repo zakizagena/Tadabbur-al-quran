@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 62-64 ↠ (3)**
+### **✍️ Sub-Tema 17 : Ayat 62-64 ↠ (3)**
 ➥ Ikan yang Terlupa dan Kembali Menyusuri Jejak _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (62) Bawalah makanan kita → (63) Setan membuat lupa → (64) Itulah yang kita cari

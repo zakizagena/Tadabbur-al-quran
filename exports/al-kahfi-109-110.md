@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 109-110 ↠ (2)**
+### **✍️ Sub-Tema 31 : Ayat 109-110 ↠ (2)**
 ➥ Luasnya Kalimat Allah serta Tauhid dan Amal Saleh _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (109) Laut menjadi tinta → (110) Amal saleh tanpa syirik

@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 102-102 ↠ (1)**
+### **✍️ Sub-Tema 28 : Ayat 102-102 ↠ (1)**
 ➥ Celakalah orang-orang musyrik
 
 > **💫✧ Alur Memori Hafalan:** (102) Sangkaan yang keliru

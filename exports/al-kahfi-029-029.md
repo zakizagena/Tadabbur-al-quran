@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 29-29 ↠ (1)**
+### **✍️ Sub-Tema 13 : Ayat 29-29 ↠ (1)**
 ➥ Kebenaran dari Allah dan Ancaman bagi Orang Zalim _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (29) Kebenaran sudah jelas

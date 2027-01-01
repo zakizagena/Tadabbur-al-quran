@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 47-48 ↠ (2)**
+### **✍️ Sub-Tema 15 : Ayat 47-48 ↠ (2)**
 ➥ Dahsyatnya Hari Manusia Dikumpulkan _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (47) Gunung dijalankan → (48) Datang seperti awal diciptakan

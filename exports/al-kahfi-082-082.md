@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 82-82 ↠ (1)**
+### **✍️ Sub-Tema 21 : Ayat 82-82 ↠ (1)**
 ➥ Hikmah Dinding Dua Anak Yatim _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (82) Ayah yang saleh

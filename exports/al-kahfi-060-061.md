@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 60-61 ↠ (2)**
+### **✍️ Sub-Tema 17 : Ayat 60-61 ↠ (2)**
 ➥ Tekad Nabi Musa Mencari Ilmu _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (60) Tekad mencari ilmu → (61) Ikan yang terlupa

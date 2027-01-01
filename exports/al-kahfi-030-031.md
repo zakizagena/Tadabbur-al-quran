@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 30-31 ↠ (2)**
+### **✍️ Sub-Tema 13 : Ayat 30-31 ↠ (2)**
 ➥ Balasan bagi Orang Beriman dan Beramal Saleh _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (30) Amal tidak disia-siakan → (31) Surga 'Adn

@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 21-21 ↠ (1)**
+### **✍️ Sub-Tema 9 : Ayat 21-21 ↠ (1)**
 ➥ Tersingkapnya Keadaan Mereka sebagai Bukti Kebangkitan _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (21) Disingkap sebagai bukti kebangkitan

@@ -93,9 +93,9 @@ def lengkapi(d):
         })
     return dict(inti=d["inti_tema"], ayat=ayat, penutup=d.get("penutup", {}))
 
-def markdown(nama, u):
+def markdown(no, u):
     x, n = u["isi"], u["sampai"] - u["dari"] + 1
-    L = [f"### **✍️ {nama} : Ayat {u['dari']}-{u['sampai']} ↠ ({n})**", f"➥ {u['judul']}" + (" _(pecahan)_" if u["pecahan"] else ""), "",
+    L = [f"### **✍️ Sub-Tema {no} : Ayat {u['dari']}-{u['sampai']} ↠ ({n})**", f"➥ {u['judul']}" + (" _(pecahan)_" if u["pecahan"] else ""), "",
          "> **💫✧ Alur Memori Hafalan:** " + " → ".join(f"({a['no']}) {a['cue_makna']}" for a in x["ayat"]),
          ">", f"> **🏷️✧ Inti Tema:** {x['inti']}", ""]
     for a in x["ayat"]:
@@ -153,6 +153,7 @@ def main():
             lama.unlink()
         files = ["index.html"] if len(parts) == 1 else [f"part-{i}.html" for i in range(1, len(parts) + 1)]
         daftar = [dict(href=f, dari=p[0]["dari"], sampai=p[-1]["sampai"]) for f, p in zip(files, parts)]
+        nomor_sub = {x["id"]: n for n, x in enumerate((x for t in tema for x in t["sub"]), 1)}
         body.append(f"<details open><summary>{s}. {html.escape(nama)}</summary>")
         for i, (file, part) in enumerate(zip(files, parts)):
             judul = f"{nama}" + (f" · Part {i+1}" if len(parts) > 1 else "")
@@ -173,7 +174,7 @@ def main():
                         if u.get("isi"):
                             body.append(f'<li><a href="{folder}/{file}#u-{u["dari"]}">{label}</a></li>')
                             md = ROOT / "exports"; md.mkdir(exist_ok=True)
-                            (md / f"{slug(nama)}-{u['dari']:03d}-{u['sampai']:03d}.md").write_text(markdown(nama, u), encoding="utf-8")
+                            (md / f"{slug(nama)}-{u['dari']:03d}-{u['sampai']:03d}.md").write_text(markdown(nomor_sub[x["id"]], u), encoding="utf-8")
                         else:
                             body.append(f"<li class=belum>{label} (belum)</li>")
                 body.append("</ul>")

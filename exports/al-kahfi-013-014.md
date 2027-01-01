@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 13-14 ↠ (2)**
+### **✍️ Sub-Tema 4 : Ayat 13-14 ↠ (2)**
 ➥ Keimanan para Pemuda dan Keteguhan Hati Mereka _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (13) Kisah yang benar → (14) Hati diteguhkan, tauhid diucapkan

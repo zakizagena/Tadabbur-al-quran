@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 42-44 ↠ (3)**
+### **✍️ Sub-Tema 14 : Ayat 42-44 ↠ (3)**
 ➥ Kebinasaan Kebun dan Penyesalan Pemiliknya _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (42) Binasa lalu menyesal → (43) Tak ada penolong → (44) Pertolongan milik Allah

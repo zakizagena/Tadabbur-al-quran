@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 77-77 ↠ (1)**
+### **✍️ Sub-Tema 20 : Ayat 77-77 ↠ (1)**
 ➥ Khidhr a.s. membetulkan dinding rumah
 
 > **💫✧ Alur Memori Hafalan:** (77) Menegakkan dinding

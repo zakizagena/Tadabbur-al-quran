@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 23-24 ↠ (2)**
+### **✍️ Sub-Tema 11 : Ayat 23-24 ↠ (2)**
 ➥ Adab Mengucapkan Insya Allah _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (23) Jangan memastikan esok → (24) Insya Allah saat lupa

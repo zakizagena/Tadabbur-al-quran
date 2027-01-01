@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 50-51 ↠ (2)**
+### **✍️ Sub-Tema 15 : Ayat 50-51 ↠ (2)**
 ➥ Kedurhakaan Iblis dan Larangan Menjadikannya Pelindung _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (50) Iblis durhaka → (51) Tak ikut mencipta

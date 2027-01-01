@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 86-88 ↠ (3)**
+### **✍️ Sub-Tema 23 : Ayat 86-88 ↠ (3)**
 ➥ Perjalanan ke Barat dan Keadilan Dzulqarnain _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (86) Sampai ke arah barat → (87) Adapun yang zalim → (88) Adapun yang beriman

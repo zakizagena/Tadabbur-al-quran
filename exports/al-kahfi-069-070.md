@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 69-70 ↠ (2)**
+### **✍️ Sub-Tema 17 : Ayat 69-70 ↠ (2)**
 ➥ Janji Bersabar dan Syarat Berguru _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (69) Insya Allah sabar → (70) Jangan bertanya dulu

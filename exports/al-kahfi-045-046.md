@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 45-46 ↠ (2)**
+### **✍️ Sub-Tema 14 : Ayat 45-46 ↠ (2)**
 ➥ Perumpamaan Kehidupan Dunia dan Amalan yang Kekal _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (45) Dunia seperti tanaman → (46) Amal yang kekal

@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 17-17 ↠ (1)**
+### **✍️ Sub-Tema 6 : Ayat 17-17 ↠ (1)**
 ➥ Penjagaan Allah dari Sinar Matahari di dalam Gua _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (17) Matahari condong dari gua

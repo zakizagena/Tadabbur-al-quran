@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 32-34 ↠ (3)**
+### **✍️ Sub-Tema 14 : Ayat 32-34 ↠ (3)**
 ➥ Dua Kebun dan Kesombongan Pemiliknya _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (32) Perumpamaan dua lelaki → (33) Kebun tanpa kekurangan → (34) Bangga harta dan pengikut

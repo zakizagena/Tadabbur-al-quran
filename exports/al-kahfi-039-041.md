@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 39-41 ↠ (3)**
+### **✍️ Sub-Tema 14 : Ayat 39-41 ↠ (3)**
 ➥ Adab Mensyukuri Nikmat dan Peringatan akan Hilangnya _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (39) Masya Allah, la quwwata → (40) Berharap yang lebih baik → (41) Atau airnya surut

@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 89-91 ↠ (3)**
+### **✍️ Sub-Tema 24 : Ayat 89-91 ↠ (3)**
 ➥ Perjalanan ke Timur _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (89) Lalu jalan berikutnya → (90) Sampai ke arah timur → (91) Diliputi ilmu Allah

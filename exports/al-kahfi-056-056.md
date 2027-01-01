@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 56-56 ↠ (1)**
+### **✍️ Sub-Tema 16 : Ayat 56-56 ↠ (1)**
 ➥ Tugas Para Rasul dan Bantahan Orang Kafir _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (56) Kabar gembira dan peringatan

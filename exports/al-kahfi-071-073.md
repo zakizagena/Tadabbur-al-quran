@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 71-73 ↠ (3)**
+### **✍️ Sub-Tema 18 : Ayat 71-73 ↠ (3)**
 ➥ Khidhr a.s. membocorkan perahu
 
 > **💫✧ Alur Memori Hafalan:** (71) Perahu dilubangi → (72) Bukankah sudah kukatakan → (73) Maafkan karena lupa

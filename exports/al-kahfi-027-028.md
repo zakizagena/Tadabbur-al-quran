@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 27-28 ↠ (2)**
+### **✍️ Sub-Tema 13 : Ayat 27-28 ↠ (2)**
 ➥ Perintah Membaca Wahyu dan Bersabar bersama Orang Beriman _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (27) Bacakan wahyu → (28) Sabar bersama orang saleh

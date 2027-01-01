@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 15-16 ↠ (2)**
+### **✍️ Sub-Tema 5 : Ayat 15-16 ↠ (2)**
 ➥ Penolakan terhadap Kesyirikan Kaumnya dan Berlindung ke Gua _(pecahan)_
 
 > **💫✧ Alur Memori Hafalan:** (15) Kaum tanpa dalil → (16) Ke gua, rahmat menanti

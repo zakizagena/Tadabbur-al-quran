@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 103-106 ↠ (4)**
+### **✍️ Sub-Tema 29 : Ayat 103-106 ↠ (4)**
 ➥ Amat merugilah orang-orang yang terpedaya oleh dirinya sendiri
 
 > **💫✧ Alur Memori Hafalan:** (103) Siapa paling rugi? → (104) Mengira berbuat baik → (105) Tanpa bobot timbangan → (106) Balasan mengolok ayat

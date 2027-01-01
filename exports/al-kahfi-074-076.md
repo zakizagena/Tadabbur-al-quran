@@ -1,4 +1,4 @@
-### **✍️ Al Kahfi : Ayat 74-76 ↠ (3)**
+### **✍️ Sub-Tema 19 : Ayat 74-76 ↠ (3)**
 ➥ Khidhr membunuh seorang pemuda
 
 > **💫✧ Alur Memori Hafalan:** (74) Anak muda dibunuh → (75) Sudah kukatakan kepadamu → (76) Batas uzur

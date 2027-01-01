@@ -67,10 +67,10 @@ docs/        hasil web (dibaca GitHub Pages)
 ### Sesi A: satu kali per surah
 Pastikan rentang surah di K5 lengkap, lalu setujui pecahan di `data/pecahan/NNN.json`.
 
-### Sesi B: beberapa chat per surah (10-25 ayat per chat)
-1. Chat baru: `Jalankan P2: Surah <nama>, Ayat <a-b>`.
+### Sesi B: beberapa chat per surah (satu sub-tema per chat)
+1. Chat baru: `Jalankan P2: Surah <nama>, Subtema <ID>`.
 2. Periksa materi (daftar periksa di bawah).
-3. `Jalankan P3 dan push`.
+3. Setujui dan push. Setelah semua subtema selesai: `Jalankan P3 dan push`.
 
 Kerjakan **satu chat pada satu waktu**; chat berikutnya membaca data yang sudah ada di repo.
 
