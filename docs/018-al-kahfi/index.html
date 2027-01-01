@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al Kahfi</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--body-font-size:16px;--arabic-font-size:24px;--bg:#fbf8ef;--card:#fff;--ink:#17352a;--mute:#5d7268;--green:#1f6f54;--soft:#e6f2ec;--line:#cfe2d8;--gold:#b8943f}
+:root[data-theme=dark]{--bg:#0f1c17;--card:#162720;--ink:#e6efe9;--mute:#9db3a8;--green:#6fc3a0;--soft:#1d362c;--line:#2b4a3d;--gold:#d8b966}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--body-font-size)/1.7 'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:clip;overflow-wrap:break-word}
+nav{position:sticky;top:0;z-index:9999;width:100%;background:var(--card);border-bottom:2px solid var(--line);padding:6px 8px}
+.row{display:flex;gap:6px;justify-content:center;max-width:900px;margin:auto}
+.row+.row{margin-top:6px;justify-content:flex-start;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
+button,.row a{min-height:42px;min-width:44px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--ink);font:600 14px 'Plus Jakarta Sans',system-ui,sans-serif;padding:0 12px;cursor:pointer;touch-action:manipulation}
+.row a{display:inline-flex;align-items:center;text-decoration:none;flex:none}
+button:active,.row a:active{transform:scale(.96)}
+button[aria-pressed=true]{background:var(--green);color:var(--bg)}
+main{max-width:900px;margin:auto;padding:12px}
+section{margin-bottom:14px}
+section,h2,h3,p[id],details[id]{scroll-margin-top:120px}
+.tema{background:var(--green);color:var(--bg);border-radius:12px;padding:10px 14px;font-size:1.05em;margin:22px 0 10px}
+.tema small{display:block;font-weight:400}
+h3.sub{font-size:1em;color:var(--green);margin:16px 0 8px}
+.judul-unit{border-left:5px solid var(--gold);padding-left:10px;margin-bottom:8px}
+.tag{font-size:.7em;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:0 8px;white-space:nowrap}
+.daftar ul{padding-left:18px;margin:4px 0}.daftar li{margin:6px 0}.daftar a{color:var(--green)}.belum{color:var(--mute)}
+input{min-height:42px;width:96px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;padding:0 10px;flex:none}
+.banner{background:linear-gradient(135deg,#1f6f54,#79b596);color:#fff;border-radius:16px;padding:16px;text-align:center}
+.pill{display:inline-block;border:1px solid #ffffff80;border-radius:99px;padding:2px 12px;font-size:.8em}
+.banner h1{font-size:1.35em;margin:8px 0}
+.inti{background:#ffffff24;border-radius:10px;padding:8px 12px;margin-top:8px;text-align:left}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+h2{font-size:1.1em;color:var(--green);margin:0 0 8px}
+.ar{font-family:'Amiri Quran','Scheherazade New','Amiri',serif;font-size:var(--arabic-font-size);line-height:2.2;direction:rtl;text-align:right}
+.num{color:var(--gold);white-space:nowrap}
+details{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-top:8px}
+summary{min-height:46px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:6px 12px;cursor:pointer;font-weight:700;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"▾";color:var(--green);transition:transform .2s;margin-inline-start:auto}
+details[open]>summary::after{transform:rotate(180deg)}
+summary.ar{font-weight:400;justify-content:flex-start;flex-wrap:nowrap}
+summary.ar>span{flex:1;min-width:0}
+summary.ar::after{font-size:18px}
+.isi{padding:4px 12px 12px}
+.kata{display:flex;flex-wrap:wrap;gap:8px;direction:rtl}
+.kata>div{border:1px solid var(--line);background:var(--soft);border-radius:10px;padding:6px 10px;text-align:center;flex:1 1 130px}
+.kata .ar{text-align:center}
+.kata small{display:block;direction:ltr;font-size:.85em}
+.ruj{color:var(--mute);font-size:.8em}
+.alur{display:flex;flex-wrap:wrap;gap:8px;direction:rtl;align-items:stretch}
+.alur .kartu{direction:ltr;border:1px solid var(--line);background:var(--soft);border-radius:10px;padding:8px;flex:0 1 180px;text-align:center}
+.alur .kartu .ar{text-align:center}
+.panah{align-self:center;color:var(--gold);font-size:1.4em}
+.panah::before{content:"←"}
+.rantai{margin-top:12px}
+body.uji .hf{background:var(--line);color:transparent;border-radius:6px;cursor:pointer}
+body.uji .hf.buka{background:none;color:inherit}
+footer{color:var(--mute);font-size:.75em;text-align:center;padding:16px}
+@media (max-width:600px){
+ .kata{display:grid;grid-template-columns:1fr 1fr}
+ .alur{flex-direction:column;direction:ltr}
+ .alur .kartu{flex:none}
+ .panah::before{content:"↓"}
+}
+</style>
+</head>
+<body>
+<nav aria-label="Navigasi cepat">
+ <div class="row">
+  <button data-font-action="body-dec" aria-label="Perkecil teks">T-</button>
+  <button data-font-action="body-inc" aria-label="Perbesar teks">T+</button>
+  <button data-font-action="arab-dec" aria-label="Perkecil teks Arab">ع-</button>
+  <button data-font-action="arab-inc" aria-label="Perbesar teks Arab">ع+</button>
+  <button id="gelap" aria-pressed="false" aria-label="Mode gelap">🌙</button>
+  <button id="uji" aria-pressed="false">🧠 Uji</button>
+ </div>
+ <div class="row" id="menu"></div>
+</nav>
+<main id="app"></main>
+<footer>Teks Arab: Tanzil Project (tanzil.net), CC BY 3.0 · Terjemahan: Qur'an Kemenag RI · Judul bertanda “pecahan” adalah pembagian bantuan AI untuk hafalan, bukan judul mushaf · Per kata, tafsir ringkas, dan tadabbur disusun dengan bantuan AI: periksakan kepada guru.</footer>
+<script>
+const D = {"s":18,"nama":"Al Kahfi","jumlah":110,"tema":[{"id":"018.01","judul":"ANCAMAN TERHADAP KEPERCAYAAN BAHWA TUHAN PUNYA ANAK","dari":1,"sampai":8,"pecahan":false,"sub":[{"id":"018.20","judul":"Al Qur'an sebagai Peringatan dan Kabar Gembira serta Bantahan bahwa Allah Punya Anak","dari":1,"sampai":5,"pecahan":true,"unit":[{"dari":1,"sampai":5,"judul":"Al Qur'an sebagai Peringatan dan Kabar Gembira serta Bantahan bahwa Allah Punya Anak","pecahan":true}]},{"id":"018.21","judul":"Penghiburan bagi Nabi ﷺ dan Perhiasan Dunia sebagai Ujian","dari":6,"sampai":8,"pecahan":true,"unit":[{"dari":6,"sampai":8,"judul":"Penghiburan bagi Nabi ﷺ dan Perhiasan Dunia sebagai Ujian","pecahan":true}]}]},{"id":"018.02","judul":"KISAH ASHHAABUL KAHFI","dari":9,"sampai":26,"pecahan":false,"sub":[{"id":"018.22","judul":"Pengantar Kisah dan Doa para Pemuda di dalam Gua","dari":9,"sampai":12,"pecahan":true,"unit":[{"dari":9,"sampai":12,"judul":"Pengantar Kisah dan Doa para Pemuda di dalam Gua","pecahan":true}]},{"id":"018.23","judul":"Keimanan para Pemuda dan Keteguhan Hati Mereka","dari":13,"sampai":14,"pecahan":true,"unit":[{"dari":13,"sampai":14,"judul":"Keimanan para Pemuda dan Keteguhan Hati Mereka","pecahan":true}]},{"id":"018.24","judul":"Penolakan terhadap Kesyirikan Kaumnya dan Berlindung ke Gua","dari":15,"sampai":16,"pecahan":true,"unit":[{"dari":15,"sampai":16,"judul":"Penolakan terhadap Kesyirikan Kaumnya dan Berlindung ke Gua","pecahan":true}]},{"id":"018.25","judul":"Penjagaan Allah dari Sinar Matahari di dalam Gua","dari":17,"sampai":17,"pecahan":true,"unit":[{"dari":17,"sampai":17,"judul":"Penjagaan Allah dari Sinar Matahari di dalam Gua","pecahan":true}]},{"id":"018.26","judul":"Keadaan para Pemuda selama Tertidur","dari":18,"sampai":18,"pecahan":true,"unit":[{"dari":18,"sampai":18,"judul":"Keadaan para Pemuda selama Tertidur","pecahan":true}]},{"id":"018.27","judul":"Bangun dari Tidur dan Kehati-hatian Mencari Makanan","dari":19,"sampai":20,"pecahan":true,"unit":[{"dari":19,"sampai":20,"judul":"Bangun dari Tidur dan Kehati-hatian Mencari Makanan","pecahan":true}]},{"id":"018.28","judul":"Tersingkapnya Keadaan Mereka sebagai Bukti Kebangkitan","dari":21,"sampai":21,"pecahan":true,"unit":[{"dari":21,"sampai":21,"judul":"Tersingkapnya Keadaan Mereka sebagai Bukti Kebangkitan","pecahan":true}]},{"id":"018.29","judul":"Perselisihan tentang Jumlah para Pemuda","dari":22,"sampai":22,"pecahan":true,"unit":[{"dari":22,"sampai":22,"judul":"Perselisihan tentang Jumlah para Pemuda","pecahan":true}]},{"id":"018.30","judul":"Adab Mengucapkan Insya Allah","dari":23,"sampai":24,"pecahan":true,"unit":[{"dari":23,"sampai":24,"judul":"Adab Mengucapkan Insya Allah","pecahan":true}]},{"id":"018.31","judul":"Lama Tinggal di Gua dan Ilmu Allah tentangnya","dari":25,"sampai":26,"pecahan":true,"unit":[{"dari":25,"sampai":26,"judul":"Lama Tinggal di Gua dan Ilmu Allah tentangnya","pecahan":true}]}]},{"id":"018.03","judul":"PETUNJUK TENTANG DA'WAH","dari":27,"sampai":59,"pecahan":false,"sub":[{"id":"018.04","judul":"Teguran kepada Nabi agar jangan mementingkan orang-orang terkemuka saja dalam berda'wah","dari":27,"sampai":31,"pecahan":false,"unit":[{"dari":27,"sampai":28,"judul":"Perintah Membaca Wahyu dan Bersabar bersama Orang Beriman","pecahan":true},{"dari":29,"sampai":29,"judul":"Kebenaran dari Allah dan Ancaman bagi Orang Zalim","pecahan":true},{"dari":30,"sampai":31,"judul":"Balasan bagi Orang Beriman dan Beramal Saleh","pecahan":true}]},{"id":"018.05","judul":"Tamsil kehidupan dunia dan orang-orang yang tertipu padanya","dari":32,"sampai":46,"pecahan":false,"unit":[{"dari":32,"sampai":34,"judul":"Dua Kebun dan Kesombongan Pemiliknya","pecahan":true},{"dari":35,"sampai":36,"judul":"Pengingkaran Pemilik Kebun terhadap Hari Kiamat","pecahan":true},{"dari":37,"sampai":38,"judul":"Nasihat Sahabat yang Beriman tentang Tauhid","pecahan":true},{"dari":39,"sampai":41,"judul":"Adab Mensyukuri Nikmat dan Peringatan akan Hilangnya","pecahan":true},{"dari":42,"sampai":44,"judul":"Kebinasaan Kebun dan Penyesalan Pemiliknya","pecahan":true},{"dari":45,"sampai":46,"judul":"Perumpamaan Kehidupan Dunia dan Amalan yang Kekal","pecahan":true}]},{"id":"018.06","judul":"Beberapa kejadian pada hari kiamat dan kedurhakaan iblis","dari":47,"sampai":51,"pecahan":false,"unit":[{"dari":47,"sampai":48,"judul":"Dahsyatnya Hari Manusia Dikumpulkan","pecahan":true},{"dari":49,"sampai":49,"judul":"Kitab Catatan Amal","pecahan":true},{"dari":50,"sampai":51,"judul":"Kedurhakaan Iblis dan Larangan Menjadikannya Pelindung","pecahan":true}]},{"id":"018.07","judul":"Akibat tidak mengindahkan peringatan-peringatan Allah ﷻ","dari":52,"sampai":59,"pecahan":false,"unit":[{"dari":52,"sampai":53,"judul":"Tidak Berdayanya Sekutu dan Neraka di Hadapan Pendosa","pecahan":true},{"dari":54,"sampai":55,"judul":"Sifat Manusia yang Suka Membantah","pecahan":true},{"dari":56,"sampai":56,"judul":"Tugas Para Rasul dan Bantahan Orang Kafir","pecahan":true},{"dari":57,"sampai":57,"judul":"Akibat Berpaling dari Peringatan","pecahan":true},{"dari":58,"sampai":59,"judul":"Ampunan Allah dan Penangguhan Azab","pecahan":true}]}]},{"id":"018.08","judul":"NABI MUSA A.S. MENCARI ILMU","dari":60,"sampai":82,"pecahan":false,"sub":[{"id":"018.09","judul":"Nabi Musa a.s. bertemu dengan Khidhr a.s.","dari":60,"sampai":70,"pecahan":false,"unit":[{"dari":60,"sampai":61,"judul":"Tekad Nabi Musa Mencari Ilmu","pecahan":true},{"dari":62,"sampai":64,"judul":"Ikan yang Terlupa dan Kembali Menyusuri Jejak","pecahan":true},{"dari":65,"sampai":68,"judul":"Pertemuan dengan Khidhr dan Permohonan Berguru","pecahan":true},{"dari":69,"sampai":70,"judul":"Janji Bersabar dan Syarat Berguru","pecahan":true}]},{"id":"018.10","judul":"Khidhr a.s. membocorkan perahu","dari":71,"sampai":73,"pecahan":false,"unit":[{"dari":71,"sampai":73,"judul":"Khidhr a.s. membocorkan perahu","pecahan":false}]},{"id":"018.11","judul":"Khidhr membunuh seorang pemuda","dari":74,"sampai":76,"pecahan":false,"unit":[{"dari":74,"sampai":76,"judul":"Khidhr membunuh seorang pemuda","pecahan":false}]},{"id":"018.12","judul":"Khidhr a.s. membetulkan dinding rumah","dari":77,"sampai":77,"pecahan":false,"unit":[{"dari":77,"sampai":77,"judul":"Khidhr a.s. membetulkan dinding rumah","pecahan":false}]},{"id":"018.13","judul":"Hikmah-hikmah dari perbuatan-perbuatan Khidhr a.s.","dari":78,"sampai":82,"pecahan":false,"unit":[{"dari":78,"sampai":79,"judul":"Perpisahan dan Hikmah Perahu","pecahan":true},{"dari":80,"sampai":81,"judul":"Hikmah Terbunuhnya Anak Muda","pecahan":true},{"dari":82,"sampai":82,"judul":"Hikmah Dinding Dua Anak Yatim","pecahan":true}]}]},{"id":"018.14","judul":"DZUL QURNAIN DENGAN YA'JUJ DAN MA'JUJ","dari":83,"sampai":101,"pecahan":false,"sub":[{"id":"018.32","judul":"Kekuasaan yang Allah Berikan kepada Dzulqarnain","dari":83,"sampai":85,"pecahan":true,"unit":[{"dari":83,"sampai":85,"judul":"Kekuasaan yang Allah Berikan kepada Dzulqarnain","pecahan":true}]},{"id":"018.33","judul":"Perjalanan ke Barat dan Keadilan Dzulqarnain","dari":86,"sampai":88,"pecahan":true,"unit":[{"dari":86,"sampai":88,"judul":"Perjalanan ke Barat dan Keadilan Dzulqarnain","pecahan":true}]},{"id":"018.34","judul":"Perjalanan ke Timur","dari":89,"sampai":91,"pecahan":true,"unit":[{"dari":89,"sampai":91,"judul":"Perjalanan ke Timur","pecahan":true}]},{"id":"018.35","judul":"Aduan Kaum di antara Dua Gunung","dari":92,"sampai":94,"pecahan":true,"unit":[{"dari":92,"sampai":94,"judul":"Aduan Kaum di antara Dua Gunung","pecahan":true}]},{"id":"018.36","judul":"Pembangunan Dinding Penghalang","dari":95,"sampai":97,"pecahan":true,"unit":[{"dari":95,"sampai":97,"judul":"Pembangunan Dinding Penghalang","pecahan":true}]},{"id":"018.37","judul":"Janji Allah tentang Hancurnya Dinding dan Hari Kiamat","dari":98,"sampai":101,"pecahan":true,"unit":[{"dari":98,"sampai":101,"judul":"Janji Allah tentang Hancurnya Dinding dan Hari Kiamat","pecahan":true}]}]},{"id":"018.15","judul":"AZAB BAGI ORANG-ORANG MUSYRIK DAN PAHALA BAGI ORANG-ORANG BERIMAN","dari":102,"sampai":108,"pecahan":false,"sub":[{"id":"018.16","judul":"Celakalah orang-orang musyrik","dari":102,"sampai":102,"pecahan":false,"unit":[{"dari":102,"sampai":102,"judul":"Celakalah orang-orang musyrik","pecahan":false}]},{"id":"018.17","judul":"Amat merugilah orang-orang yang terpedaya oleh dirinya sendiri","dari":103,"sampai":106,"pecahan":false,"unit":[{"dari":103,"sampai":106,"judul":"Amat merugilah orang-orang yang terpedaya oleh dirinya sendiri","pecahan":false}]},{"id":"018.18","judul":"Syurga Firdaus bagi orang-orang yang beramal shaleh","dari":107,"sampai":108,"pecahan":false,"unit":[{"dari":107,"sampai":108,"judul":"Syurga Firdaus bagi orang-orang yang beramal shaleh","pecahan":false}]}]},{"id":"018.19","judul":"LUASNYA ILMU ALLAH TIDAK TERHINGGA","dari":109,"sampai":110,"pecahan":false,"sub":[{"id":"018.38","judul":"Luasnya Kalimat Allah serta Tauhid dan Amal Saleh","dari":109,"sampai":110,"pecahan":true,"unit":[{"dari":109,"sampai":110,"judul":"Luasnya Kalimat Allah serta Tauhid dan Amal Saleh","pecahan":true}]}]}],"part":0,"parts":[{"href":"index.html","dari":1,"sampai":110}],"nomor_tema":1};
+const $ = s => document.querySelector(s);
+const e = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const UNIT = D.tema.flatMap(t => t.sub.flatMap(x => x.unit));
+const tag = p => p ? ' <span class="tag">pecahan</span>' : "";
+const rentang = x => x.dari === x.sampai ? `${x.dari}` : `${x.dari}–${x.sampai}`;
+
+// Isi accordion baru dibuat saat dibuka, supaya halaman surah panjang tetap ringan di HP.
+const malas = (judul, kunci, attr="", kls="") => `<details data-k="${kunci}" ${attr}><summary ${kls}>${judul}</summary><div class="isi"></div></details>`;
+const acc = (judul, isi) => `<details><summary>${judul}</summary><div class="isi">${isi}</div></details>`;
+const list = (j, x) => x && x.length ? `<p><b>${j}</b></p><ul>${x.map(i=>`<li>${e(i)}</li>`).join("")}</ul>` : "";
+
+const ISI = {
+ a(u, i){
+  const a = UNIT[u].isi.ayat[i];
+  const kata = `<div class="kata" dir="rtl">${a.per_kata.map(([k,v])=>`<div><div class="ar">${e(k)}</div><small dir="ltr">${e(v)}</small></div>`).join("")}</div>`;
+  const muf = a.mufradat.map(m=>`<p>➡️ <span class="ar" dir="rtl">${e(m.lafaz)}</span> ${e(m.penjelasan)} ${m.rujukan.length?`<span class="ruj">(${e(m.rujukan.join(", "))})</span>`:""}</p>`).join("");
+  const dalam = a.mendalam.map(m=>`<p><b>${e(m.judul)}.</b> ${e(m.isi)}</p>`).join("");
+  return `<p class="ar" dir="rtl"><span class="hf">${e(a.arab)}</span></p><p>❝${e(a.terjemah)}❞</p>`
+    + (a.catatan ? `<p class="ruj">Catatan Kemenag: ${e(a.catatan)}</p>` : "")
+    + acc("💡💬 Per Kata", kata) + acc("✍️🔍 Intisari Tafsir Mufradat", muf)
+    + acc(`🧠💭 Tadabbur Ayat ${a.no}`, `<p>${e(a.tadabbur)}</p>`) + acc("🔎 Tadabbur Mendalam", dalam);
+ },
+ alur(u){
+  const A = UNIT[u].isi.ayat;
+  return `<div class="alur" dir="rtl">${A.map(a=>`<div class="kartu" dir="ltr"><b>Ayat ${a.no}</b><div class="ar" dir="rtl"><span class="hf">${e(a.cue_arab)}</span></div><div>${e(a.cue_makna)}</div></div>`).join('<span class="panah" aria-hidden="true"></span>')}</div>
+  <div class="ar rantai" dir="rtl">${A.map(a=>`<span class="hf">${e(a.cue_arab)}</span> <span class="num">﴿${a.no_arab}﴾</span>`).join(" ← ")}</div>`;
+ },
+ tutup(u){
+  const P = UNIT[u].isi.penutup || {};
+  return `<p>${e(P.ringkasan)}</p>${list("Muhasabah", P.muhasabah)}${list("Amal", P.amal)}`;
+ }
+};
+
+function unit(u){
+  const i = UNIT.indexOf(u), X = u.isi;
+  if (!X) return "";
+  return `<section id="u-${u.dari}">
+  <div class="judul-unit"><b>Ayat ${rentang(u)}</b>${tag(u.pecahan)}<br>➥ ${e(u.judul)}<br><small>🏷️ Inti Tema: ${e(X.inti)}</small></div>
+  <div class="card"><h2>📖 Mushaf</h2><div class="ar" dir="rtl">${X.ayat.map(a=>`<span class="hf">${e(a.arab)}</span> <span class="num">﴿${a.no_arab}﴾</span>`).join(" ")}</div></div>
+  ${X.ayat.map((a,j)=>malas(`<span>${e(a.header)}</span>`, `a.${i}.${j}`, `id="ayat-${a.no}"`, 'class="ar" dir="rtl"')).join("")}
+  ${malas("💫 Alur Memori Hafalan", `alur.${i}`)}${malas("🤲 Penutup Tadabbur", `tutup.${i}`)}
+  </section>`;
+}
+
+const ada = UNIT.filter(u=>u.isi).reduce((n,u)=>n+u.sampai-u.dari+1, 0);
+const total = D.tema.at(-1).sampai - D.tema[0].dari + 1;
+const partNav = D.parts.length > 1 ? `<p class="card">${D.parts.map((p,i)=> i===D.part ? `<b>Part ${i+1} (${p.dari}–${p.sampai})</b>` : `<a href="${p.href}">Part ${i+1} (${p.dari}–${p.sampai})</a>`).join(" · ")}</p>` : "";
+
+$("#app").innerHTML = `
+<section class="banner">
+ <span class="pill">Tadabbur Surah ke-${D.s}</span>
+ <h1>✨${e(D.nama)}${D.parts.length>1?` · Part ${D.part+1}`:""}✨</h1>
+ <div class="inti">Materi tersedia: ${ada} dari ${total} ayat</div>
+</section>
+${partNav}
+<section id="daftar" class="card daftar"><h2>🗂️ Daftar Tema</h2>
+${D.tema.map((t,n)=>`<details><summary>Tema ${D.nomor_tema+n} · Ayat ${rentang(t)}<br>${e(t.judul)}</summary><div class="isi"><ul>${t.sub.flatMap(x=>x.unit).map(u=>`<li class="${u.isi?"":"belum"}"><a href="#u-${u.dari}">Ayat ${rentang(u)}</a> · ${e(u.judul)}${tag(u.pecahan)}${u.isi?"":" (belum)"}</li>`).join("")}</ul></div></details>`).join("")}
+</section>
+${D.tema.map((t,n)=>`<h2 class="tema" id="t-${n}"><small>Tema ${D.nomor_tema+n} · Ayat ${rentang(t)}</small>${e(t.judul)}${tag(t.pecahan)}</h2>` + t.sub.map(x=>{
+  const kepala = x.unit.length===1 && x.unit[0].judul===x.judul ? "" : `<h3 class="sub">🔸 ${e(x.judul)} · Ayat ${rentang(x)}${tag(x.pecahan)}</h3>`;
+  const isi = x.unit.map(u => u.isi ? unit(u) : `<p class="belum" id="u-${u.dari}">Ayat ${rentang(u)} · ${e(u.judul)}${tag(u.pecahan)} — materi belum tersedia</p>`).join("");
+  return kepala + isi;
+}).join("")).join("")}
+${partNav}`;
+
+$("#menu").innerHTML = `<input id="loncat" type="number" inputmode="numeric" min="1" max="${D.jumlah}" placeholder="Ayat…" aria-label="Lompat ke ayat"><a href="#daftar">🗂️ Daftar</a>`
+  + D.tema.map((t,n)=>`<a href="#t-${n}">T${D.nomor_tema+n}: ${rentang(t)}</a>`).join("");
+
+function isiAccordion(d){
+  if (!d.dataset.k || d.dataset.ok) return;
+  const [jenis, u, i] = d.dataset.k.split(".");
+  d.querySelector(":scope>.isi").innerHTML = ISI[jenis](+u, +i);
+  d.dataset.ok = 1;
+}
+document.addEventListener("toggle", ev => { if (ev.target.open) isiAccordion(ev.target); }, true);
+
+function buka(){
+  const el = document.getElementById(location.hash.slice(1));
+  if (!el) return;
+  if (el.tagName === "DETAILS"){ isiAccordion(el); el.open = true; }
+  el.scrollIntoView();
+}
+addEventListener("hashchange", buka);
+
+$("#loncat").addEventListener("change", ev => {
+  const n = +ev.target.value;
+  const p = D.parts.findIndex(x => n >= x.dari && n <= x.sampai);
+  if (p < 0) return;
+  const u = UNIT.find(x => n >= x.dari && n <= x.sampai);
+  const id = p !== D.part || (u && u.isi) ? `ayat-${n}` : `u-${u.dari}`;
+  if (p !== D.part) location.href = `${D.parts[p].href}#${id}`;
+  else if (location.hash === "#"+id) buka();
+  else location.hash = id;
+});
+
+const store = {get(k){try{return localStorage.getItem(k)}catch(_){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(_){}}};
+const F = {body:{v:"--body-font-size",d:16,min:13,max:22,s:1}, arab:{v:"--arabic-font-size",d:24,min:18,max:38,s:2}};
+function setFont(k, n){ const f=F[k]; f.n=Math.min(f.max,Math.max(f.min,n)); document.documentElement.style.setProperty(f.v,f.n+"px"); store.set(k,f.n); }
+for (const k in F) setFont(k, Number(store.get(k)) || F[k].d);
+function toggle(btn, on){ btn.setAttribute("aria-pressed", on); }
+function theme(on){ document.documentElement.dataset.theme = on?"dark":"light"; toggle($("#gelap"),on); store.set("gelap", on?1:0); }
+theme(store.get("gelap")==="1");
+
+// "click" sudah mencakup ketukan di layar sentuh; menambah "touchend" akan membuat tombol jalan dua kali.
+document.addEventListener("click", ev => {
+  const t = ev.target;
+  const f = t.closest("[data-font-action]");
+  if (f){ const [k,a]=f.dataset.fontAction.split("-"); setFont(k, F[k].n + (a==="inc"?F[k].s:-F[k].s)); return; }
+  if (t.closest("#gelap")) return theme(document.documentElement.dataset.theme!=="dark");
+  if (t.closest("#uji")){ const on=document.body.classList.toggle("uji"); toggle($("#uji"),on); document.querySelectorAll(".hf.buka").forEach(x=>x.classList.remove("buka")); return; }
+  const h = t.closest(".hf");
+  if (h && document.body.classList.contains("uji")) h.classList.toggle("buka");
+});
+buka();
+</script>
+</body>
+</html>

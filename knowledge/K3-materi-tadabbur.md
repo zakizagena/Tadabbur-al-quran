@@ -1,10 +1,9 @@
 # K3. Skema Materi Tadabbur
 
-Berkas: `data/tadabbur/NNN-x-y.json` (contoh: `055-1-1.json`). Contoh lengkap: `contoh/tadabbur-055-1-1.json`.
+Satu berkas per unit hafalan (sub-tema atau pecahan): `data/tadabbur/NNN/aaa-bbb.json` (contoh: `data/tadabbur/018/001-005.json`). Contoh lengkap: `contoh/tadabbur-055-1-1.json`.
 
 ```json
-{"surah": 55, "sub": "1.1", "dari": 1, "sampai": 4,
- "judul": "salin dari peta",
+{"surah": 55, "dari": 1, "sampai": 4,
  "inti_tema": "satu kalimat padat",
  "ayat": [{
    "no": 2,
@@ -20,6 +19,7 @@ Berkas: `data/tadabbur/NNN-x-y.json` (contoh: `055-1-1.json`). Contoh lengkap: `
 ```
 
 ## Cara mengisi
+- Judul tidak ditulis di sini; skrip mengambilnya dari K5 atau berkas pecahan.
 - **Nomor kata** mengikuti keluaran `scripts/ayat.py`.
 - **per_kata**: `[jumlah kata, arti]`, berurutan, totalnya harus sama dengan jumlah kata ayat. Gabungkan frasa hanya bila artinya tidak bisa dipisah. Huruf muqaththa'ah satu kesatuan.
 - **cue_arab** dan **mufradat.kata**: `[mulai dari kata ke-, banyaknya]`.

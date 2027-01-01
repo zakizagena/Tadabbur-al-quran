@@ -20,7 +20,15 @@ button,.row a{min-height:42px;min-width:44px;border:1px solid var(--line);border
 button:active,.row a:active{transform:scale(.96)}
 button[aria-pressed=true]{background:var(--green);color:var(--bg)}
 main{max-width:900px;margin:auto;padding:12px}
-section{scroll-margin-top:110px;margin-bottom:14px}
+section{margin-bottom:14px}
+section,h2,h3,p[id],details[id]{scroll-margin-top:120px}
+.tema{background:var(--green);color:var(--bg);border-radius:12px;padding:10px 14px;font-size:1.05em;margin:22px 0 10px}
+.tema small{display:block;font-weight:400}
+h3.sub{font-size:1em;color:var(--green);margin:16px 0 8px}
+.judul-unit{border-left:5px solid var(--gold);padding-left:10px;margin-bottom:8px}
+.tag{font-size:.7em;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:0 8px;white-space:nowrap}
+.daftar ul{padding-left:18px;margin:4px 0}.daftar li{margin:6px 0}.daftar a{color:var(--green)}.belum{color:var(--mute)}
+input{min-height:42px;width:96px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;padding:0 10px;flex:none}
 .banner{background:linear-gradient(135deg,#1f6f54,#79b596);color:#fff;border-radius:16px;padding:16px;text-align:center}
 .pill{display:inline-block;border:1px solid #ffffff80;border-radius:99px;padding:2px 12px;font-size:.8em}
 .banner h1{font-size:1.35em;margin:8px 0}
@@ -73,46 +81,103 @@ footer{color:var(--mute);font-size:.75em;text-align:center;padding:16px}
  <div class="row" id="menu"></div>
 </nav>
 <main id="app"></main>
-<footer>Teks Arab: Tanzil Project (tanzil.net), CC BY 3.0 · Terjemahan: Qur'an Kemenag RI · Per kata, tafsir ringkas, dan tadabbur disusun dengan bantuan AI: periksakan kepada guru.</footer>
+<footer>Teks Arab: Tanzil Project (tanzil.net), CC BY 3.0 · Terjemahan: Qur'an Kemenag RI · Judul bertanda “pecahan” adalah pembagian bantuan AI untuk hafalan, bukan judul mushaf · Per kata, tafsir ringkas, dan tadabbur disusun dengan bantuan AI: periksakan kepada guru.</footer>
 <script>
 const D = /*DATA*/null;
 const $ = s => document.querySelector(s);
 const e = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const acc = (judul, isi, extra="") => `<details ${extra}><summary>${judul}</summary><div class="isi">${isi}</div></details>`;
-const jml = D.sampai - D.dari + 1;
+const UNIT = D.tema.flatMap(t => t.sub.flatMap(x => x.unit));
+const tag = p => p ? ' <span class="tag">pecahan</span>' : "";
+const rentang = x => x.dari === x.sampai ? `${x.dari}` : `${x.dari}–${x.sampai}`;
 
-function ayat(a){
+// Isi accordion baru dibuat saat dibuka, supaya halaman surah panjang tetap ringan di HP.
+const malas = (judul, kunci, attr="", kls="") => `<details data-k="${kunci}" ${attr}><summary ${kls}>${judul}</summary><div class="isi"></div></details>`;
+const acc = (judul, isi) => `<details><summary>${judul}</summary><div class="isi">${isi}</div></details>`;
+const list = (j, x) => x && x.length ? `<p><b>${j}</b></p><ul>${x.map(i=>`<li>${e(i)}</li>`).join("")}</ul>` : "";
+
+const ISI = {
+ a(u, i){
+  const a = UNIT[u].isi.ayat[i];
   const kata = `<div class="kata" dir="rtl">${a.per_kata.map(([k,v])=>`<div><div class="ar">${e(k)}</div><small dir="ltr">${e(v)}</small></div>`).join("")}</div>`;
   const muf = a.mufradat.map(m=>`<p>➡️ <span class="ar" dir="rtl">${e(m.lafaz)}</span> ${e(m.penjelasan)} ${m.rujukan.length?`<span class="ruj">(${e(m.rujukan.join(", "))})</span>`:""}</p>`).join("");
   const dalam = a.mendalam.map(m=>`<p><b>${e(m.judul)}.</b> ${e(m.isi)}</p>`).join("");
-  const isi = `<p class="ar" dir="rtl"><span class="hf">${e(a.arab)}</span></p><p>❝${e(a.terjemah)}❞</p>`
+  return `<p class="ar" dir="rtl"><span class="hf">${e(a.arab)}</span></p><p>❝${e(a.terjemah)}❞</p>`
     + (a.catatan ? `<p class="ruj">Catatan Kemenag: ${e(a.catatan)}</p>` : "")
     + acc("💡💬 Per Kata", kata) + acc("✍️🔍 Intisari Tafsir Mufradat", muf)
     + acc(`🧠💭 Tadabbur Ayat ${a.no}`, `<p>${e(a.tadabbur)}</p>`) + acc("🔎 Tadabbur Mendalam", dalam);
-  return `<section id="ayat-${a.no}"><details><summary class="ar" dir="rtl"><span>${e(a.header)}</span></summary><div class="isi">${isi}</div></details></section>`;
+ },
+ alur(u){
+  const A = UNIT[u].isi.ayat;
+  return `<div class="alur" dir="rtl">${A.map(a=>`<div class="kartu" dir="ltr"><b>Ayat ${a.no}</b><div class="ar" dir="rtl"><span class="hf">${e(a.cue_arab)}</span></div><div>${e(a.cue_makna)}</div></div>`).join('<span class="panah" aria-hidden="true"></span>')}</div>
+  <div class="ar rantai" dir="rtl">${A.map(a=>`<span class="hf">${e(a.cue_arab)}</span> <span class="num">﴿${a.no_arab}﴾</span>`).join(" ← ")}</div>`;
+ },
+ tutup(u){
+  const P = UNIT[u].isi.penutup || {};
+  return `<p>${e(P.ringkasan)}</p>${list("Muhasabah", P.muhasabah)}${list("Amal", P.amal)}`;
+ }
+};
+
+function unit(u){
+  const i = UNIT.indexOf(u), X = u.isi;
+  if (!X) return "";
+  return `<section id="u-${u.dari}">
+  <div class="judul-unit"><b>Ayat ${rentang(u)}</b>${tag(u.pecahan)}<br>➥ ${e(u.judul)}<br><small>🏷️ Inti Tema: ${e(X.inti)}</small></div>
+  <div class="card"><h2>📖 Mushaf</h2><div class="ar" dir="rtl">${X.ayat.map(a=>`<span class="hf">${e(a.arab)}</span> <span class="num">﴿${a.no_arab}﴾</span>`).join(" ")}</div></div>
+  ${X.ayat.map((a,j)=>malas(`<span>${e(a.header)}</span>`, `a.${i}.${j}`, `id="ayat-${a.no}"`, 'class="ar" dir="rtl"')).join("")}
+  ${malas("💫 Alur Memori Hafalan", `alur.${i}`)}${malas("🤲 Penutup Tadabbur", `tutup.${i}`)}
+  </section>`;
 }
 
-const P = D.penutup || {};
-const list = (j, x) => x && x.length ? `<p><b>${j}</b></p><ul>${x.map(i=>`<li>${e(i)}</li>`).join("")}</ul>` : "";
+const ada = UNIT.filter(u=>u.isi).reduce((n,u)=>n+u.sampai-u.dari+1, 0);
+const total = D.tema.at(-1).sampai - D.tema[0].dari + 1;
+const partNav = D.parts.length > 1 ? `<p class="card">${D.parts.map((p,i)=> i===D.part ? `<b>Part ${i+1} (${p.dari}–${p.sampai})</b>` : `<a href="${p.href}">Part ${i+1} (${p.dari}–${p.sampai})</a>`).join(" · ")}</p>` : "";
 
 $("#app").innerHTML = `
-<section id="tema" class="banner">
- <span class="pill">Tadabbur Surah : ${e(D.nama)} &gt;&gt; Sub-Tema ${e(D.sub)}</span>
- <h1>✨${e(D.nama)} : Ayat ${D.dari}–${D.sampai} (${jml})✨</h1>
- <div>➥ ${e(D.judul)}</div>
- <div class="inti">🏷️✧ Inti Tema: ${e(D.inti_tema)}</div>
+<section class="banner">
+ <span class="pill">Tadabbur Surah ke-${D.s}</span>
+ <h1>✨${e(D.nama)}${D.parts.length>1?` · Part ${D.part+1}`:""}✨</h1>
+ <div class="inti">Materi tersedia: ${ada} dari ${total} ayat</div>
 </section>
-<section id="mushaf" class="card"><h2>📖 Mushaf</h2>
- <div class="ar" dir="rtl">${D.ayat.map(a=>`<span class="hf">${e(a.arab)}</span> <span class="num">﴿${a.no_arab}﴾</span>`).join(" ")}</div>
+${partNav}
+<section id="daftar" class="card daftar"><h2>🗂️ Daftar Tema</h2>
+${D.tema.map((t,n)=>`<details><summary>Tema ${D.nomor_tema+n} · Ayat ${rentang(t)}<br>${e(t.judul)}</summary><div class="isi"><ul>${t.sub.flatMap(x=>x.unit).map(u=>`<li class="${u.isi?"":"belum"}"><a href="#u-${u.dari}">Ayat ${rentang(u)}</a> · ${e(u.judul)}${tag(u.pecahan)}${u.isi?"":" (belum)"}</li>`).join("")}</ul></div></details>`).join("")}
 </section>
-${D.ayat.map(ayat).join("")}
-<section id="alur">${acc("💫 Alur Memori Hafalan", `
- <div class="alur" dir="rtl">${D.ayat.map(a=>`<div class="kartu" dir="ltr"><b>Ayat ${a.no}</b><div class="ar" dir="rtl"><span class="hf">${e(a.cue_arab)}</span></div><div>${e(a.cue_makna)}</div></div>`).join('<span class="panah" aria-hidden="true"></span>')}</div>
- <div class="ar rantai" dir="rtl">${D.ayat.map(a=>`<span class="hf">${e(a.cue_arab)}</span> <span class="num">﴿${a.no_arab}﴾</span>`).join(" ← ")}</div>`)}</section>
-<section id="penutup">${acc("🤲 Penutup Tadabbur", `<p>${e(P.ringkasan)}</p>${list("Muhasabah", P.muhasabah)}${list("Amal", P.amal)}`)}</section>`;
+${D.tema.map((t,n)=>`<h2 class="tema" id="t-${n}"><small>Tema ${D.nomor_tema+n} · Ayat ${rentang(t)}</small>${e(t.judul)}${tag(t.pecahan)}</h2>` + t.sub.map(x=>{
+  const kepala = x.unit.length===1 && x.unit[0].judul===x.judul ? "" : `<h3 class="sub">🔸 ${e(x.judul)} · Ayat ${rentang(x)}${tag(x.pecahan)}</h3>`;
+  const isi = x.unit.map(u => u.isi ? unit(u) : `<p class="belum" id="u-${u.dari}">Ayat ${rentang(u)} · ${e(u.judul)}${tag(u.pecahan)} — materi belum tersedia</p>`).join("");
+  return kepala + isi;
+}).join("")).join("")}
+${partNav}`;
 
-$("#menu").innerHTML = [["tema","Tema"],["mushaf","📖 Mushaf"],...D.ayat.map(a=>["ayat-"+a.no,"Ayat "+a.no]),["alur","💫 Alur Hafalan"],["penutup","Penutup Tadabbur"]]
-  .map(([i,t])=>`<a href="#${i}" data-go="${i}">${t}</a>`).join("");
+$("#menu").innerHTML = `<input id="loncat" type="number" inputmode="numeric" min="1" max="${D.jumlah}" placeholder="Ayat…" aria-label="Lompat ke ayat"><a href="#daftar">🗂️ Daftar</a>`
+  + D.tema.map((t,n)=>`<a href="#t-${n}">T${D.nomor_tema+n}: ${rentang(t)}</a>`).join("");
+
+function isiAccordion(d){
+  if (!d.dataset.k || d.dataset.ok) return;
+  const [jenis, u, i] = d.dataset.k.split(".");
+  d.querySelector(":scope>.isi").innerHTML = ISI[jenis](+u, +i);
+  d.dataset.ok = 1;
+}
+document.addEventListener("toggle", ev => { if (ev.target.open) isiAccordion(ev.target); }, true);
+
+function buka(){
+  const el = document.getElementById(location.hash.slice(1));
+  if (!el) return;
+  if (el.tagName === "DETAILS"){ isiAccordion(el); el.open = true; }
+  el.scrollIntoView();
+}
+addEventListener("hashchange", buka);
+
+$("#loncat").addEventListener("change", ev => {
+  const n = +ev.target.value;
+  const p = D.parts.findIndex(x => n >= x.dari && n <= x.sampai);
+  if (p < 0) return;
+  const u = UNIT.find(x => n >= x.dari && n <= x.sampai);
+  const id = p !== D.part || (u && u.isi) ? `ayat-${n}` : `u-${u.dari}`;
+  if (p !== D.part) location.href = `${D.parts[p].href}#${id}`;
+  else if (location.hash === "#"+id) buka();
+  else location.hash = id;
+});
 
 const store = {get(k){try{return localStorage.getItem(k)}catch(_){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(_){}}};
 const F = {body:{v:"--body-font-size",d:16,min:13,max:22,s:1}, arab:{v:"--arabic-font-size",d:24,min:18,max:38,s:2}};
@@ -130,10 +195,9 @@ document.addEventListener("click", ev => {
   if (t.closest("#gelap")) return theme(document.documentElement.dataset.theme!=="dark");
   if (t.closest("#uji")){ const on=document.body.classList.toggle("uji"); toggle($("#uji"),on); document.querySelectorAll(".hf.buka").forEach(x=>x.classList.remove("buka")); return; }
   const h = t.closest(".hf");
-  if (h && document.body.classList.contains("uji")) return h.classList.toggle("buka");
-  const go = t.closest("[data-go]");
-  if (go){ const d=document.getElementById(go.dataset.go).querySelector(":scope>details"); if(d) d.open=true; }
+  if (h && document.body.classList.contains("uji")) h.classList.toggle("buka");
 });
+buka();
 </script>
 </body>
 </html>

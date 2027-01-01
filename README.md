@@ -1,6 +1,6 @@
 # Tadabbur Al-Qur'an
 
-Portal tadabbur dan hafalan per sub-tema.
+Portal tadabbur dan hafalan: satu halaman per surah, dibagi per tema dan sub-tema.
 
 - Mulai dari [panduan/00-MASTER-DESIGN.md](panduan/00-MASTER-DESIGN.md).
 - Rakit portal: `python3 scripts/build.py` (Python 3, tanpa pustaka tambahan).

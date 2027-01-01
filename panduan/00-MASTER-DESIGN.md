@@ -1,7 +1,7 @@
 # Master Design, Roadmap, dan Langkah Kerja: Tadabbur Al-Qur'an
 
 ## 1. Tujuan
-Portal web tadabbur untuk memahami dan menghafal Al-Qur'an per sub-tema. Satu sesi chat menghasilkan satu halaman. Semua berkas disimpan di `zakizagena/tadabbur-al-quran` dan ditayangkan dengan GitHub Pages.
+Portal web tadabbur untuk memahami dan menghafal Al-Qur'an per sub-tema. Satu surah menjadi satu halaman, diisi bertahap lewat beberapa chat. Semua berkas disimpan di `zakizagena/tadabbur-al-quran` dan ditayangkan dengan GitHub Pages.
 
 ## 2. Keputusan desain
 
@@ -18,14 +18,13 @@ Portal web tadabbur untuk memahami dan menghafal Al-Qur'an per sub-tema. Satu se
 ## 3. Arsitektur
 
 ```
-Lampiran mushaf ──P1──► data/peta/NNN.json
-                              │
-Teks Utsmani + tafsir ──P2──► data/tadabbur/NNN-x-y.json
-                              │
-                        P3: scripts/build.py
-                              ├─► docs/NNN-surah/surah-sub-tema-x-y.html
-                              ├─► docs/index.html   (portal)
-                              └─► exports/*.md      (untuk Notion)
+K5 (tema, sub-tema) + data/pecahan/NNN.json ──┐
+Teks Utsmani + tafsir ──P2──► data/tadabbur/NNN/aaa-bbb.json
+                                              │
+                        P3: scripts/build.py ◄┘
+                              ├─► docs/NNN-surah/index.html  (satu halaman per surah)
+                              ├─► docs/index.html            (portal)
+                              └─► exports/*.md               (untuk Notion)
 ```
 
 ## 4. Struktur repo
@@ -35,11 +34,11 @@ panduan/     desain dan instruksi project
 knowledge/   standar yang diunggah ke Project Knowledge
 prompts/     P1, P2, P3
 data/quran/  teks dan terjemahan (jangan diedit)
-data/peta/   peta tema per surah
-data/tadabbur/  materi per sub-tema
-template/    halaman.html, portal.html
-scripts/     ayat.py, tafsir.py, build.py
-contoh/      contoh uji (tidak ikut tayang)
+data/pecahan/   pecahan hafalan per surah
+data/tadabbur/  materi, satu folder per surah
+data/bagian.json  surah yang dipecah per part
+template/    halaman.html, portal.html, peta.html
+scripts/     ayat.py, baris.py, tafsir.py, peta_depag.py, build.py
 docs/        hasil web (dibaca GitHub Pages)
 ```
 
@@ -66,18 +65,14 @@ docs/        hasil web (dibaca GitHub Pages)
 6. Di pengaturan Capabilities, aktifkan eksekusi kode dan izinkan akses `github.com` serta `raw.githubusercontent.com`.
 
 ### Sesi A: satu kali per surah
-1. Chat baru di project, lampirkan halaman Daftar Isi dan halaman mushaf surah tersebut.
-2. Ketik: `Jalankan P1 untuk Surah <nama>`.
-3. Cocokkan judul dan batas ayat dengan mushaf, minta koreksi bila perlu.
-4. Simpan `NNN.json` ke `data/peta/` di GitHub **dan** ke Project Knowledge.
+Pastikan rentang surah di K5 lengkap, lalu setujui pecahan di `data/pecahan/NNN.json`.
 
-### Sesi B: satu per sub-tema (satu halaman web)
-1. Chat baru, ketik: `Jalankan P2: Surah <nama>, Sub-Tema <x.y>`.
+### Sesi B: beberapa chat per surah (10-25 ayat per chat)
+1. Chat baru: `Jalankan P2: Surah <nama>, Ayat <a-b>`.
 2. Periksa materi (daftar periksa di bawah).
-3. Ketik: `Jalankan P3`.
-4. Unggah `data/tadabbur/…json`, halaman HTML, dan `docs/index.html` ke GitHub.
+3. `Jalankan P3 dan push`.
 
-Jalankan **satu Sesi B pada satu waktu**, atau pastikan data sebelumnya sudah terunggah. Indeks dirakit dari data yang ada di repo.
+Kerjakan **satu chat pada satu waktu**; chat berikutnya membaca data yang sudah ada di repo.
 
 ## 7. Daftar periksa sebelum tayang
 - Rentang ayat sama dengan peta tema.

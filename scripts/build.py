@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
-"""Validasi peta + data tadabbur, lalu rakit HTML, Markdown (Notion), dan indeks portal.
-Pakai: python3 scripts/build.py            (semua)
+"""Validasi lalu rakit satu halaman per surah, Markdown (Notion), dan indeks portal.
+Sumber: K5 (tema/subtema), data/pecahan/ (pecahan hafalan), data/tadabbur/NNN/ (materi per unit),
+data/bagian.json (surah yang dipecah per part: {"2": [ayat akhir part 1, part 2]}).
+Pakai: python3 scripts/build.py
 """
 import html, json, re, sys
 from common import ROOT, load, jumlah_ayat, kata_ayat, terjemah, angka_arab, slug
+import peta_depag
 
+BATAS_HALAMAN = 1_000_000  # byte; di atas ini sarankan dipecah per part
 errors = []
 def cek(ok, msg):
     if not ok:
@@ -14,28 +18,52 @@ def cek(ok, msg):
 def sambung(blok, awal, akhir, label):
     n = awal
     for b in blok:
-        cek(b["dari"] == n, f"{label} {b['no']}: mulai ayat {b['dari']}, seharusnya {n}")
-        cek(b["sampai"] >= b["dari"], f"{label} {b['no']}: rentang terbalik")
+        if not cek(b["dari"] is not None and b["sampai"] is not None, f"{label}: rentang belum lengkap di K5"):
+            return
+        cek(b["dari"] == n, f"{label}: mulai ayat {b['dari']}, seharusnya {n}")
         n = b["sampai"] + 1
     cek(n == akhir + 1, f"{label}: berakhir di ayat {n-1}, seharusnya {akhir}")
 
-def cek_peta(p):
-    s = p["surah"]
-    sambung(p["tema"], 1, jumlah_ayat(s), f"surah {s} tema")
-    for t in p["tema"]:
-        if cek(bool(t.get("sub")), f"surah {s} tema {t['no']}: belum punya sub-tema"):
-            sambung(t["sub"], t["dari"], t["sampai"], f"surah {s} sub-tema")
+def susun(s, items, pecahan):
+    """Pohon tema -> subtema -> unit (unit = satu berkas materi)."""
+    tema = []
+    for x in (i for i in items if i["s"] == s):
+        node = dict(id=x["id"], judul=x["judul"], dari=x["dari"], sampai=x["sampai"], pecahan=not x["hlm"])
+        if x["sub"]:
+            tema[-1]["sub"].append(node)
+        else:
+            tema.append(dict(node, sub=[]))
+    cek(bool(tema), f"surah {s}: belum ada tema di K5")
+    sambung(tema, 1, jumlah_ayat(s), f"surah {s} tema")
+    sisa = dict(pecahan)
+    for t in tema:
+        if not t["sub"]:
+            t["sub"] = [{k: t[k] for k in ("id", "judul", "dari", "sampai", "pecahan")}]
+        sambung(t["sub"], t["dari"], t["sampai"], f"{t['id']} subtema")
+        for u in t["sub"]:
+            bagi = sisa.pop(u["id"], None)
+            if bagi:
+                u["unit"] = [dict(dari=d, sampai=k, judul=j, pecahan=True) for d, k, j in bagi]
+                sambung(u["unit"], u["dari"], u["sampai"], f"{u['id']} pecahan")
+            else:
+                u["unit"] = [{k: u[k] for k in ("dari", "sampai", "judul", "pecahan")}]
+    cek(not sisa, f"surah {s}: ID pecahan tidak ada di K5: {', '.join(sisa)}")
+    return tema
 
-def cek_tadabbur(d, peta, nama_file):
-    s = d["surah"]
-    sub = next((x for t in peta.get(s, {}).get("tema", []) for x in t["sub"] if x["no"] == d["sub"]), None)
-    if cek(sub is not None, f"{nama_file}: sub-tema {d['sub']} tidak ada di peta surah {s}"):
-        cek((sub["dari"], sub["sampai"]) == (d["dari"], d["sampai"]), f"{nama_file}: rentang beda dengan peta")
-    cek([a["no"] for a in d["ayat"]] == list(range(d["dari"], d["sampai"] + 1)),
-        f"{nama_file}: daftar ayat tidak lengkap/tidak urut")
+def potong(w, r):
+    return " ".join(w[r[0] - 1 : r[0] - 1 + r[1]])
+
+def cek_materi(d, s, unit, nama):
+    if not cek(d.get("surah") == s and (d.get("dari"), d.get("sampai")) == (unit["dari"], unit["sampai"]),
+               f"{nama}: surah/rentang di dalam berkas tidak cocok dengan nama berkas"):
+        return
+    cek(bool(d.get("inti_tema")), f"{nama}: 'inti_tema' kosong")
+    if not cek([a["no"] for a in d["ayat"]] == list(range(d["dari"], d["sampai"] + 1)),
+               f"{nama}: daftar ayat tidak lengkap/tidak urut"):
+        return
     for a in d["ayat"]:
         n = len(kata_ayat(s, a["no"]))
-        tag = f"{nama_file} ayat {a['no']}"
+        tag = f"{nama} ayat {a['no']}"
         cek(sum(j for j, _ in a["per_kata"]) == n, f"{tag}: per_kata mencakup {sum(j for j,_ in a['per_kata'])} dari {n} kata")
         cek(all(j > 0 and arti.strip() for j, arti in a["per_kata"]), f"{tag}: per_kata kosong")
         for r in [a["cue_arab"]] + [m["kata"] for m in a["mufradat"]]:
@@ -43,20 +71,17 @@ def cek_tadabbur(d, peta, nama_file):
         for k in ("cue_makna", "tadabbur", "mendalam", "mufradat"):
             cek(bool(a.get(k)), f"{tag}: '{k}' kosong")
 
-def potong(w, r):
-    return " ".join(w[r[0] - 1 : r[0] - 1 + r[1]])
-
 def lengkapi(d):
     """Tambahkan seluruh teks Arab & terjemahan dari data sumber (tidak pernah dari AI)."""
     s = d["surah"]
-    out = dict(d, ayat=[])
+    ayat = []
     for a in d["ayat"]:
         w = kata_ayat(s, a["no"])
         t, fn = terjemah(s, a["no"])
         pk, i = [], 0
         for j, arti in a["per_kata"]:
             pk.append([" ".join(w[i:i+j]), arti]); i += j
-        out["ayat"].append({
+        ayat.append({
             "no": a["no"], "no_arab": angka_arab(a["no"]), "arab": " ".join(w),
             "header": (f"⟪{a['no']}⟫💫 {w[0]}🌟" if len(w) == 1
                        else f"⟪{a['no']}⟫💫 {' '.join(w[:2])} ⋯⋯ ⇚ {w[-1]}🌟"),
@@ -66,13 +91,13 @@ def lengkapi(d):
             "tadabbur": a["tadabbur"], "mendalam": a["mendalam"],
             "cue_arab": potong(w, a["cue_arab"]), "cue_makna": a["cue_makna"],
         })
-    return out
+    return dict(inti=d["inti_tema"], ayat=ayat, penutup=d.get("penutup", {}))
 
-def markdown(x):
-    n = x["sampai"] - x["dari"] + 1
-    L = [f"### **✍️ Sub-Tema {x['sub']} : Ayat {x['dari']}-{x['sampai']} ↠ ({n})**", f"➥ {x['judul']}", "",
+def markdown(nama, u):
+    x, n = u["isi"], u["sampai"] - u["dari"] + 1
+    L = [f"### **✍️ {nama} : Ayat {u['dari']}-{u['sampai']} ↠ ({n})**", f"➥ {u['judul']}" + (" _(pecahan)_" if u["pecahan"] else ""), "",
          "> **💫✧ Alur Memori Hafalan:** " + " → ".join(f"({a['no']}) {a['cue_makna']}" for a in x["ayat"]),
-         ">", f"> **🏷️✧ Inti Tema:** {x['inti_tema']}", ""]
+         ">", f"> **🏷️✧ Inti Tema:** {x['inti']}", ""]
     for a in x["ayat"]:
         L += [f"### **{a['header']}**", "&nbsp;", f"**{a['arab']}**", "", f"❝{a['terjemah']}❞", "", "**💡💬 Per Kata**"]
         L += [f"* {k} = {v}" for k, v in a["per_kata"]]
@@ -83,46 +108,76 @@ def markdown(x):
         L += ["---", ""]
     return "\n".join(L)
 
+def bagi_part(tema, s, batas):
+    if not batas:
+        return [tema]
+    akhir = {t["sampai"] for t in tema}
+    cek(batas == sorted(set(batas)) and all(b in akhir for b in batas[:]) and batas[-1] < jumlah_ayat(s),
+        f"bagian.json surah {s}: batas harus ayat terakhir suatu tema, urut, sebelum akhir surah")
+    tepi = [0] + batas + [jumlah_ayat(s)]
+    return [[t for t in tema if a < t["sampai"] <= b] for a, b in zip(tepi, tepi[1:])]
+
 def main():
-    peta = {}
-    for f in sorted((ROOT / "data/peta").glob("*.json")):
-        p = load(f); cek_peta(p); peta[p["surah"]] = p
-    data = []
-    for f in sorted((ROOT / "data/tadabbur").glob("*.json")):
-        d = load(f); before = len(errors)
-        cek_tadabbur(d, peta, f.name)
-        if len(errors) == before:
-            data.append(d)
+    lines = peta_depag.MD.read_text(encoding="utf-8").splitlines()
+    items, nama_k5, galat = peta_depag.parse(lines)
+    errors.extend(peta_depag.cek(items, galat))
+    batas = load(ROOT / "data/bagian.json")
+
+    pilih = {int(f.stem) for f in (ROOT / "data/pecahan").glob("*.json")}
+    pilih |= {int(d.name) for d in (ROOT / "data/tadabbur").glob("[0-9]*") if any(d.glob("*.json"))}
+    surah = []
+    for s in sorted(pilih):
+        f = ROOT / f"data/pecahan/{s:03d}.json"
+        tema = susun(s, items, load(f)["pecah"] if f.exists() else {})
+        nama = re.sub(r" \(\d+ ayat\).*", "", nama_k5[s][4:])
+        units = {f"{u['dari']:03d}-{u['sampai']:03d}": u for t in tema for x in t["sub"] for u in x["unit"]
+                 if u["dari"] and u["sampai"]}
+        for m in sorted((ROOT / f"data/tadabbur/{s:03d}").glob("*.json")):
+            label = f"{s:03d}/{m.name}"
+            if not cek(m.stem in units, f"{label}: tidak ada unit dengan rentang ini di peta/pecahan"):
+                continue
+            d, before = load(m), len(errors)
+            cek_materi(d, s, units[m.stem], label)
+            if len(errors) == before:
+                units[m.stem]["isi"] = lengkapi(d)
+        surah.append((s, nama, tema, bagi_part(tema, s, batas.get(str(s), []))))
     if errors:
         print("GAGAL VALIDASI:\n- " + "\n- ".join(errors)); sys.exit(1)
 
     tpl = (ROOT / "template/halaman.html").read_text(encoding="utf-8")
-    pages = {}
-    for d in data:
-        p = peta[d["surah"]]
-        x = lengkapi(dict(d, nama=p["nama"]))
-        folder = f"{d['surah']:03d}-{slug(p['nama'])}"
-        name = f"{slug(p['nama'])}-sub-tema-{d['sub'].replace('.', '-')}"
-        out = ROOT / "docs" / folder; out.mkdir(parents=True, exist_ok=True)
-        js = json.dumps(x, ensure_ascii=False).replace("<", "\\u003c")
-        title = f"{p['nama']} {d['dari']}–{d['sampai']} · Sub-Tema {d['sub']}"
-        page = tpl.replace("{{TITLE}}", html.escape(title)).replace("/*DATA*/null", js)
-        (out / f"{name}.html").write_text(page, encoding="utf-8")
-        md = ROOT / "exports"; md.mkdir(exist_ok=True)
-        (md / f"{name}.md").write_text(markdown(x), encoding="utf-8")
-        pages[(d["surah"], d["sub"])] = f"{folder}/{name}.html"
-        print("OK", f"docs/{folder}/{name}.html")
-
     body = []
-    for s, p in sorted(peta.items()):
-        body.append(f"<details><summary>{s}. {html.escape(p['nama'])}</summary>")
-        for t in p["tema"]:
-            body.append(f"<h3>Tema {t['no']} · Ayat {t['dari']}–{t['sampai']}<br>{html.escape(t['judul'])}</h3><ul>")
-            for u in t["sub"]:
-                label = f"{u['no']} · Ayat {u['dari']}–{u['sampai']} · {html.escape(u['judul'])}"
-                href = pages.get((s, u["no"]))
-                body.append(f'<li><a href="{href}">{label}</a></li>' if href else f"<li class=belum>{label} (belum)</li>")
-            body.append("</ul>")
+    for s, nama, tema, parts in surah:
+        folder = f"{s:03d}-{slug(nama)}"
+        out = ROOT / "docs" / folder; out.mkdir(parents=True, exist_ok=True)
+        for lama in out.glob("*.html"):
+            lama.unlink()
+        files = ["index.html"] if len(parts) == 1 else [f"part-{i}.html" for i in range(1, len(parts) + 1)]
+        daftar = [dict(href=f, dari=p[0]["dari"], sampai=p[-1]["sampai"]) for f, p in zip(files, parts)]
+        body.append(f"<details open><summary>{s}. {html.escape(nama)}</summary>")
+        for i, (file, part) in enumerate(zip(files, parts)):
+            judul = f"{nama}" + (f" · Part {i+1}" if len(parts) > 1 else "")
+            data = dict(s=s, nama=nama, jumlah=jumlah_ayat(s), tema=part, part=i, parts=daftar,
+                        nomor_tema=tema.index(part[0]) + 1)
+            js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+            page = tpl.replace("{{TITLE}}", html.escape(judul)).replace("/*DATA*/null", js)
+            (out / file).write_text(page, encoding="utf-8")
+            ukuran = len(page.encode())
+            print(f"OK docs/{folder}/{file} ({ukuran/1000:.0f} KB)")
+            if ukuran > BATAS_HALAMAN:
+                print(f"SARAN: {folder}/{file} lebih dari 1 MB, pertimbangkan dipecah di data/bagian.json")
+            for t in part:
+                body.append(f"<h3>Ayat {t['dari']}–{t['sampai']}<br>{html.escape(t['judul'])}</h3><ul>")
+                for x in t["sub"]:
+                    for u in x["unit"]:
+                        label = f"Ayat {u['dari']}–{u['sampai']} · {html.escape(u['judul'])}" + (" <small>(pecahan)</small>" if u["pecahan"] else "")
+                        if u.get("isi"):
+                            body.append(f'<li><a href="{folder}/{file}#u-{u["dari"]}">{label}</a></li>')
+                            md = ROOT / "exports"; md.mkdir(exist_ok=True)
+                            (md / f"{slug(nama)}-{u['dari']:03d}-{u['sampai']:03d}.md").write_text(markdown(nama, u), encoding="utf-8")
+                        else:
+                            body.append(f"<li class=belum>{label} (belum)</li>")
+                body.append("</ul>")
+            body.append(f'<p><a href="{folder}/{file}">Buka halaman {html.escape(judul)}</a></p>')
         body.append("</details>")
     portal = (ROOT / "template/portal.html").read_text(encoding="utf-8")
     (ROOT / "docs/index.html").write_text(portal.replace("<!--DAFTAR-->", "\n".join(body)), encoding="utf-8")

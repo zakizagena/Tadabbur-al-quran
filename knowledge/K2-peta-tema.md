@@ -17,24 +17,14 @@
 - Bagian yang terpaksa lebih dari 5 baris diberi alasan di "Perlu dicek".
 - Berlaku untuk peta baru. Rentang yang sudah ada di peta tidak diubah.
 - Judul pecahan: Title Case (kata hubung dan depan huruf kecil), bahasa baku, bergaya Kemenag.
-- Nomor sub `x.y` berurutan dalam tema x. Setiap tema punya minimal satu sub.
 
-## Format tampilan
-```
-**🟣 [NO SURAH] ➲ BLOCK TEMATIK SURAH [NAMA] Ayat [XX - YY]**
-***|Sesuai Pembagian Tematik Al Quran & Terjemahan KEMENAG RI|***
+## Penyimpanan
+- Tema dan sub-tema: K5 (`knowledge/K5-peta-daftar-isi.md`). Entri tanpa `{hlm}` adalah pecahan.
+- Pecahan di bawah sub-tema K5: `data/pecahan/NNN.json`, harus menutup seluruh rentang sub-tema induk tanpa celah. K5 tidak diubah.
 
-🔹 TEMA 1 : Ayat xx–yy (n) ➥ JUDUL
-   🔸 Sub-Tema 1.1 : Ayat xx–yy (n) ➥ Judul
-   🔸 Sub-Tema 1.2 : Ayat xx–yy (n) ➥ Judul ✂️
----
-✂️ = pecahan tambahan untuk hafalan, bukan judul mushaf.
-```
-
-## Format data `data/peta/NNN.json`
 ```json
-{"surah": 55, "nama": "AR-RAHMAN", "edisi": "isi edisi mushaf yang dilampirkan",
- "tema": [{"no": 1, "judul": "…", "dari": 1, "sampai": 13,
-   "sub": [{"no": "1.1", "judul": "…", "dari": 1, "sampai": 4, "asal": "kemenag"}]}]}
+{"surah": 18, "status": "usulan", "pecah": {
+  "018.04": [[27, 28, "Judul Pecahan"], [29, 29, "…"], [30, 31, "…"]]
+}}
 ```
-`asal` bernilai `kemenag` atau `pecahan`. Peta harus mencakup seluruh ayat surah dari 1 sampai terakhir.
+Ganti `status` menjadi `disetujui` setelah pengguna menyetujui.
