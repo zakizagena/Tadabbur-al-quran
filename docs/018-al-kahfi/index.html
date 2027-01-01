@@ -59,6 +59,43 @@ summary.ar::after{font-size:18px}
 .rantai{margin-top:12px}
 body.uji .hf{background:var(--line);color:transparent;border-radius:6px;cursor:pointer}
 body.uji .hf.buka{background:none;color:inherit}
+.hero{position:relative;background:linear-gradient(150deg,#0f4433,#1f6f54 55%,#79b596);color:#fff;border-radius:22px;padding:26px 16px 18px;text-align:center;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;width:190px;height:190px;border:2px solid #ffffff2b;transform:rotate(45deg);top:-110px}
+.hero::before{left:-70px}.hero::after{right:-70px}
+.hero h1{font-size:2em;margin:6px 0;line-height:1.3}
+.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--gold);border-radius:99px;transition:width .4s}
+.hero .bar{background:#ffffff38;margin:10px auto 4px;max-width:420px}
+.tombol{display:inline-flex;align-items:center;justify-content:center;min-height:46px;border-radius:12px;padding:0 16px;font-weight:700;text-decoration:none;background:var(--gold);color:#1b1b1b;margin-top:10px}
+#cari{width:100%;margin:14px 0 4px}
+.kisi{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px;margin-top:10px}
+.kt{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;transition:transform .2s,border-color .2s}
+.kt[hidden]{display:none}
+.kt:hover{transform:translateY(-3px);border-color:var(--gold)}
+.kt>a{color:inherit;text-decoration:none;flex:1;display:block}
+.kt .no{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--green);color:var(--bg);font-weight:700;margin-inline-end:8px}
+.kt h3{font-size:.95em;margin:10px 0;line-height:1.5}
+.kt small,.kaki{color:var(--mute)}
+.kt details{border:0;background:none}.kt summary{padding:0;min-height:42px;font-size:.85em;color:var(--green)}
+.kt ul{padding-left:18px;margin:0}.kt li{margin:6px 0;font-size:.9em}.kt li a{color:var(--green)}
+.kepala{background:var(--green);color:var(--bg);border-radius:18px;padding:16px}
+.kepala h1{font-size:1.15em;margin:6px 0;line-height:1.5}
+.kepala .bar{background:#00000033}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0;white-space:nowrap}
+.chips button{flex:none}
+.hafal{width:100%;margin-top:10px}
+.hafal[aria-pressed=true]{background:var(--gold);color:#1b1b1b;border-color:var(--gold)}
+.pindah{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:18px 0}
+.pindah a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:600;padding:6px}
+.urut{display:flex;flex-direction:column;gap:8px}
+.urut button{min-height:52px;padding:8px 12px;text-align:center}
+.urut button.benar{background:var(--green);color:var(--bg)}
+.urut button.salah{animation:goyang .35s;border-color:#c0392b}
+@keyframes goyang{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.row a[aria-current=page]{background:var(--green);color:var(--bg)}
+#app{animation:muncul .3s}
+@keyframes muncul{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 footer{color:var(--mute);font-size:.75em;text-align:center;padding:16px}
 @media (max-width:600px){
  .kata{display:grid;grid-template-columns:1fr 1fr}
@@ -117,6 +154,18 @@ const ISI = {
  }
 };
 
+const store = {get(k){try{return localStorage.getItem(k)}catch(_){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(_){}}};
+let hafal = new Set();
+try { hafal = new Set(JSON.parse(store.get("hafal-"+D.s)) || []); } catch(_){}
+const panjang = u => u.sampai - u.dari + 1;
+const units = t => t.sub.flatMap(x=>x.unit);
+const jumlah = U => U.reduce((n,u)=>n+panjang(u), 0);
+const persen = U => Math.round(100 * jumlah(U.filter(u=>hafal.has(u.dari))) / jumlah(U));
+const bar = U => `<div class="bar" role="progressbar" aria-label="Kemajuan hafalan" aria-valuenow="${persen(U)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${persen(U)}%"></i></div>`;
+const teksHafal = U => `${jumlah(U.filter(u=>hafal.has(u.dari)))} dari ${jumlah(U)} ayat sudah ditandai hafal`;
+const noTema = n => D.nomor_tema + n;
+const tombolHafal = u => hafal.has(u.dari) ? "✅ Sudah hafal" : "◻️ Tandai sudah hafal";
+
 function unit(u){
   const i = UNIT.indexOf(u), X = u.isi;
   if (!X) return "";
@@ -124,49 +173,111 @@ function unit(u){
   <div class="judul-unit"><b>Ayat ${rentang(u)}</b>${tag(u.pecahan)}<br>➥ ${e(u.judul)}<br><small>🏷️ Inti Tema: ${e(X.inti)}</small></div>
   <div class="card"><h2>📖 Mushaf</h2><div class="ar" dir="rtl">${X.ayat.map(a=>`<span class="hf">${e(a.arab)}</span> <span class="num">﴿${a.no_arab}﴾</span>`).join(" ")}</div></div>
   ${X.ayat.map((a,j)=>malas(`<span>${e(a.header)}</span>`, `a.${i}.${j}`, `id="ayat-${a.no}"`, 'class="ar" dir="rtl"')).join("")}
-  ${malas("💫 Alur Memori Hafalan", `alur.${i}`)}${malas("🤲 Penutup Tadabbur", `tutup.${i}`)}
+  ${malas("💫 Alur Memori Hafalan", `alur.${i}`)}
+  ${X.ayat.length>1 ? malas("🧩 Latih Urutan Ayat", `main.${i}`) : ""}
+  ${malas("🤲 Penutup Tadabbur", `tutup.${i}`)}
+  <button class="hafal" data-hafal="${u.dari}" aria-pressed="${hafal.has(u.dari)}">${tombolHafal(u)}</button>
   </section>`;
 }
 
-const ada = UNIT.filter(u=>u.isi).reduce((n,u)=>n+u.sampai-u.dari+1, 0);
+ISI.main = u => {
+  const A = UNIT[u].isi.ayat, acak = A.map((a,i)=>i);
+  do { acak.sort(()=>Math.random()-.5); } while (acak.every((v,i)=>v===i));
+  return `<p>Ketuk sesuai urutan ayatnya.</p><div class="urut" data-next="0">${acak.map(i=>`<button data-urut="${i}">${e(A[i].cue_makna)}</button>`).join("")}</div><p class="ruj" aria-live="polite"></p><button data-ulang="${u}">🔄 Acak ulang</button>`;
+};
+
+const ada = UNIT.filter(u=>u.isi).reduce((n,u)=>n+panjang(u), 0);
 const total = D.tema.at(-1).sampai - D.tema[0].dari + 1;
 const partNav = D.parts.length > 1 ? `<p class="card">${D.parts.map((p,i)=> i===D.part ? `<b>Part ${i+1} (${p.dari}–${p.sampai})</b>` : `<a href="${p.href}">Part ${i+1} (${p.dari}–${p.sampai})</a>`).join(" · ")}</p>` : "";
 
-$("#app").innerHTML = `
-<section class="banner">
- <span class="pill">Tadabbur Surah ke-${D.s}</span>
- <h1>✨${e(D.nama)}${D.parts.length>1?` · Part ${D.part+1}`:""}✨</h1>
- <div class="inti">Materi tersedia: ${ada} dari ${total} ayat</div>
-</section>
-${partNav}
-<section id="daftar" class="card daftar"><h2>🗂️ Daftar Tema</h2>
-${D.tema.map((t,n)=>`<details><summary>Tema ${D.nomor_tema+n} · Ayat ${rentang(t)}<br>${e(t.judul)}</summary><div class="isi"><ul>${t.sub.flatMap(x=>x.unit).map(u=>`<li class="${u.isi?"":"belum"}"><a href="#u-${u.dari}">Ayat ${rentang(u)}</a> · ${e(u.judul)}${tag(u.pecahan)}${u.isi?"":" (belum)"}</li>`).join("")}</ul></div></details>`).join("")}
-</section>
-${D.tema.map((t,n)=>`<h2 class="tema" id="t-${n}"><small>Tema ${D.nomor_tema+n} · Ayat ${rentang(t)}</small>${e(t.judul)}${tag(t.pecahan)}</h2>` + t.sub.map(x=>{
-  const kepala = x.unit.length===1 && x.unit[0].judul===x.judul ? "" : `<h3 class="sub">🔸 ${e(x.judul)} · Ayat ${rentang(x)}${tag(x.pecahan)}</h3>`;
-  const isi = x.unit.map(u => u.isi ? unit(u) : `<p class="belum" id="u-${u.dari}">Ayat ${rentang(u)} · ${e(u.judul)}${tag(u.pecahan)} — materi belum tersedia</p>`).join("");
-  return kepala + isi;
-}).join("")).join("")}
-${partNav}`;
+function beranda(){
+  const akhir = UNIT.find(u=>u.dari===+store.get("akhir-"+D.s) && u.isi);
+  return `<section class="hero">
+   <span class="pill">Tadabbur Surah ke-${D.s} · ${D.jumlah} ayat</span>
+   <h1>${e(D.nama)}${D.parts.length>1?` · Part ${D.part+1}`:""}</h1>
+   <div>${D.tema.length} tema utama${ada<total?` · materi tersedia ${ada} dari ${total} ayat`:""}</div>
+   ${bar(UNIT)}<small>${teksHafal(UNIT)}</small><br>
+   <a class="tombol" href="#u-${(akhir||UNIT[0]).dari}">${akhir?`▶️ Lanjutkan: ayat ${rentang(akhir)}`:"▶️ Mulai tadabbur"}</a>
+  </section>
+  ${partNav}
+  <input id="cari" type="search" placeholder="🔎 Cari tema, mis. kisah, dunia, ilmu" aria-label="Cari tema">
+  <div class="kisi">${D.tema.map((t,n)=>`<article class="kt">
+    <a href="#t-${n}"><span class="no">${noTema(n)}</span><small>Ayat ${rentang(t)}</small><h3>${e(t.judul)}${tag(t.pecahan)}</h3></a>
+    ${bar(units(t))}<small>${persen(units(t))}% hafal</small>
+    <details><summary>Lihat bagian hafalan (${units(t).length})</summary><ul>${units(t).map(u=>`<li class="${u.isi?"":"belum"}"><a href="#u-${u.dari}">Ayat ${rentang(u)}</a> · ${e(u.judul)}${tag(u.pecahan)}${u.isi?"":" (belum)"}${hafal.has(u.dari)?" ✅":""}</li>`).join("")}</ul></details>
+   </article>`).join("")}</div>
+  <p id="kosong" class="kaki" hidden>Tidak ada tema yang cocok.</p>`;
+}
 
-$("#menu").innerHTML = `<input id="loncat" type="number" inputmode="numeric" min="1" max="${D.jumlah}" placeholder="Ayat…" aria-label="Lompat ke ayat"><a href="#daftar">🗂️ Daftar</a>`
-  + D.tema.map((t,n)=>`<a href="#t-${n}">T${D.nomor_tema+n}: ${rentang(t)}</a>`).join("");
+function halamanTema(n){
+  const t = D.tema[n];
+  return `<header class="kepala"><small>Tema ${noTema(n)} · Ayat ${rentang(t)}</small><h1>${e(t.judul)}${tag(t.pecahan)}</h1>${bar(units(t))}<small class="status">${teksHafal(units(t))}</small></header>
+  <div class="chips">${units(t).map(u=>`<button data-ke="u-${u.dari}">Ayat ${rentang(u)}</button>`).join("")}</div>`
+  + t.sub.map(x=>{
+    const kepala = x.unit.length===1 && x.unit[0].judul===x.judul ? "" : `<h3 class="sub">🔸 ${e(x.judul)} · Ayat ${rentang(x)}${tag(x.pecahan)}</h3>`;
+    return kepala + x.unit.map(u => u.isi ? unit(u) : `<p class="belum" id="u-${u.dari}">Ayat ${rentang(u)} · ${e(u.judul)}${tag(u.pecahan)} — materi belum tersedia</p>`).join("");
+  }).join("")
+  + `<div class="pindah">${n>0?`<a href="#t-${n-1}">← Tema ${noTema(n-1)}</a>`:"<span></span>"}<a href="#beranda">🗂️ Daftar</a>${n<D.tema.length-1?`<a href="#t-${n+1}">Tema ${noTema(n+1)} →</a>`:"<span></span>"}</div>`;
+}
+
+$("#menu").innerHTML = `<input id="loncat" type="number" inputmode="numeric" min="1" max="${D.jumlah}" placeholder="Ayat…" aria-label="Lompat ke ayat"><a href="#beranda">🗂️ Daftar</a>`
+  + D.tema.map((t,n)=>`<a href="#t-${n}">T${noTema(n)}: ${rentang(t)}</a>`).join("");
+
+// Satu berkas, beberapa "halaman": hanya tema yang sedang dibuka yang dirender.
+let halaman = null;
+function tampil(h){
+  if (h === halaman) return false;
+  halaman = h;
+  const app = $("#app");
+  app.innerHTML = h < 0 ? beranda() : halamanTema(h);
+  app.style.animation = "none"; app.offsetWidth; app.style.animation = "";
+  document.querySelectorAll("#menu a").forEach(a=>{
+    const ini = a.getAttribute("href") === (h<0 ? "#beranda" : `#t-${h}`);
+    if (ini){ a.setAttribute("aria-current","page"); const m=$("#menu"); m.scrollLeft = a.offsetLeft - m.clientWidth/2; }
+    else a.removeAttribute("aria-current");
+  });
+  return true;
+}
 
 function isiAccordion(d){
   if (!d.dataset.k || d.dataset.ok) return;
   const [jenis, u, i] = d.dataset.k.split(".");
   d.querySelector(":scope>.isi").innerHTML = ISI[jenis](+u, +i);
   d.dataset.ok = 1;
+  if (u !== undefined) store.set("akhir-"+D.s, UNIT[+u].dari);
 }
 document.addEventListener("toggle", ev => { if (ev.target.open) isiAccordion(ev.target); }, true);
 
 function buka(){
-  const el = document.getElementById(location.hash.slice(1));
+  const id = location.hash.slice(1);
+  const m = id.match(/^(t|u|ayat)-(\d+)$/);
+  let h = -1;
+  if (m){
+    const n = +m[2];
+    h = m[1]==="t" ? (D.tema[n] ? n : -1) : D.tema.findIndex(t => n >= t.dari && n <= t.sampai);
+  }
+  const baru = tampil(h);
+  if (h < 0 || m[1]==="t"){ scrollTo({top:0, behavior:"instant"}); return; }
+  const el = document.getElementById(id);
   if (!el) return;
+  const u = UNIT.find(x => +m[2] >= x.dari && +m[2] <= x.sampai);
+  if (u) store.set("akhir-"+D.s, u.dari);
   if (el.tagName === "DETAILS"){ isiAccordion(el); el.open = true; }
-  el.scrollIntoView();
+  el.scrollIntoView(baru ? {behavior:"instant"} : {});
 }
 addEventListener("hashchange", buka);
+
+document.addEventListener("input", ev => {
+  if (ev.target.id !== "cari") return;
+  const q = ev.target.value.trim().toLowerCase();
+  let n = 0;
+  document.querySelectorAll(".kt").forEach((k,i)=>{
+    const t = D.tema[i];
+    const teks = [t.judul, ...units(t).flatMap(u=>[u.judul, u.isi?.inti, ...(u.isi?.ayat.map(a=>a.cue_makna)||[])])].join(" ").toLowerCase();
+    k.hidden = !teks.includes(q); if (!k.hidden) n++;
+  });
+  $("#kosong").hidden = n > 0;
+});
 
 $("#loncat").addEventListener("change", ev => {
   const n = +ev.target.value;
@@ -179,7 +290,6 @@ $("#loncat").addEventListener("change", ev => {
   else location.hash = id;
 });
 
-const store = {get(k){try{return localStorage.getItem(k)}catch(_){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(_){}}};
 const F = {body:{v:"--body-font-size",d:16,min:13,max:22,s:1}, arab:{v:"--arabic-font-size",d:24,min:18,max:38,s:2}};
 function setFont(k, n){ const f=F[k]; f.n=Math.min(f.max,Math.max(f.min,n)); document.documentElement.style.setProperty(f.v,f.n+"px"); store.set(k,f.n); }
 for (const k in F) setFont(k, Number(store.get(k)) || F[k].d);
@@ -194,6 +304,30 @@ document.addEventListener("click", ev => {
   if (f){ const [k,a]=f.dataset.fontAction.split("-"); setFont(k, F[k].n + (a==="inc"?F[k].s:-F[k].s)); return; }
   if (t.closest("#gelap")) return theme(document.documentElement.dataset.theme!=="dark");
   if (t.closest("#uji")){ const on=document.body.classList.toggle("uji"); toggle($("#uji"),on); document.querySelectorAll(".hf.buka").forEach(x=>x.classList.remove("buka")); return; }
+  const ke = t.closest("[data-ke]");
+  if (ke) return void document.getElementById(ke.dataset.ke).scrollIntoView();
+  const bh = t.closest("[data-hafal]");
+  if (bh){
+    const u = UNIT.find(x=>x.dari===+bh.dataset.hafal);
+    hafal.has(u.dari) ? hafal.delete(u.dari) : hafal.add(u.dari);
+    store.set("hafal-"+D.s, JSON.stringify([...hafal]));
+    bh.setAttribute("aria-pressed", hafal.has(u.dari)); bh.textContent = tombolHafal(u);
+    const U = units(D.tema[halaman]);
+    $(".kepala .bar i").style.width = persen(U)+"%"; $(".kepala .status").textContent = teksHafal(U);
+    return;
+  }
+  const ur = t.closest("[data-urut]");
+  if (ur){
+    const w = ur.parentElement, pesan = w.nextElementSibling;
+    if (ur.classList.contains("benar")) return;
+    if (+ur.dataset.urut === +w.dataset.next){
+      ur.classList.add("benar"); ur.textContent = `${+w.dataset.next+1}. ${ur.textContent}`; w.dataset.next = +w.dataset.next+1;
+      pesan.textContent = +w.dataset.next === w.children.length ? "Alhamdulillah, urutannya benar." : "Benar, lanjutkan.";
+    } else { ur.classList.remove("salah"); ur.offsetWidth; ur.classList.add("salah"); pesan.textContent = "Belum tepat, coba lagi."; }
+    return;
+  }
+  const ul = t.closest("[data-ulang]");
+  if (ul) return void (ul.parentElement.innerHTML = ISI.main(+ul.dataset.ulang));
   const h = t.closest(".hf");
   if (h && document.body.classList.contains("uji")) h.classList.toggle("buka");
 });
