@@ -59,10 +59,11 @@
       5,
       1
      ],
-     "penjelasan": "Gua di gunung, tempat para pemuda berlindung.",
+     "penjelasan": "Al-kahf adalah gua di gunung. Di ayat ini ia gua tempat para pemuda berlindung, sehingga mereka dikenal dengan sebutan penghuni gua.",
      "rujukan": [
       "saddi",
-      "katsir"
+      "katsir",
+      "thabari"
      ]
     },
     {
@@ -70,31 +71,51 @@
       6,
       1
      ],
-     "penjelasan": "Mufassir berbeda pendapat: nama lembah, gunung, negeri, atau tulisan. Ibnu Katsir menilai yang tampak dari ayat adalah kitab/lembaran bertulis, pilihan Ibnu Jarir; As-Sa'di dan Muyassar juga menyebut tulisan nama mereka.",
+     "penjelasan": "Ar-raqim diperselisihkan: nama lembah, negeri, gunung, atau sesuatu yang ditulisi. Ath-Thabari dan Ibnu Katsir menguatkan makna lauh atau tulisan, dari kata raqama yang berarti menulis.",
      "rujukan": [
-      "muyassar",
+      "thabari",
+      "katsir",
+      "gharib"
+     ]
+    },
+    {
+     "kata": [
+      10,
+      1
+     ],
+     "penjelasan": "'Ajaban berarti mengherankan atau luar biasa. Maksudnya kisah ini memang tanda kebesaran Allah, tetapi bukan satu-satunya dan bukan yang paling menakjubkan.",
+     "rujukan": [
       "saddi",
+      "muyassar",
       "katsir"
      ]
     }
    ],
-   "tadabbur": "Kisah mereka menakjubkan, tetapi penciptaan langit dan bumi lebih agung lagi.",
+   "tadabbur": "Kisah Ashhabul Kahfi menakjubkan, tetapi penciptaan langit dan bumi lebih menakjubkan lagi. Kekaguman kepada satu kisah jangan membuat lupa tanda-tanda yang kita lihat setiap hari.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Pertanyaan ini bermakna penafian: jangan mengira hanya kisah ini yang luar biasa di antara tanda-tanda Allah."
+     "isi": "Al-Muyassar dan Ibnu Katsir menjelaskan bahwa kisah ini bukan hal yang paling ajaib di antara tanda-tanda Allah. Penciptaan langit, bumi, dan isinya lebih agung daripadanya."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah Mahakuasa atas apa yang Dia kehendaki dan tidak ada yang melemahkan-Nya. Menjaga beberapa pemuda dalam tidur panjang adalah perkara mudah bagi-Nya."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "As-Sa'di mengingatkan: tugas mukmin adalah merenungi semua tanda Allah, bukan berhenti kagum pada satu kisah."
+     "isi": "As-Sa'di mengingatkan bahwa terpaku kagum pada kisah ini saja menunjukkan kurangnya ilmu dan akal. Tugas mukmin adalah merenungi seluruh ayat Allah, karena itu kunci iman dan jalan menuju keyakinan."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "Apakah saya hanya tergugah oleh hal yang langka dan lalai terhadap nikmat yang rutin? Kapan terakhir kali saya merenungi ciptaan Allah dengan sengaja?"
     },
     {
      "judul": "Amal",
-     "isi": "Perhatikan satu tanda di sekitar hari ini, lalu sebut kebesaran Allah."
+     "isi": "Hari ini luangkan beberapa menit memperhatikan satu ciptaan Allah, lalu ucapkan tasbih. Kaitkan dengan satu nama atau sifat Allah yang Anda ketahui."
     },
     {
-     "judul": "Sambungan",
-     "isi": "Dari perhiasan bumi (ayat 7–8) beralih ke tanda-tanda kekuasaan Allah."
+     "judul": "Kaitan Ayat",
+     "isi": "Ayat 7–8 berbicara tentang perhiasan bumi, lalu ayat 9 mengalihkan pandangan kepada tanda-tanda kekuasaan Allah."
     }
    ]
   },
@@ -177,9 +198,10 @@
       3,
       1
      ],
-     "penjelasan": "Para pemuda.",
+     "penjelasan": "Al-fityah berarti para pemuda. Ayat ini menampilkan mereka sebagai orang muda yang membawa lari agamanya dari fitnah kaumnya.",
      "rujukan": [
       "saddi",
+      "muyassar",
       "katsir"
      ]
     },
@@ -188,9 +210,10 @@
       11,
       1
      ],
-     "penjelasan": "Rahmat yang meneguhkan dan menjaga dari keburukan.",
+     "penjelasan": "Rahmah berarti kasih sayang. Al-Muyassar menafsirkannya sebagai rahmat yang meneguhkan dan menjaga dari keburukan; Al-Baghawi menukil makna hidayah dalam agama, ada pula yang mengatakan rezeki.",
      "rujukan": [
       "muyassar",
+      "baghawi",
       "saddi"
      ]
     },
@@ -199,26 +222,39 @@
       16,
       1
      ],
-     "penjelasan": "Jalan lurus: dimudahkan setiap sebab menuju kebaikan, serta diperbaiki urusan agama dan dunia.",
+     "penjelasan": "Rasyad berarti ketepatan dan kelurusan, lawan dari kesesatan. Di sini mereka memohon jalan yang benar menuju amal yang Allah cintai serta akhir yang baik bagi urusan mereka.",
      "rujukan": [
       "muyassar",
-      "saddi"
+      "thabari",
+      "katsir"
      ]
     }
    ],
-   "tadabbur": "Mereka berikhtiar menjauhi fitnah sekaligus memohon kepada Allah ﷻ, tidak bersandar pada diri sendiri.",
+   "tadabbur": "Para pemuda berikhtiar menjauhi fitnah sekaligus memohon rahmat dan petunjuk kepada Allah ﷻ. Usaha dan doa berjalan bersama.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: mereka menggabungkan usaha berlindung dengan doa dan tidak bergantung pada diri atau makhluk, maka Allah mengabulkan."
+     "isi": "As-Sa'di menjelaskan bahwa mereka menggabungkan usaha lari dari fitnah dengan memohon kepada Allah. Karena tidak bersandar pada diri sendiri dan makhluk, Allah mengabulkan doa mereka."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah adalah Rabb yang memberi rahmat dari sisi-Nya dan memudahkan urusan. Perlindungan sejati datang dari-Nya, sedangkan gua hanyalah sebab."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Orang yang terdesak demi agamanya tetap berprasangka baik kepada Allah. Doa mereka lahir dari hati yang merasa butuh, bukan dari rasa mampu."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Ketika terdesak, mana yang lebih dulu saya cari: pertolongan manusia atau pertolongan Allah?"
+     "isi": "Ketika terdesak, mana yang lebih dulu saya cari: pertolongan manusia atau pertolongan Allah? Adakah lingkungan atau kebiasaan buruk yang perlu saya jauhi tetapi belum saya lakukan?"
     },
     {
      "judul": "Amal",
-     "isi": "Hafalkan doa di ayat ini dan baca dalam sujud atau sebelum salam."
+     "isi": "Hafalkan doa dalam ayat ini dan baca hari ini dalam sujud atau sebelum salam. Ambil satu langkah nyata menjauhi sesuatu yang membahayakan agama Anda."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Setelah ayat 9 menyebut mereka sebagai tanda kekuasaan Allah, ayat 10 mulai menceritakan awal kisahnya."
     }
    ]
   },
@@ -265,27 +301,50 @@
       1,
       3
      ],
-     "penjelasan": "Ungkapan \"Kami tutup telinga mereka\" bermakna Kami tidurkan mereka dengan lelap.",
+     "penjelasan": "Dharabna 'ala adzanihim secara harfiah berarti Kami pukulkan pada telinga mereka, maksudnya Kami tidurkan mereka. Al-Baghawi menyebut pula makna suara dihalangi sampai ke pendengaran, sehingga mereka tidak terbangun.",
      "rujukan": [
-      "muyassar",
-      "saddi",
-      "katsir"
+      "gharib",
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      2
+     ],
+     "penjelasan": "Sinina 'adada berarti tahun-tahun yang berbilang. Al-Baghawi menjelaskan penyebutan bilangan itu untuk penegasan, atau menunjukkan banyaknya.",
+     "rujukan": [
+      "baghawi",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Jawaban atas doa bisa datang dalam bentuk yang tidak terpikirkan.",
+   "tadabbur": "Jawaban atas doa mereka datang berupa tidur panjang. Pertolongan Allah ﷻ bisa berbentuk sesuatu yang tidak pernah kita bayangkan.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: tidur itu menjaga hati mereka dari rasa takut, menjaga mereka dari kaumnya, dan menjadi tanda yang jelas."
+     "isi": "Al-Muyassar menjelaskan bahwa Allah menimpakan tidur yang lelap kepada mereka selama bertahun-tahun di dalam gua. As-Sa'di menyebut lamanya tiga ratus sembilan tahun."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah berkuasa menjaga hamba-Nya tanpa mereka berbuat apa pun. As-Sa'di menjelaskan bahwa tidur itu menjadi penjagaan dari kaum mereka dan sekaligus tanda yang nyata."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Penjagaan Allah bisa berupa ketenangan di tengah bahaya."
+     "isi": "As-Sa'di menyebut tidur itu menjaga hati mereka dari kegelisahan dan rasa takut. Ketenangan adalah karunia yang patut diminta kepada Allah."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "Apakah saya menganggap doa tidak dikabulkan hanya karena bentuk jawabannya berbeda dari yang saya minta? Apakah saya mensyukuri tidur dan ketenangan yang saya terima?"
     },
     {
      "judul": "Amal",
-     "isi": "Baca doa sebelum tidur dengan menyerahkan penjagaan diri kepada Allah."
+     "isi": "Malam ini baca doa sebelum tidur dengan sadar menyerahkan penjagaan diri kepada Allah. Saat bangun, ucapkan hamdalah."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Ayat 10 berisi permohonan rahmat, ayat 11 diawali huruf fa yang menyambungnya dengan pemberian Allah."
     }
    ]
   },
@@ -337,12 +396,24 @@
    "mufradat": [
     {
      "kata": [
+      2,
+      1
+     ],
+     "penjelasan": "Ba'atsna berarti membangkitkan; di sini membangunkan mereka dari tidur. Kata ini mengingatkan pada kebangkitan, karena Allah yang membangunkan setelah masa panjang juga berkuasa membangkitkan.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
       5,
       1
      ],
-     "penjelasan": "Dua golongan yang berselisih tentang lama mereka tinggal.",
+     "penjelasan": "Al-hizbain berarti dua golongan, yang berselisih tentang lama mereka tinggal. Ath-Thabari menukil dari Mujahid bahwa keduanya dari kaum para pemuda itu; Al-Baghawi menyebut penduduk negeri itu.",
      "rujukan": [
-      "muyassar",
+      "thabari",
+      "baghawi",
       "katsir"
      ]
     },
@@ -351,25 +422,39 @@
       9,
       1
      ],
-     "penjelasan": "Rentang waktu; Ibnu Katsir menyebut makna jumlah atau batas akhir.",
+     "penjelasan": "Amadan berarti batas akhir atau jarak waktu. Mujahid menafsirkannya sebagai bilangan, dan disebut pula riwayat Ibnu 'Abbas dengan makna jauh atau panjang.",
      "rujukan": [
-      "katsir"
+      "katsir",
+      "thabari",
+      "gharib"
      ]
     }
    ],
-   "tadabbur": "Kebangkitan mereka dari tidur panjang mengingatkan bahwa Allah ﷻ berkuasa membangkitkan.",
+   "tadabbur": "Mereka dibangunkan agar tampak siapa yang lebih tepat menghitung lamanya. Peristiwa itu memperlihatkan kuasa Allah ﷻ, sementara pengetahuan manusia terbatas.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Muyassar: agar tampak bagi manusia apa yang telah Allah ketahui sejak azali."
+     "isi": "Al-Muyassar menjelaskan bahwa Allah membangunkan mereka agar tampak bagi manusia apa yang telah Dia ketahui sejak azali. Dengan itu diketahui golongan mana yang lebih tepat hitungannya."
     },
     {
      "judul": "Ma'rifatullah",
-     "isi": "As-Sa'di: pada kisah ini tampak kesempurnaan kuasa, hikmah, dan rahmat Allah."
+     "isi": "Ilmu Allah tidak bertambah oleh kejadian; \"agar Kami mengetahui\" berarti menampakkannya dalam kenyataan. As-Sa'di menyebut bahwa dengannya diketahui kesempurnaan kuasa, hikmah, dan rahmat-Nya."
     },
     {
-     "judul": "Sambungan",
-     "isi": "Ayat 11 menidurkan, ayat 12 membangunkan."
+     "judul": "Dimensi Hati",
+     "isi": "Manusia bisa tidak menyadari lamanya waktu yang telah berlalu. Kesadaran itu menumbuhkan kerendahan hati terhadap pengetahuan sendiri."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "Berapa banyak waktu saya berlalu tanpa saya sadari? Apakah saya siap bila dibangkitkan dan ditanya tentang umur saya?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "Catat hari ini satu waktu yang biasa terbuang, lalu isi dengan mengulang hafalan. Mulai dari ayat 9 sampai 12."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Ayat 11 menidurkan, ayat 12 membangunkan. Empat ayat ini merupakan ringkasan kisah sebelum dirinci pada ayat 13."
     }
    ]
   }
@@ -377,7 +462,8 @@
  "penutup": {
   "ringkasan": "Alurnya: penegasan bahwa kisah ini satu dari banyak tanda Allah, doa para pemuda saat masuk gua, ditidurkan, lalu dibangunkan.",
   "muhasabah": [
-   "Apakah saya meminta petunjuk kepada Allah sebelum memutuskan urusan penting?"
+   "Apakah saya meminta petunjuk kepada Allah sebelum memutuskan urusan penting?",
+   "Apakah saya merenungi tanda-tanda Allah yang saya lihat setiap hari?"
   ],
   "amal": [
    "Amalkan doa ayat 10 setiap hari selama menghafal bagian ini."

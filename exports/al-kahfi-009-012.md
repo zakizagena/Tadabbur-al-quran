@@ -24,21 +24,27 @@
 * عَجَبًا = yang mengherankan
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **ٱلْكَهْفِ** Gua di gunung, tempat para pemuda berlindung. _(saddi, katsir)_
+➡️ Lafaz **ٱلْكَهْفِ** Al-kahf adalah gua di gunung. Di ayat ini ia gua tempat para pemuda berlindung, sehingga mereka dikenal dengan sebutan penghuni gua. _(saddi, katsir, thabari)_
 
-➡️ Lafaz **وَٱلرَّقِيمِ** Mufassir berbeda pendapat: nama lembah, gunung, negeri, atau tulisan. Ibnu Katsir menilai yang tampak dari ayat adalah kitab/lembaran bertulis, pilihan Ibnu Jarir; As-Sa'di dan Muyassar juga menyebut tulisan nama mereka. _(muyassar, saddi, katsir)_
+➡️ Lafaz **وَٱلرَّقِيمِ** Ar-raqim diperselisihkan: nama lembah, negeri, gunung, atau sesuatu yang ditulisi. Ath-Thabari dan Ibnu Katsir menguatkan makna lauh atau tulisan, dari kata raqama yang berarti menulis. _(thabari, katsir, gharib)_
+
+➡️ Lafaz **عَجَبًا** 'Ajaban berarti mengherankan atau luar biasa. Maksudnya kisah ini memang tanda kebesaran Allah, tetapi bukan satu-satunya dan bukan yang paling menakjubkan. _(saddi, muyassar, katsir)_
 
 #### **🧠💭 TADABBUR AYAT 9**
-Kisah mereka menakjubkan, tetapi penciptaan langit dan bumi lebih agung lagi.
+Kisah Ashhabul Kahfi menakjubkan, tetapi penciptaan langit dan bumi lebih menakjubkan lagi. Kekaguman kepada satu kisah jangan membuat lupa tanda-tanda yang kita lihat setiap hari.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Pertanyaan ini bermakna penafian: jangan mengira hanya kisah ini yang luar biasa di antara tanda-tanda Allah.
+➡️ **Pesan Utama:** Al-Muyassar dan Ibnu Katsir menjelaskan bahwa kisah ini bukan hal yang paling ajaib di antara tanda-tanda Allah. Penciptaan langit, bumi, dan isinya lebih agung daripadanya.
 
-➡️ **Dimensi Hati:** As-Sa'di mengingatkan: tugas mukmin adalah merenungi semua tanda Allah, bukan berhenti kagum pada satu kisah.
+➡️ **Ma'rifatullah:** Allah Mahakuasa atas apa yang Dia kehendaki dan tidak ada yang melemahkan-Nya. Menjaga beberapa pemuda dalam tidur panjang adalah perkara mudah bagi-Nya.
 
-➡️ **Amal:** Perhatikan satu tanda di sekitar hari ini, lalu sebut kebesaran Allah.
+➡️ **Dimensi Hati:** As-Sa'di mengingatkan bahwa terpaku kagum pada kisah ini saja menunjukkan kurangnya ilmu dan akal. Tugas mukmin adalah merenungi seluruh ayat Allah, karena itu kunci iman dan jalan menuju keyakinan.
 
-➡️ **Sambungan:** Dari perhiasan bumi (ayat 7–8) beralih ke tanda-tanda kekuasaan Allah.
+➡️ **Muhasabah:** Apakah saya hanya tergugah oleh hal yang langka dan lalai terhadap nikmat yang rutin? Kapan terakhir kali saya merenungi ciptaan Allah dengan sengaja?
+
+➡️ **Amal:** Hari ini luangkan beberapa menit memperhatikan satu ciptaan Allah, lalu ucapkan tasbih. Kaitkan dengan satu nama atau sifat Allah yang Anda ketahui.
+
+➡️ **Kaitan Ayat:** Ayat 7–8 berbicara tentang perhiasan bumi, lalu ayat 9 mengalihkan pandangan kepada tanda-tanda kekuasaan Allah.
 
 ---
 
@@ -67,21 +73,27 @@ Kisah mereka menakjubkan, tetapi penciptaan langit dan bumi lebih agung lagi.
 * رَشَدًا = petunjuk yang lurus
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **ٱلْفِتْيَةُ** Para pemuda. _(saddi, katsir)_
+➡️ Lafaz **ٱلْفِتْيَةُ** Al-fityah berarti para pemuda. Ayat ini menampilkan mereka sebagai orang muda yang membawa lari agamanya dari fitnah kaumnya. _(saddi, muyassar, katsir)_
 
-➡️ Lafaz **رَحْمَةً** Rahmat yang meneguhkan dan menjaga dari keburukan. _(muyassar, saddi)_
+➡️ Lafaz **رَحْمَةً** Rahmah berarti kasih sayang. Al-Muyassar menafsirkannya sebagai rahmat yang meneguhkan dan menjaga dari keburukan; Al-Baghawi menukil makna hidayah dalam agama, ada pula yang mengatakan rezeki. _(muyassar, baghawi, saddi)_
 
-➡️ Lafaz **رَشَدًا** Jalan lurus: dimudahkan setiap sebab menuju kebaikan, serta diperbaiki urusan agama dan dunia. _(muyassar, saddi)_
+➡️ Lafaz **رَشَدًا** Rasyad berarti ketepatan dan kelurusan, lawan dari kesesatan. Di sini mereka memohon jalan yang benar menuju amal yang Allah cintai serta akhir yang baik bagi urusan mereka. _(muyassar, thabari, katsir)_
 
 #### **🧠💭 TADABBUR AYAT 10**
-Mereka berikhtiar menjauhi fitnah sekaligus memohon kepada Allah ﷻ, tidak bersandar pada diri sendiri.
+Para pemuda berikhtiar menjauhi fitnah sekaligus memohon rahmat dan petunjuk kepada Allah ﷻ. Usaha dan doa berjalan bersama.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** As-Sa'di: mereka menggabungkan usaha berlindung dengan doa dan tidak bergantung pada diri atau makhluk, maka Allah mengabulkan.
+➡️ **Pesan Utama:** As-Sa'di menjelaskan bahwa mereka menggabungkan usaha lari dari fitnah dengan memohon kepada Allah. Karena tidak bersandar pada diri sendiri dan makhluk, Allah mengabulkan doa mereka.
 
-➡️ **Muhasabah:** Ketika terdesak, mana yang lebih dulu saya cari: pertolongan manusia atau pertolongan Allah?
+➡️ **Ma'rifatullah:** Allah adalah Rabb yang memberi rahmat dari sisi-Nya dan memudahkan urusan. Perlindungan sejati datang dari-Nya, sedangkan gua hanyalah sebab.
 
-➡️ **Amal:** Hafalkan doa di ayat ini dan baca dalam sujud atau sebelum salam.
+➡️ **Dimensi Hati:** Orang yang terdesak demi agamanya tetap berprasangka baik kepada Allah. Doa mereka lahir dari hati yang merasa butuh, bukan dari rasa mampu.
+
+➡️ **Muhasabah:** Ketika terdesak, mana yang lebih dulu saya cari: pertolongan manusia atau pertolongan Allah? Adakah lingkungan atau kebiasaan buruk yang perlu saya jauhi tetapi belum saya lakukan?
+
+➡️ **Amal:** Hafalkan doa dalam ayat ini dan baca hari ini dalam sujud atau sebelum salam. Ambil satu langkah nyata menjauhi sesuatu yang membahayakan agama Anda.
+
+➡️ **Kaitan Ayat:** Setelah ayat 9 menyebut mereka sebagai tanda kekuasaan Allah, ayat 10 mulai menceritakan awal kisahnya.
 
 ---
 
@@ -101,17 +113,25 @@ Mereka berikhtiar menjauhi fitnah sekaligus memohon kepada Allah ﷻ, tidak bers
 * عَدَدًا = berbilang
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **فَضَرَبْنَا عَلَىٰٓ ءَاذَانِهِمْ** Ungkapan "Kami tutup telinga mereka" bermakna Kami tidurkan mereka dengan lelap. _(muyassar, saddi, katsir)_
+➡️ Lafaz **فَضَرَبْنَا عَلَىٰٓ ءَاذَانِهِمْ** Dharabna 'ala adzanihim secara harfiah berarti Kami pukulkan pada telinga mereka, maksudnya Kami tidurkan mereka. Al-Baghawi menyebut pula makna suara dihalangi sampai ke pendengaran, sehingga mereka tidak terbangun. _(gharib, baghawi, thabari)_
+
+➡️ Lafaz **سِنِينَ عَدَدًا** Sinina 'adada berarti tahun-tahun yang berbilang. Al-Baghawi menjelaskan penyebutan bilangan itu untuk penegasan, atau menunjukkan banyaknya. _(baghawi, thabari)_
 
 #### **🧠💭 TADABBUR AYAT 11**
-Jawaban atas doa bisa datang dalam bentuk yang tidak terpikirkan.
+Jawaban atas doa mereka datang berupa tidur panjang. Pertolongan Allah ﷻ bisa berbentuk sesuatu yang tidak pernah kita bayangkan.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** As-Sa'di: tidur itu menjaga hati mereka dari rasa takut, menjaga mereka dari kaumnya, dan menjadi tanda yang jelas.
+➡️ **Pesan Utama:** Al-Muyassar menjelaskan bahwa Allah menimpakan tidur yang lelap kepada mereka selama bertahun-tahun di dalam gua. As-Sa'di menyebut lamanya tiga ratus sembilan tahun.
 
-➡️ **Dimensi Hati:** Penjagaan Allah bisa berupa ketenangan di tengah bahaya.
+➡️ **Ma'rifatullah:** Allah berkuasa menjaga hamba-Nya tanpa mereka berbuat apa pun. As-Sa'di menjelaskan bahwa tidur itu menjadi penjagaan dari kaum mereka dan sekaligus tanda yang nyata.
 
-➡️ **Amal:** Baca doa sebelum tidur dengan menyerahkan penjagaan diri kepada Allah.
+➡️ **Dimensi Hati:** As-Sa'di menyebut tidur itu menjaga hati mereka dari kegelisahan dan rasa takut. Ketenangan adalah karunia yang patut diminta kepada Allah.
+
+➡️ **Muhasabah:** Apakah saya menganggap doa tidak dikabulkan hanya karena bentuk jawabannya berbeda dari yang saya minta? Apakah saya mensyukuri tidur dan ketenangan yang saya terima?
+
+➡️ **Amal:** Malam ini baca doa sebelum tidur dengan sadar menyerahkan penjagaan diri kepada Allah. Saat bangun, ucapkan hamdalah.
+
+➡️ **Kaitan Ayat:** Ayat 10 berisi permohonan rahmat, ayat 11 diawali huruf fa yang menyambungnya dengan pemberian Allah.
 
 ---
 
@@ -133,18 +153,26 @@ Jawaban atas doa bisa datang dalam bentuk yang tidak terpikirkan.
 * أَمَدًا = waktunya
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **ٱلْحِزْبَيْنِ** Dua golongan yang berselisih tentang lama mereka tinggal. _(muyassar, katsir)_
+➡️ Lafaz **بَعَثْنَٰهُمْ** Ba'atsna berarti membangkitkan; di sini membangunkan mereka dari tidur. Kata ini mengingatkan pada kebangkitan, karena Allah yang membangunkan setelah masa panjang juga berkuasa membangkitkan. _(saddi, muyassar)_
 
-➡️ Lafaz **أَمَدًا** Rentang waktu; Ibnu Katsir menyebut makna jumlah atau batas akhir. _(katsir)_
+➡️ Lafaz **ٱلْحِزْبَيْنِ** Al-hizbain berarti dua golongan, yang berselisih tentang lama mereka tinggal. Ath-Thabari menukil dari Mujahid bahwa keduanya dari kaum para pemuda itu; Al-Baghawi menyebut penduduk negeri itu. _(thabari, baghawi, katsir)_
+
+➡️ Lafaz **أَمَدًا** Amadan berarti batas akhir atau jarak waktu. Mujahid menafsirkannya sebagai bilangan, dan disebut pula riwayat Ibnu 'Abbas dengan makna jauh atau panjang. _(katsir, thabari, gharib)_
 
 #### **🧠💭 TADABBUR AYAT 12**
-Kebangkitan mereka dari tidur panjang mengingatkan bahwa Allah ﷻ berkuasa membangkitkan.
+Mereka dibangunkan agar tampak siapa yang lebih tepat menghitung lamanya. Peristiwa itu memperlihatkan kuasa Allah ﷻ, sementara pengetahuan manusia terbatas.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Muyassar: agar tampak bagi manusia apa yang telah Allah ketahui sejak azali.
+➡️ **Pesan Utama:** Al-Muyassar menjelaskan bahwa Allah membangunkan mereka agar tampak bagi manusia apa yang telah Dia ketahui sejak azali. Dengan itu diketahui golongan mana yang lebih tepat hitungannya.
 
-➡️ **Ma'rifatullah:** As-Sa'di: pada kisah ini tampak kesempurnaan kuasa, hikmah, dan rahmat Allah.
+➡️ **Ma'rifatullah:** Ilmu Allah tidak bertambah oleh kejadian; "agar Kami mengetahui" berarti menampakkannya dalam kenyataan. As-Sa'di menyebut bahwa dengannya diketahui kesempurnaan kuasa, hikmah, dan rahmat-Nya.
 
-➡️ **Sambungan:** Ayat 11 menidurkan, ayat 12 membangunkan.
+➡️ **Dimensi Hati:** Manusia bisa tidak menyadari lamanya waktu yang telah berlalu. Kesadaran itu menumbuhkan kerendahan hati terhadap pengetahuan sendiri.
+
+➡️ **Muhasabah:** Berapa banyak waktu saya berlalu tanpa saya sadari? Apakah saya siap bila dibangkitkan dan ditanya tentang umur saya?
+
+➡️ **Amal:** Catat hari ini satu waktu yang biasa terbuang, lalu isi dengan mengulang hafalan. Mulai dari ayat 9 sampai 12.
+
+➡️ **Kaitan Ayat:** Ayat 11 menidurkan, ayat 12 membangunkan. Empat ayat ini merupakan ringkasan kisah sebelum dirinci pada ayat 13.
 
 ---
