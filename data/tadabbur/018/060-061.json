@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 60,
  "sampai": 61,
- "inti_tema": "Nabi Musa عليه السلام bertekad menempuh perjalanan jauh untuk menuntut ilmu.",
+ "inti_tema": "Nabi Musa a.s. bertekad menempuh perjalanan jauh untuk menuntut ilmu.",
  "ayat": [
   {
    "no": 60,
@@ -60,10 +60,7 @@
      "bertahun-tahun"
     ]
    ],
-   "cue_arab": [
-    5,
-    4
-   ],
+   "cue_arab": [5, 3],
    "cue_makna": "Tekad mencari ilmu",
    "mufradat": [
     {

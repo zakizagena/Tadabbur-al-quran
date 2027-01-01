@@ -1,7 +1,7 @@
 ### **✍️ Al Kahfi : Ayat 9-12 ↠ (4)**
 ➥ Pengantar Kisah dan Doa para Pemuda di dalam Gua _(pecahan)_
 
-> **💫✧ Alur Memori Hafalan:** (9) Apakah hanya kisah itu yang ajaib? → (10) Doa pemuda Kahfi → (11) Ditidurkan di gua → (12) Dibangunkan dari tidur panjang
+> **💫✧ Alur Memori Hafalan:** (9) Hanya kisah itu yang ajaib? → (10) Doa pemuda Kahfi → (11) Ditidurkan di gua → (12) Dibangunkan dari tidur panjang
 >
 > **🏷️✧ Inti Tema:** Kisah Ashhabul Kahfi adalah salah satu tanda kekuasaan Allah ﷻ: para pemuda berlindung ke gua, berdoa memohon rahmat dan petunjuk, lalu ditidurkan bertahun-tahun.
 

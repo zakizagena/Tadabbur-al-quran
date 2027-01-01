@@ -3,7 +3,7 @@
 
 > **💫✧ Alur Memori Hafalan:** (60) Tekad mencari ilmu → (61) Ikan yang terlupa
 >
-> **🏷️✧ Inti Tema:** Nabi Musa عليه السلام bertekad menempuh perjalanan jauh untuk menuntut ilmu.
+> **🏷️✧ Inti Tema:** Nabi Musa a.s. bertekad menempuh perjalanan jauh untuk menuntut ilmu.
 
 ### **⟪60⟫💫 وَإِذْ قَالَ ⋯⋯ ⇚ حُقُبًا🌟**
 &nbsp;

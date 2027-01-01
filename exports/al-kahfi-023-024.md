@@ -1,7 +1,7 @@
 ### **✍️ Al Kahfi : Ayat 23-24 ↠ (2)**
 ➥ Adab Mengucapkan Insya Allah _(pecahan)_
 
-> **💫✧ Alur Memori Hafalan:** (23) Jangan memastikan esok → (24) Insya Allah dan ingat saat lupa
+> **💫✧ Alur Memori Hafalan:** (23) Jangan memastikan esok → (24) Insya Allah saat lupa
 >
 > **🏷️✧ Inti Tema:** Setiap rencana masa depan disandarkan kepada kehendak Allah ﷻ, dan lupa diobati dengan mengingat-Nya.
 

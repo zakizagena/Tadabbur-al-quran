@@ -96,10 +96,7 @@
      "rasa takut"
     ]
    ],
-   "cue_arab": [
-    1,
-    4
-   ],
+   "cue_arab": [1, 2],
    "cue_makna": "Disangka terjaga, padahal tidur",
    "mufradat": [
     {

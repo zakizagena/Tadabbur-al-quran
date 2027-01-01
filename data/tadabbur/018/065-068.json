@@ -56,10 +56,7 @@
      "ilmu"
     ]
    ],
-   "cue_arab": [
-    1,
-    4
-   ],
+   "cue_arab": [1, 2],
    "cue_makna": "Hamba yang diberi rahmat",
    "mufradat": [
     {
@@ -211,10 +208,7 @@
      "bersabar"
     ]
    ],
-   "cue_arab": [
-    2,
-    5
-   ],
+   "cue_arab": [2, 3],
    "cue_makna": "Tidak akan sanggup bersabar",
    "mufradat": [
     {
@@ -277,10 +271,7 @@
      "pengetahuan"
     ]
    ],
-   "cue_arab": [
-    5,
-    4
-   ],
+   "cue_arab": [5, 3],
    "cue_makna": "Bagaimana bisa sabar",
    "mufradat": [
     {

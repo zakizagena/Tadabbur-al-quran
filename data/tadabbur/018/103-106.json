@@ -28,10 +28,7 @@
      "amalnya"
     ]
    ],
-   "cue_arab": [
-    2,
-    4
-   ],
+   "cue_arab": [2, 3],
    "cue_makna": "Siapa paling rugi?",
    "mufradat": [
     {
@@ -105,10 +102,7 @@
      "perbuatan"
     ]
    ],
-   "cue_arab": [
-    8,
-    4
-   ],
+   "cue_arab": [8, 3],
    "cue_makna": "Mengira berbuat baik",
    "mufradat": [
     {
@@ -198,10 +192,7 @@
      "timbangan (nilai)"
     ]
    ],
-   "cue_arab": [
-    9,
-    6
-   ],
+   "cue_arab": [9, 3],
    "cue_makna": "Tanpa bobot timbangan",
    "mufradat": [
     {
@@ -269,10 +260,7 @@
      "sebagai olok-olok"
     ]
    ],
-   "cue_arab": [
-    6,
-    4
-   ],
+   "cue_arab": [6, 3],
    "cue_makna": "Balasan mengolok ayat",
    "mufradat": [
     {

@@ -68,10 +68,7 @@
      "benar"
     ]
    ],
-   "cue_arab": [
-    2,
-    4
-   ],
+   "cue_arab": [2, 3],
    "cue_makna": "Ini rahmat dari Rabbku",
    "mufradat": [
     {
@@ -287,10 +284,7 @@
      "mendengar"
     ]
    ],
-   "cue_arab": [
-    3,
-    5
-   ],
+   "cue_arab": [3, 3],
    "cue_makna": "Mata tertutup, tak mau mendengar",
    "mufradat": [
     {
