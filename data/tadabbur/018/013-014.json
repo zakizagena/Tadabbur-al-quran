@@ -60,11 +60,24 @@
    "mufradat": [
     {
      "kata": [
+      5,
+      1
+     ],
+     "penjelasan": "Bil-haqq berarti dengan benar. As-Sa'di dan Ath-Thabari menjelaskan kisah ini disampaikan dengan jujur dan meyakinkan, tanpa keraguan, sehingga inilah sumber yang dipegang tentang mereka.",
+     "rujukan": [
+      "saddi",
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
       7,
       1
      ],
-     "penjelasan": "Pemuda. Ibnu Katsir: pemuda lebih mudah menerima kebenaran; kebanyakan yang pertama menyambut Rasul ﷺ juga pemuda.",
+     "penjelasan": "Fityah berarti para pemuda. As-Sa'di menerangkan bentuk jamak ini menunjukkan jumlah sedikit, di bawah sepuluh; Ibnu Katsir menambahkan bahwa pemuda lebih mudah menerima kebenaran.",
      "rujukan": [
+      "saddi",
       "katsir"
      ]
     },
@@ -73,25 +86,38 @@
       10,
       2
      ],
-     "penjelasan": "Tambahan petunjuk berupa ilmu yang bermanfaat dan amal saleh.",
+     "penjelasan": "Zidnahum hudan berarti Kami tambahkan petunjuk kepada mereka. As-Sa'di menjelaskannya sebagai ilmu yang bermanfaat dan amal saleh, yang diberikan karena mereka lebih dahulu mengambil petunjuk iman.",
      "rujukan": [
-      "saddi"
+      "saddi",
+      "baghawi"
      ]
     }
    ],
-   "tadabbur": "Petunjuk yang dijaga akan ditambah oleh Allah ﷻ.",
+   "tadabbur": "Iman yang jujur dibalas Allah ﷻ dengan tambahan petunjuk. Langkah pertama menuju kebenaran membuka langkah berikutnya.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Iman mereka disyukuri Allah dengan tambahan hidayah. Ibnu Katsir menyebut ayat ini dalil bahwa iman bertambah dan berkurang."
+     "isi": "As-Sa'di menjelaskan bahwa Allah menerima keimanan para pemuda itu lalu menambahkan hidayah kepada mereka. Ibnu Katsir menyebut ayat ini dijadikan dalil oleh para imam, seperti Al-Bukhari, bahwa iman bertambah dan berkurang."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah Maha Mensyukuri: Dia membalas keimanan hamba dengan petunjuk yang lebih banyak. Berita dari-Nya benar, tanpa keraguan sedikit pun."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Hati yang menerima kebenaran tanpa menunda akan mendapat pandangan yang lebih jernih. Ath-Thabari menjelaskan tambahan itu membuat mereka sabar meninggalkan kehidupan yang lapang demi agama."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Apakah amal saya pekan ini menambah iman atau menguranginya?"
+     "isi": "Apakah iman saya pekan ini bertambah atau berkurang, dan apa penyebabnya? Adakah kebenaran yang sudah saya ketahui tetapi masih saya tunda?"
     },
     {
      "judul": "Amal",
-     "isi": "Tambah satu ilmu hari ini dan langsung amalkan."
+     "isi": "Pelajari satu ilmu agama hari ini dan langsung amalkan. Pilih yang sederhana agar benar-benar terlaksana."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Ayat 9–12 meringkas kisah, dan ayat 13 memulai rinciannya."
     }
    ]
   },
@@ -186,11 +212,22 @@
       1,
       3
      ],
-     "penjelasan": "Mengikat hati: disabarkan, diteguhkan, dan ditenangkan dalam keadaan genting.",
+     "penjelasan": "Rabathna 'ala qulubihim secara bahasa berarti Kami ikat hati mereka. Maksudnya Allah memberi kesabaran, keteguhan, dan ketenangan pada saat yang mencekam.",
      "rujukan": [
-      "muyassar",
       "saddi",
-      "katsir"
+      "gharib",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      12,
+      3
+     ],
+     "penjelasan": "Lan nad'uwa min dunihi berarti kami tidak akan menyeru selain Dia. Ibnu Katsir menjelaskan lan di sini menafikan untuk selamanya, jadi ikrar ini tidak mengenal tawar-menawar.",
+     "rujukan": [
+      "katsir",
+      "saddi"
      ]
     },
     {
@@ -198,27 +235,39 @@
       19,
       1
      ],
-     "penjelasan": "Ucapan yang menyimpang jauh dari kebenaran; batil dan dusta.",
+     "penjelasan": "Syathath berarti melampaui batas. Qatadah menafsirkannya dusta dan Ibnu 'Abbas menafsirkannya kezaliman, maksudnya ucapan yang sangat jauh dari kebenaran.",
      "rujukan": [
-      "muyassar",
-      "saddi",
-      "katsir"
+      "baghawi",
+      "thabari",
+      "gharib"
      ]
     }
    ],
-   "tadabbur": "Keberanian di atas kebenaran adalah pemberian Allah ﷻ, maka mintalah keteguhan.",
+   "tadabbur": "Keteguhan untuk menyatakan tauhid adalah pemberian Allah ﷻ. Mintalah keteguhan, jangan mengandalkan keberanian diri.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: mereka berdalil dengan rububiyah Allah untuk menetapkan bahwa hanya Dia yang berhak diibadahi."
+     "isi": "Al-Muyassar menjelaskan bahwa Allah menguatkan hati mereka ketika berdiri di hadapan raja kafir yang mencela mereka karena meninggalkan berhala. Mereka menegaskan hanya menyembah Rabb langit dan bumi."
     },
     {
      "judul": "Ma'rifatullah",
-     "isi": "Rabb langit dan bumi, satu-satunya yang berhak diseru."
+     "isi": "As-Sa'di menerangkan bahwa Dialah yang mencipta, memberi rezeki, dan mengatur, sedangkan berhala tidak mampu memberi manfaat atau mudarat. Karena Dia satu-satunya Rabb, hanya Dia yang berhak diibadahi."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "As-Sa'di menyebut ketenangan hati di tengah keadaan genting sebagai kelembutan Allah kepada mereka. Takut kepada manusia mengecil ketika hati diikat dengan iman."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "Apakah saya malu atau takut menampakkan ketaatan di hadapan orang lain? Adakah sesuatu selain Allah yang saya gantungi seakan ia pemberi manfaat?"
     },
     {
      "judul": "Amal",
-     "isi": "Baca doa memohon keteguhan hati setelah shalat."
+     "isi": "Mohon keteguhan hati kepada Allah setelah shalat hari ini. Kerjakan satu ketaatan yang selama ini tertahan karena takut penilaian orang."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Ayat 13 menyebut tambahan petunjuk, ayat 14 memperlihatkan buahnya berupa keteguhan."
     }
    ]
   }
