@@ -48,22 +48,28 @@
 * مُّرْشِدًا = yang memberi petunjuk
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **تَّزَٰوَرُ** Condong, miring menjauh. _(muyassar, katsir)_
+➡️ Lafaz **تَّزَٰوَرُ** Tazawaru berarti condong dan miring menjauh. Ath-Thabari menjelaskan asalnya dari kata yang bermakna bengkok atau berpaling, sehingga sinar matahari terbit tidak menimpa para pemuda. _(thabari, katsir, baghawi)_
 
-➡️ Lafaz **تَّقْرِضُهُمْ** Meninggalkan mereka. _(muyassar, katsir)_
+➡️ Lafaz **تَّقْرِضُهُمْ** Taqridhuhum berarti meninggalkan dan melewati mereka. Asal kata al-qardh adalah memotong; matahari terbenam pun tidak mengenai mereka. _(baghawi, thabari, gharib)_
 
-➡️ Lafaz **فَجْوَةٍ** Ruang yang lapang, sehingga udara mengalir dan panas tidak mengenai mereka. _(muyassar, saddi, katsir)_
+➡️ Lafaz **فَجْوَةٍ** Fajwah berarti tempat yang lapang. As-Sa'di menjelaskan udara dan angin segar dapat sampai kepada mereka, sehingga tidak tersiksa oleh sempit dan pengapnya gua. _(saddi, gharib, baghawi)_
+
+➡️ Lafaz **وَلِيًّا مُّرْشِدًا** Waliyyan mursyidan berarti penolong yang membimbing. Maksudnya, orang yang disesatkan Allah tidak mendapat siapa pun yang mengurusnya menuju kebaikan. _(saddi, muyassar, thabari)_
 
 #### **🧠💭 TADABBUR AYAT 17**
-Allah ﷻ mengurus hamba yang berlindung kepada-Nya sampai pada perkara yang rinci.
+Allah ﷻ menjaga hamba yang berlindung kepada-Nya sampai pada perkara yang rinci. Penjagaan badan dan hidayah hati sama-sama dari-Nya.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Arah gua, cahaya, dan udara diatur untuk menjaga badan mereka.
+➡️ **Pesan Utama:** As-Sa'di menjelaskan Allah memudahkan bagi mereka gua yang tidak membuat panas matahari merusak badan, serta lapang sehingga udara masuk. Ayat ini ditutup dengan penegasan bahwa hidayah hanya diperoleh dari Allah.
 
-➡️ **Ma'rifatullah:** Ibnu Katsir: Allah mengabarkan sifat gua, bukan tempatnya, karena tidak ada kemaslahatan agama dalam mengetahui lokasinya.
+➡️ **Ma'rifatullah:** Allah Mahakuasa dan Maha Penyayang: arah terbit dan terbenam matahari pun menjadi sarana penjagaan-Nya. Ath-Thabari menerangkan ini termasuk bukti bahwa tidak ada yang melemahkan kehendak-Nya.
 
-➡️ **Dimensi Hati:** Hidayah dan taufik ada di tangan Allah; mintalah terus kepada-Nya.
+➡️ **Dimensi Hati:** Hati tidak bersandar pada kecerdasannya sendiri, sebab taufik ada di tangan Allah. Ibnu Katsir juga mengingatkan bahwa Allah mengabarkan sifat gua, bukan tempatnya, karena mengetahui lokasinya tidak membawa manfaat agama.
 
-➡️ **Amal:** Baca Al-Fatihah dalam shalat dengan sungguh-sungguh pada permintaan petunjuk.
+➡️ **Muhasabah:** Penjagaan Allah mana yang saya nikmati setiap hari tanpa saya sadari? Apakah saya merasa aman dengan petunjuk yang saya miliki sehingga jarang memintanya?
+
+➡️ **Amal:** Dalam shalat hari ini, baca permintaan petunjuk pada Al-Fatihah dengan sadar dan sungguh-sungguh. Sebutkan satu penjagaan Allah hari ini lalu ucapkan syukur.
+
+➡️ **Kaitan Ayat:** Ayat 16 menyebut harapan akan rahmat dan kemudahan, ayat 17 memperlihatkan wujudnya.
 
 ---
