@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 62,
  "sampai": 64,
- "inti_tema": "Keletihan dan ikan yang terlupa menuntun keduanya kembali ke tempat yang dicari.",
+ "inti_tema": "Rasa letih dan lupa justru mengantar keduanya kembali ke tempat yang dicari.",
  "ayat": [
   {
    "no": 62,
@@ -17,19 +17,19 @@
     ],
     [
      1,
-     "berkata"
+     "dia berkata"
     ],
     [
      1,
-     "kepada pemuda pembantunya"
+     "kepada pembantunya"
     ],
     [
      1,
-     "bawalah kemari"
+     "bawakanlah kepada kita"
     ],
     [
      1,
-     "makanan pagi kita"
+     "makan pagi kita"
     ],
     [
      1,
@@ -37,7 +37,7 @@
     ],
     [
      1,
-     "kita telah merasakan"
+     "kita telah menjumpai"
     ],
     [
      1,
@@ -57,33 +57,88 @@
     ]
    ],
    "cue_arab": [
-    5,
-    2
+    1,
+    3
    ],
-   "cue_makna": "Bawalah makanan kita",
+   "cue_makna": "Letih dalam perjalanan",
    "mufradat": [
     {
      "kata": [
-      12,
-      1
+      1,
+      2
      ],
-     "penjelasan": "Letih dan payah.",
+     "penjelasan": "Fa lamma jawaza berarti ketika keduanya telah melewati tempat itu.",
      "rujukan": [
-      "muyassar",
       "saddi",
-      "katsir"
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      2
+     ],
+     "penjelasan": "Qala lifatahu berarti Musa berkata kepada pembantunya.",
+     "rujukan": [
+      "thabari",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      2
+     ],
+     "penjelasan": "Atina ghada'ana berarti bawakan makanan pagi kita.",
+     "rujukan": [
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      2
+     ],
+     "penjelasan": "Laqad laqina berarti sungguh kita telah mengalami.",
+     "rujukan": [
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      4
+     ],
+     "penjelasan": "Min safarina hadza nashaba berarti keletihan dari perjalanan ini. As-Sa'di: letih baru terasa setelah melewati tujuan.",
+     "rujukan": [
+      "saddi",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Keluhan lapar dan letih yang jujur, tanpa marah pada takdir, dibolehkan.",
+   "tadabbur": "Langkah terasa berat setelah melampaui tempat yang seharusnya.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: letih baru terasa setelah melewati tempat tujuan; ini tanda."
+     "isi": "Setelah lewat, Musa merasa lapar dan lelah, lalu meminta bekal. Ia berbagi dengan pembantunya dengan kata makanan kita.\n\nAs-Sa'di memandang hal ini sebagai tanda: perjalanan panjang sebelumnya tidak melelahkan, karena kerinduan pada tujuan meringankannya. Letih baru terasa setelah tujuan terlewat."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah mengatur keadaan hamba, bahkan rasa lapar, untuk mengembalikannya ke jalan yang benar."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Semangat karena tujuan yang mulia membuat beban terasa ringan."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Ibadah mana yang terasa berat karena tujuannya kabur?"
     },
     {
      "judul": "Amal",
-     "isi": "Ajak orang yang membantu Anda makan bersama."
+     "isi": "• Perbarui niat sebelum memulai pekerjaan panjang."
     }
    ]
   },
@@ -92,7 +147,7 @@
    "per_kata": [
     [
      1,
-     "ia berkata"
+     "dia berkata"
     ],
     [
      1,
@@ -108,19 +163,19 @@
     ],
     [
      1,
-     "di"
+     "ke"
     ],
     [
      1,
-     "batu besar"
+     "batu"
     ],
     [
      1,
-     "maka sesungguhnya aku"
+     "maka sungguh aku"
     ],
     [
      1,
-     "lupa"
+     "aku lupa"
     ],
     [
      1,
@@ -128,11 +183,11 @@
     ],
     [
      1,
-     "dan tidaklah"
+     "dan tidak ada"
     ],
     [
      1,
-     "membuatku lupa"
+     "yang melupakanku darinya"
     ],
     [
      1,
@@ -168,45 +223,95 @@
     ],
     [
      1,
-     "dengan cara yang menakjubkan"
+     "dengan cara yang ajaib"
     ]
    ],
-   "cue_arab": [10, 3],
-   "cue_makna": "Setan membuat lupa",
+   "cue_arab": [
+    1,
+    2
+   ],
+   "cue_makna": "Lupa di dekat batu",
    "mufradat": [
     {
      "kata": [
-      6,
-      1
+      1,
+      2
      ],
-     "penjelasan": "Batu tempat keduanya beristirahat.",
+     "penjelasan": "Qala ara'aita berarti ia berkata: tahukah engkau.",
      "rujukan": [
       "muyassar",
-      "saddi"
+      "saddi",
+      "thabari"
      ]
     },
     {
      "kata": [
-      20,
-      1
+      3,
+      4
      ],
-     "penjelasan": "Mengherankan: ikan yang mati hidup dan menempuh laut.",
+     "penjelasan": "Idz awaina ilash-shakhrah berarti ketika kita berlindung ke batu.",
      "rujukan": [
-      "muyassar",
+      "baghawi",
       "saddi",
-      "katsir"
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      3
+     ],
+     "penjelasan": "Fa inni nasitul-hut berarti aku lupa menceritakan ikan itu.",
+     "rujukan": [
+      "baghawi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      10,
+      6
+     ],
+     "penjelasan": "Wa ma ansanihu illasy-syaithanu an adzkurah berarti tidak ada yang membuatku lupa mengingatnya kecuali setan.",
+     "rujukan": [
+      "saddi",
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      16,
+      5
+     ],
+     "penjelasan": "Wattakhadza sabilahu fil-bahri 'ajaba berarti ikan itu mengambil jalan di laut secara mengherankan.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Akui kelalaian dengan jujur dan waspadai bisikan yang membuat lupa.",
+   "tadabbur": "Ia mengakui lupanya dengan jujur, tanpa mencari-cari alasan panjang.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: keburukan dinisbatkan kepada setan sebagai adab, walau semua dengan takdir Allah."
+     "isi": "Pembantu Musa teringat dan mengakui bahwa ia lupa menyampaikan peristiwa ikan. Ia menisbatkan lupa itu kepada setan.\n\nPeristiwanya memang mengherankan: ikan bekal hidup kembali dan membuat jalan di laut. As-Sa'di menyebut jalan itu berupa lorong bagi ikan dan keheranan bagi Musa serta pembantunya."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Kekuasaan Allah tidak terikat kebiasaan."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Jujur mengakui kelalaian lebih mulia daripada menutupinya."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya mudah mengakui lupa atau salah?"
     },
     {
      "judul": "Amal",
-     "isi": "Catat amanah agar tidak terlupa."
+     "isi": "• Saat lupa suatu amanah, segera sampaikan apa adanya."
     }
    ]
   },
@@ -215,7 +320,7 @@
    "per_kata": [
     [
      1,
-     "ia berkata"
+     "dia berkata"
     ],
     [
      1,
@@ -227,19 +332,19 @@
     ],
     [
      1,
-     "kita"
+     "dahulu kita"
     ],
     [
      1,
-     "cari"
+     "kita cari"
     ],
     [
      1,
-     "lalu keduanya kembali"
+     "maka keduanya kembali"
     ],
     [
      1,
-     "mengikuti"
+     "di atas"
     ],
     [
      1,
@@ -247,48 +352,96 @@
     ],
     [
      1,
-     "menelusuri"
+     "dengan menelusuri"
     ]
    ],
-   "cue_arab": [2, 3],
-   "cue_makna": "Itulah yang kita cari",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Itulah yang dicari",
    "mufradat": [
     {
      "kata": [
-      9,
+      1,
+      2
+     ],
+     "penjelasan": "Qala dzalika berarti Musa berkata: itulah.",
+     "rujukan": [
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      3
+     ],
+     "penjelasan": "Ma kunna nabghi berarti yang kita cari; hilangnya ikan adalah tanda tempatnya.",
+     "rujukan": [
+      "saddi",
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      6,
       1
      ],
-     "penjelasan": "Menyusuri jejak langkah semula.",
+     "penjelasan": "Fartadda berarti lalu keduanya kembali.",
      "rujukan": [
-      "muyassar",
-      "katsir"
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      3
+     ],
+     "penjelasan": "'Ala atsarihima qashasha berarti menyusuri bekas langkah mereka.",
+     "rujukan": [
+      "gharib",
+      "saddi",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Yang disangka masalah ternyata petunjuk menuju tujuan.",
+   "tadabbur": "Yang tampak sebagai masalah ternyata petunjuk.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Musa tidak menyalahkan pembantunya; ia segera kembali."
+     "isi": "Musa tidak menyesali kelalaian itu. Ia justru gembira karena itulah tanda yang dicari.\n\nKeduanya kembali dengan menelusuri jejak sendiri sampai ke batu. Mundur untuk sampai bukan kerugian."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah dapat meletakkan jalan menuju tujuan di dalam kejadian yang tampak sebagai hambatan."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Lapang dada terhadap kekeliruan orang lain."
+     "isi": "Lapang menerima keterlambatan menjaga hati dari keluh kesah."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Hambatan mana yang ternyata membawa kebaikan bagi saya?"
     },
     {
      "judul": "Amal",
-     "isi": "Saat ada yang lupa, carilah jalan keluar sebelum menyalahkan."
+     "isi": "• Saat rencana meleset, ucapkan pujian kepada Allah lalu telusuri kembali langkahnya."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: minta makan karena letih, pengakuan lupa ikan, lalu kembali menyusuri jejak.",
+  "ringkasan": "Setelah melewati tempat itu Musa merasa letih dan meminta bekal. Pembantunya teringat kejadian ikan. Musa berkata itulah yang dicari, lalu keduanya menyusuri jejak kembali.",
   "muhasabah": [
-   "Bagaimana saya bersikap ketika rencana meleset?"
+   "Bagaimana reaksi saya saat harus mengulang dari awal?",
+   "Apakah saya menyalahkan orang yang lupa?"
   ],
   "amal": [
-   "Maafkan satu kekeliruan hari ini."
+   "Terima satu kekeliruan orang lain dengan tenang dan cari jalan keluarnya.",
+   "Hafalkan ayat 62–64 dan sambungkan dengan ayat 60–61."
   ]
  }
 }
