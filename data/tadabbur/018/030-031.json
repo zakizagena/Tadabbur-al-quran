@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 30,
  "sampai": 31,
- "inti_tema": "Allah ﷻ tidak menyia-nyiakan amal yang baik; balasannya surga 'Adn.",
+ "inti_tema": "Amal yang bagus tidak disia-siakan dan dibalas surga 'Adn.",
  "ayat": [
   {
    "no": 30,
@@ -33,7 +33,7 @@
     ],
     [
      1,
-     "tidak akan"
+     "tidak"
     ],
     [
      1,
@@ -53,36 +53,102 @@
     ],
     [
      1,
-     "amalnya"
+     "amal"
     ]
    ],
-   "cue_arab": [6, 3],
-   "cue_makna": "Amal tidak disia-siakan",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Iman, pahala terjaga",
    "mufradat": [
     {
      "kata": [
-      11,
+      1,
       2
      ],
-     "penjelasan": "Amal yang baik: diniatkan karena Allah dan mengikuti syariat-Nya.",
+     "penjelasan": "Innal-ladzina berarti sesungguhnya orang-orang yang.",
      "rujukan": [
-      "saddi"
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      1
+     ],
+     "penjelasan": "Amanu berarti beriman. As-Sa'di: mencakup seluruh rukun iman.",
+     "rujukan": [
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      2
+     ],
+     "penjelasan": "Wa 'amilush-shalihati berarti dan mengerjakan kebajikan, yang wajib maupun yang dianjurkan.",
+     "rujukan": [
+      "saddi",
+      "katsir"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      3
+     ],
+     "penjelasan": "Inna la nudhi'u berarti sesungguhnya Kami tidak menyia-nyiakan.",
+     "rujukan": [
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      1
+     ],
+     "penjelasan": "Ajra berarti pahala atau balasan.",
+     "rujukan": [
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      10,
+      3
+     ],
+     "penjelasan": "Man ahsana 'amala berarti orang yang memperbagus amal. As-Sa'di: ikhlas karena Allah dan mengikuti syariat.",
+     "rujukan": [
+      "saddi",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Amal kecil yang ikhlas dan benar tidak hilang di sisi Allah ﷻ.",
+   "tadabbur": "Amal yang ikhlas dan sesuai tuntunan dijaga Allah ﷻ, sekecil apa pun.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Setelah ancaman bagi orang zalim, disebut kabar gembira bagi orang beriman."
+     "isi": "Setelah nasib orang zalim, disebutkan nasib orang beriman dan beramal saleh. Ibnu Katsir menyebutnya peralihan dari golongan yang celaka kepada golongan yang bahagia.\n\nAs-Sa'di menjelaskan bahwa amal yang bagus punya dua syarat: diniatkan untuk wajah Allah dan mengikuti syariat-Nya. Amal seperti itu tidak hilang sedikit pun, dan dibalas sesuai amal serta karunia Allah."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah Maha Adil dan Maha Pemurah, menjaga amal hamba-Nya."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Yakin amal tidak hilang membuat hati tetap beramal walau tidak dilihat atau dihargai manusia."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Apakah amal saya sudah ikhlas dan sesuai tuntunan?"
+     "isi": "• Apakah amal saya ikhlas?\n• Apakah caranya sesuai tuntunan?"
     },
     {
      "judul": "Amal",
-     "isi": "Perbaiki satu amal rutin: niat dan caranya."
+     "isi": "• Perbaiki niat dan tata cara satu ibadah.\n• Kerjakan satu kebaikan yang hanya diketahui Allah."
     }
    ]
   },
@@ -103,7 +169,7 @@
     ],
     [
      1,
-     "'Adn (tempat menetap)"
+     "'Adn"
     ],
     [
      1,
@@ -123,7 +189,7 @@
     ],
     [
      1,
-     "mereka diberi perhiasan"
+     "mereka dihiasi"
     ],
     [
      1,
@@ -171,7 +237,7 @@
     ],
     [
      1,
-     "mereka bersandar"
+     "bersandar"
     ],
     [
      1,
@@ -183,7 +249,7 @@
     ],
     [
      1,
-     "dipan-dipan"
+     "dipan-dipan indah"
     ],
     [
      1,
@@ -195,64 +261,164 @@
     ],
     [
      1,
-     "dan alangkah indah"
+     "dan amat indah"
     ],
     [
      1,
-     "tempat istirahat"
+     "tempat bersandar"
     ]
    ],
-   "cue_arab": [1, 3],
-   "cue_makna": "Surga 'Adn",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Bagi mereka surga",
    "mufradat": [
     {
      "kata": [
-      4,
-      1
+      1,
+      2
      ],
-     "penjelasan": "'Adn berarti menetap.",
+     "penjelasan": "Ula'ika lahum berarti mereka itulah, bagi mereka. Merujuk kepada orang beriman dan beramal saleh.",
+     "rujukan": [
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      2
+     ],
+     "penjelasan": "Jannatu 'adn berarti surga tempat menetap selamanya.",
+     "rujukan": [
+      "baghawi",
+      "katsir",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      4
+     ],
+     "penjelasan": "Tajri min tahtihimul-anharu berarti sungai-sungai mengalir di bawah mereka, yaitu di bawah kamar dan tempat tinggal mereka.",
+     "rujukan": [
+      "katsir",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      6
+     ],
+     "penjelasan": "Yuhallauna fiha min asawira min dzahab berarti mereka dihiasi di dalamnya dengan gelang-gelang emas.",
+     "rujukan": [
+      "katsir",
+      "saddi",
+      "gharib"
+     ]
+    },
+    {
+     "kata": [
+      15,
+      3
+     ],
+     "penjelasan": "Wa yalbasuna tsiyaban khudhra berarti dan mereka memakai pakaian hijau.",
      "rujukan": [
       "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      18,
+      3
+     ],
+     "penjelasan": "Min sundusin wa istabraq berarti dari sutra halus dan sutra tebal.",
+     "rujukan": [
+      "baghawi",
+      "katsir",
+      "gharib",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      21,
+      4
+     ],
+     "penjelasan": "Muttaki'ina fiha 'alal-ara'iki berarti bersandar di atas dipan berkelambu. As-Sa'di: tanda istirahat yang sempurna.",
+     "rujukan": [
+      "saddi",
+      "katsir",
+      "baghawi",
+      "gharib"
+     ]
+    },
+    {
+     "kata": [
+      25,
+      2
+     ],
+     "penjelasan": "Ni'mats-tsawab berarti sebaik-baik pahala.",
+     "rujukan": [
+      "baghawi",
       "katsir"
      ]
     },
     {
      "kata": [
-      24,
-      1
+      27,
+      2
      ],
-     "penjelasan": "Dipan berhias.",
+     "penjelasan": "Wa hasunat murtafaqa berarti amat indah sebagai tempat bersandar dan menetap.",
      "rujukan": [
-      "muyassar",
-      "saddi",
+      "baghawi",
       "katsir"
      ]
     }
    ],
-   "tadabbur": "Bandingkan dua \"tempat istirahat\": yang buruk di ayat 29 dan yang indah di sini.",
+   "tadabbur": "Kesabaran menjauhi gemerlap dunia diganti dengan perhiasan dan istirahat yang kekal.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Kenikmatan surga sempurna: tempat, sungai, perhiasan, pakaian, dan istirahat."
+     "isi": "Balasan bagi orang beriman adalah surga 'Adn, tempat menetap yang kekal, dengan sungai yang mengalir di bawah tempat tinggal mereka.\n\nMereka dihiasi gelang emas, memakai pakaian sutra hijau, dan bersandar di dipan yang indah. As-Sa'di menjelaskan bahwa bersandar itu menunjukkan istirahat sempurna tanpa lelah.\n\nPenutupnya berlawanan dengan ayat 29. Ibnu Katsir menunjukkan pasangannya: neraka seburuk-buruk tempat bersandar, surga sebaik-baiknya."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah Maha Pemurah, membalas amal yang terbatas dengan nikmat yang kekal."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Harapan kepada surga meringankan lelahnya ketaatan."
+     "isi": "Rindu kepada surga meringankan hati melepas gemerlap dunia yang disebut pada ayat 28."
     },
     {
-     "judul": "Sambungan",
-     "isi": "Ayat 29 ditutup \"tempat istirahat\" yang jelek, ayat 31 dengan yang indah."
+     "judul": "Kaitan Ayat",
+     "isi": "Ayat 28 melarang berpaling karena perhiasan dunia. Ayat 31 menyebut perhiasan yang jauh lebih baik bagi yang bertahan."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Perhiasan mana yang lebih saya kejar?\n• Apa yang saya korbankan untuk akhirat?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Mohon surga kepada Allah dalam doa.\n• Tahan satu keinginan pamer atau berlebihan, dan alihkan untuk kebaikan."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: jaminan pahala, lalu rincian surga: sungai, perhiasan, pakaian, sandaran.",
+  "ringkasan": "Allah tidak menyia-nyiakan pahala orang yang beriman dan memperbagus amal. Bagi mereka surga 'Adn dengan sungai, perhiasan, pakaian sutra, dan dipan yang indah.",
   "muhasabah": [
-   "Apa yang membuat saya mudah lelah beramal?"
+   "Apakah amal saya ikhlas dan sesuai tuntunan?",
+   "Apa yang saya siapkan untuk akhirat?"
   ],
   "amal": [
-   "Doakan diri dan keluarga agar dimasukkan ke surga."
+   "Perbaiki satu amal dari niat sampai caranya.",
+   "Mohon surga kepada Allah dalam doa.",
+   "Hafalkan ayat 30–31 dan sambungkan dengan ayat 29."
   ]
  }
 }

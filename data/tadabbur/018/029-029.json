@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 29,
  "sampai": 29,
- "inti_tema": "Kebenaran datang dari Allah ﷻ; pilihan kufur setelah jelasnya kebenaran diancam dengan neraka.",
+ "inti_tema": "Kebenaran datang dari Allah ﷻ, dan menolaknya berujung neraka.",
  "ayat": [
   {
    "no": 29,
@@ -13,7 +13,7 @@
     ],
     [
      1,
-     "kebenaran itu"
+     "kebenaran"
     ],
     [
      1,
@@ -21,7 +21,7 @@
     ],
     [
      1,
-     "Rabb kalian"
+     "Tuhan kalian"
     ],
     [
      1,
@@ -29,11 +29,11 @@
     ],
     [
      1,
-     "yang menghendaki"
+     "menghendaki"
     ],
     [
      1,
-     "hendaklah ia beriman"
+     "hendaklah dia beriman"
     ],
     [
      1,
@@ -41,11 +41,11 @@
     ],
     [
      1,
-     "yang menghendaki"
+     "menghendaki"
     ],
     [
      1,
-     "biarlah ia kufur"
+     "biarlah dia kafir"
     ],
     [
      1,
@@ -53,7 +53,7 @@
     ],
     [
      1,
-     "telah menyediakan"
+     "telah Kami sediakan"
     ],
     [
      1,
@@ -61,11 +61,11 @@
     ],
     [
      1,
-     "api"
+     "neraka"
     ],
     [
      1,
-     "yang mengepung"
+     "mengepung"
     ],
     [
      1,
@@ -73,7 +73,7 @@
     ],
     [
      1,
-     "gejolak (dinding)nya"
+     "gejolak pagarnya"
     ],
     [
      1,
@@ -85,11 +85,11 @@
     ],
     [
      1,
-     "mereka akan ditolong"
+     "mereka diberi"
     ],
     [
      1,
-     "dengan air"
+     "air"
     ],
     [
      1,
@@ -97,7 +97,7 @@
     ],
     [
      1,
-     "yang menghanguskan"
+     "menghanguskan"
     ],
     [
      1,
@@ -113,65 +113,179 @@
     ],
     [
      1,
-     "dan alangkah jelek"
+     "dan amat buruk"
     ],
     [
      1,
-     "tempat istirahat"
+     "tempat bersandar"
     ]
    ],
-   "cue_arab": [1, 2],
-   "cue_makna": "Kebenaran sudah jelas",
+   "cue_arab": [
+    1,
+    2
+   ],
+   "cue_makna": "Katakan: inilah kebenaran",
    "mufradat": [
     {
      "kata": [
-      17,
-      1
+      1,
+      4
      ],
-     "penjelasan": "Dinding atau pagar api yang mengelilingi.",
+     "penjelasan": "Wa qulil-haqqu min rabbikum berarti katakanlah: kebenaran datang dari Tuhan kalian. As-Sa'di: petunjuk sudah jelas berbeda dari kesesatan.",
      "rujukan": [
-      "muyassar",
       "saddi",
-      "katsir"
+      "katsir",
+      "thabari"
      ]
     },
     {
      "kata": [
-      22,
-      1
+      5,
+      3
      ],
-     "penjelasan": "Para mufassir menyebut endapan minyak yang sangat panas atau logam yang meleleh; Ibnu Katsir: makna-makna itu tidak saling meniadakan.",
+     "penjelasan": "Fa man sya'a falyu'min berarti siapa yang mau, berimanlah.",
      "rujukan": [
-      "muyassar",
       "saddi",
-      "katsir"
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      3
+     ],
+     "penjelasan": "Wa man sya'a falyakfur berarti siapa yang mau, silakan kafir. Ini ancaman keras, bukan izin.",
+     "rujukan": [
+      "saddi",
+      "katsir",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      3
+     ],
+     "penjelasan": "Inna a'tadna lizh-zhalimin berarti Kami sediakan bagi orang-orang zalim, yaitu orang kafir.",
+     "rujukan": [
+      "katsir",
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      14,
+      4
+     ],
+     "penjelasan": "Naran ahatha bihim suradiquha berarti neraka yang pagarnya mengepung mereka. Ibnu Abbas: dinding dari api.",
+     "rujukan": [
+      "katsir",
+      "baghawi",
+      "saddi",
+      "gharib"
+     ]
+    },
+    {
+     "kata": [
+      18,
+      2
+     ],
+     "penjelasan": "Wa in yastaghitsu berarti jika mereka meminta pertolongan, yaitu meminta minum karena haus.",
+     "rujukan": [
+      "saddi",
+      "thabari",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      20,
+      3
+     ],
+     "penjelasan": "Yughatsu bima'in kal-muhli berarti mereka diberi air seperti muhl. Ibnu Abbas: kental seperti endapan minyak; ada pula yang memaknai logam cair.",
+     "rujukan": [
+      "katsir",
+      "baghawi",
+      "gharib",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      23,
+      2
+     ],
+     "penjelasan": "Yasywil-wujuha berarti menghanguskan wajah karena panasnya.",
+     "rujukan": [
+      "katsir",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      25,
+      2
+     ],
+     "penjelasan": "Bi'sasy-syarab berarti seburuk-buruk minuman.",
+     "rujukan": [
+      "katsir",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      27,
+      2
+     ],
+     "penjelasan": "Wa sa'at murtafaqa berarti amat buruk sebagai tempat bersandar. Maknanya juga tempat tinggal atau tempat berkumpul.",
+     "rujukan": [
+      "thabari",
+      "baghawi",
+      "katsir",
+      "gharib"
      ]
     }
    ],
-   "tadabbur": "Kebebasan memilih tidak berarti kedua pilihan sama nilainya.",
+   "tadabbur": "Kebenaran sudah terang. Pilihan ada, tetapi akibatnya berat.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di dan Ibnu Katsir: \"biarlah ia kufur\" BUKAN izin, melainkan ancaman keras bagi yang memilih kufur setelah jelas."
+     "isi": "Nabi ﷺ diperintah menyatakan bahwa kebenaran berasal dari Allah. Ath-Thabari dan Al-Baghawi menjelaskan bahwa hidayah ada di tangan-Nya, dan Nabi tidak akan mengusir orang beriman demi memenuhi keinginan para pembesar.\n\nKalimat siapa mau beriman dan siapa mau kafir adalah ancaman. As-Sa'di menegaskan bahwa ini bukan izin memilih kekafiran. Manusia diberi kehendak untuk beriman atau kafir, dan setelah penjelasan sampai, hujah tegak atasnya.\n\nAncamannya digambarkan: pagar neraka mengepung sehingga tidak ada jalan keluar. Ketika meminta minum, yang diberikan justru air yang menghanguskan wajah.\n\nIbnu Katsir menjelaskan bahwa berbagai tafsiran tentang muhl saling melengkapi: hitam, kental, busuk, dan sangat panas."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah sumber kebenaran. Dia adil: menjelaskan dahulu, baru membalas."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Rasa takut kepada neraka menjaga hati dari meremehkan kebenaran."
+     "isi": "Takut kepada azab menahan hati dari menunda iman dan taat. Ibnu Abbas, sebagaimana dinukil Al-Baghawi, mengingatkan bahwa iman terjadi dengan kehendak Allah, maka mintalah keteguhan."
+    },
+    {
+     "judul": "Ibrah",
+     "isi": "• Kebenaran tidak diubah untuk menyenangkan orang terpandang.\n• Kebebasan memilih selalu disertai tanggung jawab."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Kebenaran apa yang sudah jelas tetapi masih saya tunda?\n• Apakah saya melunakkan kebenaran agar disukai?"
     },
     {
      "judul": "Amal",
-     "isi": "Berlindunglah kepada Allah dari neraka dalam doa hari ini."
+     "isi": "• Sampaikan satu kebenaran dengan santun.\n• Minta keteguhan iman dan perlindungan dari neraka dalam doa."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: kebenaran dari Rabb, pilihan dengan ancaman, neraka yang mengepung, dan minumannya.",
+  "ringkasan": "Nabi ﷺ diperintah menyatakan bahwa kebenaran dari Allah. Pilihan kafir bukan izin, melainkan diancam dengan neraka yang mengepung dan minuman yang menghanguskan.",
   "muhasabah": [
-   "Adakah kebenaran yang sudah jelas bagi saya tetapi masih saya tunda?"
+   "Kebenaran apa yang masih saya tunda?",
+   "Apakah saya takut kepada akibat menolaknya?"
   ],
   "amal": [
-   "Lakukan satu kewajiban yang selama ini ditunda."
+   "Laksanakan satu kewajiban yang selama ini ditunda.",
+   "Berdoa memohon keteguhan iman.",
+   "Hafalkan ayat 29 dan sambungkan dengan ayat 27–28."
   ]
  }
 }
