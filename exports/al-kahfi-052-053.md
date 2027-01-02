@@ -1,9 +1,9 @@
 ### **✍️ Sub-Tema 16 : Ayat 52-53 ↠ (2)**
 ➥ Tidak Berdayanya Sekutu dan Neraka di Hadapan Pendosa _(pecahan)_
 
-> **💫✧ Alur Memori Hafalan:** (52) Panggil sekutu-sekutu itu → (53) Melihat neraka
+> **💫✧ Alur Memori Hafalan:** (52) Panggillah sekutu-sekutu itu → (53) Neraka di depan mata
 >
-> **🏷️✧ Inti Tema:** Di hari Kiamat sekutu tidak menjawab, dan para pendosa yakin akan masuk neraka tanpa jalan keluar.
+> **🏷️✧ Inti Tema:** Sekutu yang diandalkan tidak menjawab, dan orang berdosa yakin akan jatuh ke neraka tanpa jalan berpaling.
 
 ### **⟪52⟫💫 وَيَوْمَ يَقُولُ ⋯⋯ ⇚ مَّوْبِقًا🌟**
 &nbsp;
@@ -18,24 +18,42 @@
 * شُرَكَآءِىَ = sekutu-sekutu-Ku
 * ٱلَّذِينَ = yang
 * زَعَمْتُمْ = kalian anggap
-* فَدَعَوْهُمْ = lalu mereka memanggilnya
+* فَدَعَوْهُمْ = maka mereka memanggilnya
 * فَلَمْ = tetapi tidak
-* يَسْتَجِيبُوا۟ = menyahut
-* لَهُمْ = kepada mereka
+* يَسْتَجِيبُوا۟ = menjawab
+* لَهُمْ = mereka
 * وَجَعَلْنَا = dan Kami jadikan
 * بَيْنَهُم = di antara mereka
 * مَّوْبِقًا = tempat kebinasaan
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **مَّوْبِقًا** Ibnu Abbas, Qatadah, dan lainnya: tempat binasa; ada yang memaknainya lembah di Jahannam; al-Hasan: permusuhan. Ibnu Katsir menguatkan makna tempat binasa. _(muyassar, katsir)_
+➡️ Lafaz **وَيَوْمَ يَقُولُ** Wa yauma yaqulu berarti pada hari ketika Allah berfirman. _(baghawi, muyassar)_
+
+➡️ Lafaz **نَادُوا۟ شُرَكَآءِىَ ٱلَّذِينَ زَعَمْتُمْ** Nadu syuraka'iyal-ladzina za'amtum berarti panggillah sekutu-Ku menurut anggapan kalian. Ibnu Katsir: sebagai teguran dan celaan. _(katsir, saddi, thabari)_
+
+➡️ Lafaz **فَدَعَوْهُمْ** Fa da'auhum berarti lalu mereka memanggilnya, meminta pertolongan. _(baghawi, muyassar, thabari)_
+
+➡️ Lafaz **فَلَمْ يَسْتَجِيبُوا۟ لَهُمْ** Fa lam yastajibu lahum berarti mereka tidak menjawab dan tidak menolong. _(baghawi, saddi)_
+
+➡️ Lafaz **وَجَعَلْنَا بَيْنَهُم مَّوْبِقًا** Wa ja'alna bainahum maubiqa berarti Kami jadikan di antara mereka tempat kebinasaan. Ath-Thabari menguatkan makna kebinasaan. _(thabari, muyassar, saddi, gharib, baghawi)_
 
 #### **🧠💭 TADABBUR AYAT 52**
-Sandaran selain Allah tidak menjawab saat paling dibutuhkan.
+Yang dipanggil diam. Hubungan itu berakhir dengan kebinasaan.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** As-Sa'di: penyebutan "sekutu-Ku" menurut anggapan mereka; pada hakikatnya Allah tidak bersekutu.
+➡️ **Pesan Utama:** Orang musyrik diminta memanggil sekutu yang dahulu mereka anggap. As-Sa'di menegaskan bahwa pada kenyataannya Allah tidak punya sekutu di langit maupun di bumi.
 
-➡️ **Amal:** Dahulukan doa kepada Allah sebelum mencari bantuan lain.
+Panggilan tidak dijawab, sebab kekuasaan hari itu milik Allah. Tidak ada yang memiliki manfaat sedikit pun.
+
+Di antara mereka dijadikan tempat binasa. As-Sa'di menjelaskan saat itu tampak permusuhan dan sikap saling berlepas diri.
+
+➡️ **Ma'rifatullah:** Allah satu-satunya yang mendengar dan mampu menolong.
+
+➡️ **Dimensi Hati:** Ikatan yang dibangun di atas kemaksiatan berubah menjadi penyesalan.
+
+➡️ **Muhasabah:** • Adakah hubungan saya yang mengajak kepada maksiat?
+
+➡️ **Amal:** • Perbaiki atau batasi satu pergaulan yang menjauhkan dari Allah.
 
 ---
 
@@ -49,7 +67,7 @@ Sandaran selain Allah tidak menjawab saat paling dibutuhkan.
 * وَرَءَا = dan melihat
 * ٱلْمُجْرِمُونَ = orang-orang berdosa
 * ٱلنَّارَ = neraka
-* فَظَنُّوٓا۟ = lalu mereka yakin
+* فَظَنُّوٓا۟ = maka mereka yakin
 * أَنَّهُم = bahwa mereka
 * مُّوَاقِعُوهَا = akan jatuh ke dalamnya
 * وَلَمْ = dan tidak
@@ -58,18 +76,26 @@ Sandaran selain Allah tidak menjawab saat paling dibutuhkan.
 * مَصْرِفًا = tempat berpaling
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **فَظَنُّوٓا۟** Zhann di sini bermakna yakin. _(muyassar, saddi)_
+➡️ Lafaz **وَرَءَا ٱلْمُجْرِمُونَ ٱلنَّارَ** Wa ra'al-mujrimunan-nar berarti orang berdosa melihat neraka. _(muyassar, saddi)_
 
-➡️ Lafaz **مَصْرِفًا** Jalan untuk menghindar. _(muyassar, saddi, katsir)_
+➡️ Lafaz **فَظَنُّوٓا۟ أَنَّهُم مُّوَاقِعُوهَا** Fa zhannu annahum muwaqi'uha berarti mereka yakin akan jatuh ke dalamnya; zhan di sini bermakna yakin. _(saddi, gharib, muyassar)_
+
+➡️ Lafaz **وَلَمْ يَجِدُوا۟ عَنْهَا مَصْرِفًا** Wa lam yajidu 'anha mashrifa berarti tidak menemukan tempat berpaling darinya. _(muyassar, saddi, gharib)_
 
 #### **🧠💭 TADABBUR AYAT 53**
-Menunggu azab yang pasti sudah merupakan siksaan tersendiri.
+Saat sudah terlihat, jalan keluar sudah tertutup.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Ibnu Katsir: melihatnya lebih dahulu menambah cemas dan sedih mereka.
+➡️ **Pesan Utama:** Mereka melihat Jahanam sebelum memasukinya, dan kegelisahan memuncak karena tahu pasti akan masuk.
 
-➡️ **Dimensi Hati:** Takut sekarang mendorong mencari jalan selamat selagi terbuka.
+Tidak ada jalan menghindar. As-Sa'di menambahkan tidak ada pemberi syafaat tanpa izin Allah, dan menyebut ayat ini menggetarkan hati.
 
-➡️ **Amal:** Mohon perlindungan dari neraka setelah shalat.
+➡️ **Ma'rifatullah:** Ketetapan Allah tidak dapat dielakkan.
+
+➡️ **Dimensi Hati:** Rasa takut yang hadir sekarang masih berguna karena pintu taubat terbuka.
+
+➡️ **Muhasabah:** • Apa yang saya tunda, seakan jalan keluar selalu ada?
+
+➡️ **Amal:** • Bertaubat sekarang dari satu dosa yang berulang.
 
 ---

@@ -1,9 +1,9 @@
 ### **✍️ Sub-Tema 4 : Ayat 13-14 ↠ (2)**
 ➥ Keimanan para Pemuda dan Keteguhan Hati Mereka _(pecahan)_
 
-> **💫✧ Alur Memori Hafalan:** (13) Kisah yang benar → (14) Hati diteguhkan, tauhid diucapkan
+> **💫✧ Alur Memori Hafalan:** (13) Kisah benar, petunjuk ditambah → (14) Hati diteguhkan, tauhid dinyatakan
 >
-> **🏷️✧ Inti Tema:** Para pemuda itu beriman, lalu Allah ﷻ menambah petunjuk dan meneguhkan hati mereka untuk menyatakan tauhid.
+> **🏷️✧ Inti Tema:** Para pemuda beriman, lalu Allah ﷻ menambah petunjuk dan meneguhkan hati mereka untuk menyatakan tauhid.
 
 ### **⟪13⟫💫 نَّحْنُ نَقُصُّ ⋯⋯ ⇚ هُدًى🌟**
 &nbsp;
@@ -16,36 +16,54 @@
 * نَقُصُّ = menceritakan
 * عَلَيْكَ = kepadamu
 * نَبَأَهُم = berita mereka
-* بِٱلْحَقِّ = dengan benar
+* بِٱلْحَقِّ = dengan sebenarnya
 * إِنَّهُمْ = sesungguhnya mereka
-* فِتْيَةٌ = para pemuda
+* فِتْيَةٌ = (adalah) para pemuda
 * ءَامَنُوا۟ = yang beriman
-* بِرَبِّهِمْ = kepada Rabb mereka
+* بِرَبِّهِمْ = kepada Tuhan mereka
 * وَزِدْنَٰهُمْ = dan Kami tambahkan kepada mereka
 * هُدًى = petunjuk
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **بِٱلْحَقِّ** Bil-haqq berarti dengan benar. As-Sa'di dan Ath-Thabari menjelaskan kisah ini disampaikan dengan jujur dan meyakinkan, tanpa keraguan, sehingga inilah sumber yang dipegang tentang mereka. _(saddi, thabari, muyassar)_
+➡️ Lafaz **نَّحْنُ نَقُصُّ** Nahnu naqusshu berarti Kami menceritakan. Allah sendiri yang menuturkan kisah ini. Al-Baghawi memaknainya: Kami bacakan kepadamu. _(baghawi, thabari)_
 
-➡️ Lafaz **فِتْيَةٌ** Fityah berarti para pemuda. As-Sa'di menerangkan bentuk jamak ini menunjukkan jumlah sedikit, di bawah sepuluh; Ibnu Katsir menambahkan bahwa pemuda lebih mudah menerima kebenaran. _(saddi, katsir)_
+➡️ Lafaz **عَلَيْكَ** 'Alaika berarti kepadamu, yaitu kepada Nabi ﷺ. Ath-Thabari menjelaskan kaum musyrik dari kaumnya bertanya kepada beliau tentang para pemuda ini. _(thabari, muyassar)_
 
-➡️ Lafaz **وَزِدْنَٰهُمْ هُدًى** Zidnahum hudan berarti Kami tambahkan petunjuk kepada mereka. As-Sa'di menjelaskannya sebagai ilmu yang bermanfaat dan amal saleh, yang diberikan karena mereka lebih dahulu mengambil petunjuk iman. _(saddi, baghawi)_
+➡️ Lafaz **نَبَأَهُم** Naba'ahum berarti berita mereka, yaitu kabar tentang para penghuni gua. _(baghawi, muyassar)_
+
+➡️ Lafaz **بِٱلْحَقِّ** Bil-haqq berarti dengan sebenarnya. As-Sa'di dan Ath-Thabari: dengan jujur dan yakin, tanpa keraguan sedikit pun. _(saddi, thabari, baghawi)_
+
+➡️ Lafaz **إِنَّهُمْ** Innahum berarti sesungguhnya mereka. Inna menegaskan berita yang datang sesudahnya, yaitu jati diri mereka sebagai pemuda beriman. _(saddi)_
+
+➡️ Lafaz **فِتْيَةٌ** Fityah berarti para pemuda. As-Sa'di menerangkan bentuk jamak ini menunjukkan jumlah sedikit, di bawah sepuluh. _(saddi, katsir, baghawi)_
+
+➡️ Lafaz **ءَامَنُوا۟ بِرَبِّهِمْ** Amanu bi rabbihim berarti mereka beriman kepada Tuhan mereka. Ibnu Katsir: mengakui keesaan-Nya dan bersaksi tiada sesembahan yang benar selain Dia. _(katsir, saddi, muyassar)_
+
+➡️ Lafaz **وَزِدْنَٰهُمْ هُدًى** Wa zidnahum hudan berarti dan Kami tambahkan petunjuk kepada mereka. As-Sa'di: ilmu yang bermanfaat dan amal saleh. Ath-Thabari: tambahan iman dan pemahaman agama. _(saddi, thabari, baghawi, muyassar)_
 
 #### **🧠💭 TADABBUR AYAT 13**
-Iman yang jujur dibalas Allah ﷻ dengan tambahan petunjuk. Langkah pertama menuju kebenaran membuka langkah berikutnya.
+Iman yang mereka pegang dibalas Allah ﷻ dengan petunjuk yang bertambah. Satu langkah jujur menuju kebenaran membuka langkah berikutnya.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** As-Sa'di menjelaskan bahwa Allah menerima keimanan para pemuda itu lalu menambahkan hidayah kepada mereka. Ibnu Katsir menyebut ayat ini dijadikan dalil oleh para imam, seperti Al-Bukhari, bahwa iman bertambah dan berkurang.
+➡️ **Pesan Utama:** Ayat 9 sampai 12 menyajikan kisah ini secara ringkas. Mulai ayat ini rinciannya dibuka, sebagaimana dijelaskan As-Sa'di dan Ibnu Katsir. Pembukanya adalah jaminan bahwa Allah sendiri yang menceritakannya dengan sebenarnya, sehingga berita inilah yang dijadikan pegangan.
 
-➡️ **Ma'rifatullah:** Allah Maha Mensyukuri: Dia membalas keimanan hamba dengan petunjuk yang lebih banyak. Berita dari-Nya benar, tanpa keraguan sedikit pun.
+Hal pertama yang disebut tentang mereka adalah usia dan iman: para pemuda yang beriman kepada Tuhan mereka. Ibnu Katsir mengamati bahwa pemuda lebih mudah menerima kebenaran daripada orang tua yang sudah mengeras dalam kebatilan, dan kebanyakan orang yang menyambut seruan Rasulullah ﷺ adalah pemuda.
 
-➡️ **Dimensi Hati:** Hati yang menerima kebenaran tanpa menunda akan mendapat pandangan yang lebih jernih. Ath-Thabari menjelaskan tambahan itu membuat mereka sabar meninggalkan kehidupan yang lapang demi agama.
+Hal kedua adalah tambahan petunjuk. As-Sa'di menjelaskan bahwa karena mereka telah mengambil petunjuk iman, Allah menambahkan kepada mereka ilmu yang bermanfaat dan amal saleh. Menurut Ath-Thabari, tambahan itu membuat mereka sabar meninggalkan negeri dan hidup nyaman demi agama.
 
-➡️ **Muhasabah:** Apakah iman saya pekan ini bertambah atau berkurang, dan apa penyebabnya? Adakah kebenaran yang sudah saya ketahui tetapi masih saya tunda?
+Ibnu Katsir menyebut bahwa sejumlah imam, seperti Al-Bukhari, berdalil dengan ayat ini bahwa iman bertambah dan bertingkat-tingkat, bisa naik dan turun.
 
-➡️ **Amal:** Pelajari satu ilmu agama hari ini dan langsung amalkan. Pilih yang sederhana agar benar-benar terlaksana.
+➡️ **Ma'rifatullah:** Allah Maha Mengetahui apa yang terjadi, dan berita dari-Nya benar tanpa keraguan. As-Sa'di menyebut Allah mensyukuri iman para pemuda itu, lalu membalasnya dengan petunjuk yang lebih banyak.
 
-➡️ **Kaitan Ayat:** Ayat 9–12 meringkas kisah, dan ayat 13 memulai rinciannya.
+➡️ **Dimensi Hati:** Hati yang menerima kebenaran tidak berhenti di satu titik. Ia bisa bertambah terang bila diikuti, dan karena iman dapat berkurang, ia perlu dirawat. Masa muda bukan alasan menunda ketaatan.
+
+➡️ **Muhasabah:** • Ilmu yang sudah saya ketahui, sudahkah saya amalkan?
+• Apa yang belakangan ini membuat iman saya naik atau turun?
+• Apakah saya menunda ketaatan dengan alasan masih muda atau sibuk?
+
+➡️ **Amal:** • Amalkan hari ini satu ilmu yang selama ini baru Anda ketahui.
+• Mintalah tambahan petunjuk dalam doa.
+• Ajak satu teman untuk belajar atau beribadah bersama.
 
 ---
 
@@ -57,46 +75,72 @@ Iman yang jujur dibalas Allah ﷻ dengan tambahan petunjuk. Langkah pertama menu
 
 **💡💬 Per Kata**
 * وَرَبَطْنَا = dan Kami teguhkan
-* عَلَىٰ = pada
+* عَلَىٰ = (pada)
 * قُلُوبِهِمْ = hati mereka
 * إِذْ = ketika
 * قَامُوا۟ = mereka berdiri
 * فَقَالُوا۟ = lalu mereka berkata
-* رَبُّنَا = Rabb kami
-* رَبُّ = Rabb
+* رَبُّنَا = Tuhan kami
+* رَبُّ = (adalah) Tuhan
 * ٱلسَّمَٰوَٰتِ = langit
 * وَٱلْأَرْضِ = dan bumi
 * لَن = tidak akan
 * نَّدْعُوَا۟ = kami menyeru
 * مِن = dari
 * دُونِهِۦٓ = selain-Nya
-* إِلَٰهًا = tuhan
+* إِلَٰهًا = sesembahan
 * لَّقَدْ = sungguh
-* قُلْنَآ = kami telah berkata
-* إِذًا = kalau begitu
-* شَطَطًا = perkataan yang sangat jauh dari kebenaran
+* قُلْنَآ = kami telah mengucapkan
+* إِذًا = kalau demikian
+* شَطَطًا = perkataan yang melampaui batas
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **وَرَبَطْنَا عَلَىٰ قُلُوبِهِمْ** Rabathna 'ala qulubihim secara bahasa berarti Kami ikat hati mereka. Maksudnya Allah memberi kesabaran, keteguhan, dan ketenangan pada saat yang mencekam. _(saddi, gharib, baghawi)_
+➡️ Lafaz **وَرَبَطْنَا** Rabathna berarti Kami ikat atau Kami teguhkan. As-Sa'di: Kami jadikan mereka sabar, teguh, dan tenteram dalam keadaan yang menggelisahkan. _(gharib, saddi, baghawi, thabari)_
 
-➡️ Lafaz **نَّدْعُوَا۟ مِن دُونِهِۦٓ** Lan nad'uwa min dunihi berarti kami tidak akan menyeru selain Dia. Ibnu Katsir menjelaskan lan di sini menafikan untuk selamanya, jadi ikrar ini tidak mengenal tawar-menawar. _(katsir, saddi)_
+➡️ Lafaz **عَلَىٰ قُلُوبِهِمْ** 'Ala qulubihim berarti pada hati mereka. Yang diteguhkan lebih dahulu adalah hati, dengan cahaya iman. Qatadah memaknainya: dengan iman. _(thabari, baghawi, muyassar)_
 
-➡️ Lafaz **شَطَطًا** Syathath berarti melampaui batas. Qatadah menafsirkannya dusta dan Ibnu 'Abbas menafsirkannya kezaliman, maksudnya ucapan yang sangat jauh dari kebenaran. _(baghawi, thabari, gharib)_
+➡️ Lafaz **إِذْ قَامُوا۟** Idz qamu berarti ketika mereka berdiri, menurut Al-Muyassar dan Ath-Thabari di hadapan raja kafir yang mencela mereka karena meninggalkan berhala. _(muyassar, baghawi, thabari)_
+
+➡️ Lafaz **فَقَالُوا۟** Faqalu berarti lalu mereka berkata. Keteguhan hati itu tampak pada ucapan yang terang. _(katsir, muyassar)_
+
+➡️ Lafaz **رَبُّنَا رَبُّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ** Rabbuna rabbus-samawati wal-ardh berarti Tuhan kami adalah Tuhan langit dan bumi. As-Sa'di: Yang mencipta, memberi rezeki, dan mengatur; bukan berhala yang tidak kuasa apa-apa. _(saddi, thabari, muyassar)_
+
+➡️ Lafaz **لَن نَّدْعُوَا۟** Lan nad'uwa berarti kami sama sekali tidak akan menyeru. Ibnu Katsir menjelaskan lan di sini menafikan untuk selamanya: hal itu tidak akan pernah mereka lakukan. _(katsir, saddi)_
+
+➡️ Lafaz **مِن دُونِهِۦٓ إِلَٰهًا** Min dunihi ilaha berarti sesembahan selain Dia. Semua selain Allah adalah makhluk-Nya, sehingga tidak layak diibadahi. _(thabari, saddi)_
+
+➡️ Lafaz **لَّقَدْ قُلْنَآ** Laqad qulna berarti sungguh kami telah mengucapkan. Maksudnya, seandainya mereka menyeru selain Allah, ucapan itu pasti batil. _(baghawi, katsir, thabari)_
+
+➡️ Lafaz **إِذًا** Idzan berarti kalau demikian, yaitu bila kami menyeru sesembahan selain Dia. _(baghawi, saddi)_
+
+➡️ Lafaz **شَطَطًا** Syathatha berarti perkataan yang melampaui batas. Ibnu 'Abbas: kezaliman; Qatadah: dusta; Ibnu Zaid: kesalahan; Ibnu Qutaibah: berlebih-lebihan. _(gharib, baghawi, thabari, katsir)_
 
 #### **🧠💭 TADABBUR AYAT 14**
-Keteguhan untuk menyatakan tauhid adalah pemberian Allah ﷻ. Mintalah keteguhan, jangan mengandalkan keberanian diri.
+Keberanian mereka lahir dari hati yang diteguhkan Allah ﷻ. Yang mereka nyatakan sederhana dan kokoh: Pencipta langit dan bumi saja yang berhak diibadahi.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Al-Muyassar menjelaskan bahwa Allah menguatkan hati mereka ketika berdiri di hadapan raja kafir yang mencela mereka karena meninggalkan berhala. Mereka menegaskan hanya menyembah Rabb langit dan bumi.
+➡️ **Pesan Utama:** Ayat 13 menyebut iman dan tambahan petunjuk; ayat ini memperlihatkan buahnya saat diuji. Allah meneguhkan hati mereka dengan kesabaran. Ath-Thabari dan Al-Baghawi menjelaskan bahwa dengan itu mereka sanggup meninggalkan negeri kaumnya serta kehidupan yang mapan.
 
-➡️ **Ma'rifatullah:** As-Sa'di menerangkan bahwa Dialah yang mencipta, memberi rezeki, dan mengatur, sedangkan berhala tidak mampu memberi manfaat atau mudarat. Karena Dia satu-satunya Rabb, hanya Dia yang berhak diibadahi.
+Keteguhan itu terjadi ketika mereka berdiri lalu berbicara. Al-Muyassar, Al-Baghawi, dan Ath-Thabari menerangkan bahwa mereka berdiri di hadapan raja kafir yang mencela mereka karena tidak menyembah berhala.
 
-➡️ **Dimensi Hati:** As-Sa'di menyebut ketenangan hati di tengah keadaan genting sebagai kelembutan Allah kepada mereka. Takut kepada manusia mengecil ketika hati diikat dengan iman.
+Jawaban mereka berisi pengakuan, penolakan, dan penilaian. Tuhan mereka adalah Tuhan langit dan bumi. Mereka tidak akan menyeru selain Dia. Bila melakukannya, mereka mengucapkan kebatilan yang melampaui batas.
 
-➡️ **Muhasabah:** Apakah saya malu atau takut menampakkan ketaatan di hadapan orang lain? Adakah sesuatu selain Allah yang saya gantungi seakan ia pemberi manfaat?
+As-Sa'di menjelaskan bahwa mereka berdalil dengan tauhid rububiyah untuk menetapkan tauhid uluhiyah: karena hanya Dia yang mencipta dan mengatur, hanya Dia yang diibadahi. Menurutnya, ini menunjukkan sempurnanya pengenalan mereka kepada Allah.
 
-➡️ **Amal:** Mohon keteguhan hati kepada Allah setelah shalat hari ini. Kerjakan satu ketaatan yang selama ini tertahan karena takut penilaian orang.
+➡️ **Ma'rifatullah:** Allah adalah Tuhan langit dan bumi, yang mencipta, memberi rezeki, dan mengatur. Dia juga yang menguasai hati: sabar dan ketenangan di saat genting adalah karunia-Nya. As-Sa'di menyebutnya bagian dari kelembutan Allah kepada mereka.
 
-➡️ **Kaitan Ayat:** Ayat 13 menyebut tambahan petunjuk, ayat 14 memperlihatkan buahnya berupa keteguhan.
+➡️ **Dimensi Hati:** Ikhlas dan keyakinan membuat hati mampu berkata benar walaupun takut. Keteguhan bukan hasil kekuatan diri semata, maka ia perlu diminta. Tenang di tengah tekanan adalah tanda hati yang bersandar kepada Allah.
+
+➡️ **Ibrah:** • Keteguhan datang bersama iman yang dijaga.
+• Tauhid dijelaskan dengan alasan yang terang, bukan sekadar ikut-ikutan.
+• Ibnu Katsir membawakan hadits Al-Bukhari tentang lari membawa agama dari fitnah. Ia menegaskan bahwa mengasingkan diri disyariatkan dalam keadaan seperti itu, tidak di luar itu.
+
+➡️ **Muhasabah:** • Di hadapan siapa saya paling sulit menampakkan ketaatan?
+• Apakah saya bisa menjelaskan mengapa hanya Allah yang berhak diibadahi?
+• Saat tertekan, apakah saya meminta keteguhan kepada Allah?
+
+➡️ **Amal:** • Berdoalah agar hati diteguhkan di atas agama.
+• Pelajari dalil tauhid dari penciptaan, lalu jelaskan dengan santun kepada satu orang.
+• Tunaikan satu ketaatan yang selama ini Anda sembunyikan karena malu.
 
 ---

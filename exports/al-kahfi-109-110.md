@@ -1,9 +1,9 @@
 ### **✍️ Sub-Tema 31 : Ayat 109-110 ↠ (2)**
 ➥ Luasnya Kalimat Allah serta Tauhid dan Amal Saleh _(pecahan)_
 
-> **💫✧ Alur Memori Hafalan:** (109) Laut menjadi tinta → (110) Amal saleh tanpa syirik
+> **💫✧ Alur Memori Hafalan:** (109) Seandainya laut jadi tinta → (110) Manusia penerima wahyu
 >
-> **🏷️✧ Inti Tema:** Kalimat Allah ﷻ tidak akan habis; penutup surah: tauhid, amal saleh, dan ikhlas.
+> **🏷️✧ Inti Tema:** Kalimat Allah tidak terbatas, dan jalan menuju perjumpaan dengan-Nya adalah tauhid serta amal saleh.
 
 ### **⟪109⟫💫 قُل لَّوْ ⋯⋯ ⇚ مَدَدًا🌟**
 &nbsp;
@@ -13,38 +13,59 @@
 
 **💡💬 Per Kata**
 * قُل = katakanlah
-* لَّوْ = sekiranya
+* لَّوْ = seandainya
 * كَانَ = adalah
 * ٱلْبَحْرُ = laut
-* مِدَادًا = menjadi tinta
-* لِّكَلِمَٰتِ = untuk (menulis) kalimat-kalimat
-* رَبِّى = Rabbku
-* لَنَفِدَ = pasti habis
+* مِدَادًا = tinta
+* لِّكَلِمَٰتِ = untuk kalimat-kalimat
+* رَبِّى = Tuhanku
+* لَنَفِدَ = niscaya habislah
 * ٱلْبَحْرُ = laut itu
 * قَبْلَ = sebelum
 * أَن = bahwa
 * تَنفَدَ = habis
 * كَلِمَٰتُ = kalimat-kalimat
-* رَبِّى = Rabbku
+* رَبِّى = Tuhanku
 * وَلَوْ = meskipun
 * جِئْنَا = Kami datangkan
 * بِمِثْلِهِۦ = sebanyak itu
 * مَدَدًا = sebagai tambahan
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **مِدَادًا** Tinta. _(muyassar)_
+➡️ Lafaz **قُل لَّوْ كَانَ** Qul lau kana berarti katakanlah: seandainya. _(muyassar, katsir, thabari)_
 
-➡️ Lafaz **مَدَدًا** Tambahan. _(muyassar)_
+➡️ Lafaz **ٱلْبَحْرُ مِدَادًا** Al-bahru midada berarti laut menjadi tinta bagi pena yang menulis. _(muyassar, katsir, thabari)_
+
+➡️ Lafaz **لِّكَلِمَٰتِ رَبِّى** Likalimati rabbi berarti untuk kalimat-kalimat Tuhanku: ilmu, hikmah, dan wahyu-Nya. _(muyassar, katsir, saddi)_
+
+➡️ Lafaz **لَنَفِدَ ٱلْبَحْرُ** Lanafidal-bahr berarti niscaya laut itu habis. _(katsir, saddi)_
+
+➡️ Lafaz **قَبْلَ أَن تَنفَدَ كَلِمَٰتُ رَبِّى** Qabla an tanfada kalimatu rabbi berarti sebelum kalimat Tuhanku habis. _(muyassar, saddi)_
+
+➡️ Lafaz **وَلَوْ جِئْنَا بِمِثْلِهِۦ مَدَدًا** Wa lau ji'na bimitslihi madada berarti sekalipun didatangkan laut lain sebagai tambahan. _(katsir, thabari, muyassar)_
 
 #### **🧠💭 TADABBUR AYAT 109**
-Ilmu manusia sangat sedikit di hadapan ilmu Allah.
+Yang habis adalah alat tulisnya, bukan yang hendak ditulis.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Ma'rifatullah:** Muyassar: ayat ini menetapkan sifat Kalam bagi Allah, hakiki sesuai keagungan-Nya.
+➡️ **Pesan Utama:** Surah ini memuat kisah-kisah yang mengagumkan, lalu ditutup dengan pernyataan bahwa kalimat Allah jauh lebih luas.
 
-➡️ **Dimensi Hati:** Mengagungkan Allah melahirkan rendah hati dalam berilmu.
+Ibnu Katsir menjelaskan: laut demi laut ditambahkan pun tidak akan mencukupi, sebagaimana disebut juga dalam surah Luqman ayat 27.
 
-➡️ **Amal:** Pelajari satu ayat baru hari ini.
+As-Sa'di menerangkan bahwa perumpamaan itu mendekatkan makna. Laut adalah makhluk yang berakhir, sedangkan kalam Allah adalah sifat-Nya yang bukan makhluk dan tidak berbatas.
+
+Beliau juga mengumpamakan seluruh ilmu makhluk dibanding ilmu Allah lebih kecil daripada apa yang diambil paruh seekor burung dari laut.
+
+➡️ **Ma'rifatullah:** Al-Muyassar menegaskan ayat ini menetapkan sifat kalam bagi Allah secara hakiki, sesuai keagungan-Nya. Ilmu dan hikmah-Nya tidak terjangkau.
+
+➡️ **Dimensi Hati:** Semakin mengenal keluasan ilmu Allah, semakin kecil rasa bangga atas ilmu sendiri.
+
+➡️ **Kaitan Ayat:** Musa menempuh perjalanan untuk ilmu yang belum ia punya (ayat 60–82). Ayat ini menegaskan bahwa ilmu Allah melampaui semuanya.
+
+➡️ **Muhasabah:** • Apakah saya masih mau belajar?
+• Apakah saya berani berkata tidak tahu?
+
+➡️ **Amal:** • Baca satu ayat beserta tafsirnya dan catat hal baru yang dipelajari.
 
 ---
 
@@ -58,7 +79,7 @@ Ilmu manusia sangat sedikit di hadapan ilmu Allah.
 * قُلْ = katakanlah
 * إِنَّمَآ = sesungguhnya hanyalah
 * أَنَا۠ = aku
-* بَشَرٌ = manusia
+* بَشَرٌ = seorang manusia
 * مِّثْلُكُمْ = seperti kalian
 * يُوحَىٰٓ = diwahyukan
 * إِلَىَّ = kepadaku
@@ -66,35 +87,59 @@ Ilmu manusia sangat sedikit di hadapan ilmu Allah.
 * إِلَٰهُكُمْ = Tuhan kalian
 * إِلَٰهٌ = Tuhan
 * وَٰحِدٌ = Yang Esa
-* فَمَن = maka siapa
-* كَانَ = yang
+* فَمَن = maka siapa yang
+* كَانَ = adalah
 * يَرْجُوا۟ = mengharap
 * لِقَآءَ = pertemuan
-* رَبِّهِۦ = dengan Rabbnya
-* فَلْيَعْمَلْ = hendaklah ia mengerjakan
+* رَبِّهِۦ = dengan Tuhannya
+* فَلْيَعْمَلْ = maka hendaklah ia beramal
 * عَمَلًا = amal
 * صَٰلِحًا = yang saleh
-* وَلَا = dan janganlah
-* يُشْرِكْ = ia mempersekutukan
+* وَلَا = dan jangan
+* يُشْرِكْ = ia menyekutukan
 * بِعِبَادَةِ = dalam ibadah
-* رَبِّهِۦٓ = kepada Rabbnya
+* رَبِّهِۦٓ = kepada Tuhannya
 * أَحَدًۢا = seorang pun
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **عَمَلًا صَٰلِحًا** Amal yang sesuai syariat. _(muyassar, saddi, katsir)_
+➡️ Lafaz **قُلْ إِنَّمَآ أَنَا۠ بَشَرٌ مِّثْلُكُمْ** Qul innama ana basyarun mitslukum berarti katakanlah: aku hanya manusia seperti kalian. As-Sa'di: bukan tuhan dan tidak mengetahui yang gaib. _(saddi, thabari, katsir)_
 
-➡️ Lafaz **وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِۦٓ أَحَدًۢا** Tidak memperlihatkan amal demi dipuji; ikhlas untuk Wajah Allah. _(saddi, katsir)_
+➡️ Lafaz **يُوحَىٰٓ إِلَىَّ** Yuha ilayya berarti diwahyukan kepadaku; itulah keutamaan beliau. _(saddi, muyassar)_
+
+➡️ Lafaz **أَنَّمَآ إِلَٰهُكُمْ إِلَٰهٌ وَٰحِدٌ** Annama ilahukum ilahun wahid berarti bahwa sembahan kalian hanya satu. _(thabari, saddi, katsir)_
+
+➡️ Lafaz **فَمَن كَانَ يَرْجُوا۟ لِقَآءَ رَبِّهِۦ** Fa man kana yarju liqa'a rabbih berarti siapa mengharap berjumpa Tuhannya. Yarju juga dimaknai takut. _(gharib, muyassar, thabari, katsir)_
+
+➡️ Lafaz **فَلْيَعْمَلْ عَمَلًا صَٰلِحًا** Fal ya'mal 'amalan shaliha berarti hendaklah beramal sesuai syariat Allah. _(saddi, katsir, muyassar)_
+
+➡️ Lafaz **وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِۦٓ أَحَدًۢا** Wa la yusyrik bi'ibadati rabbihi ahada berarti jangan menyekutukan siapa pun dalam ibadah, termasuk riya'. _(saddi, katsir, thabari)_
 
 #### **🧠💭 TADABBUR AYAT 110**
-Dua syarat diterimanya amal: ikhlas dan sesuai tuntunan.
+Dua syarat menutup surah: amal yang benar dan hati yang ikhlas.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Rasul ﷺ manusia hamba Allah; kelebihannya adalah wahyu.
+➡️ **Pesan Utama:** Nabi ﷺ diperintahkan menegaskan bahwa beliau manusia. Kelebihan beliau adalah wahyu.
 
-➡️ **Dimensi Hati:** Riya' disebut sebagai syirik kecil dalam hadis Mahmud bin Labid yang dibawakan Ibnu Katsir dari Musnad Ahmad.
+Ibnu Katsir menjelaskan bahwa berita tentang Ashhabul Kahfi dan Dzulqarnain yang beliau sampaikan hanya diketahui karena Allah memberitahukannya.
 
-➡️ **Muhasabah:** Apakah amal saya tetap sama jika tidak ada yang melihat?
+Inti wahyu itu satu: sembahan yang berhak diibadahi hanya Allah.
 
-➡️ **Amal:** Rahasiakan satu amal saleh hari ini.
+Bagi yang mengharap perjumpaan dengan-Nya ada dua syarat. Amal itu saleh, yakni sesuai syariat, dan bebas dari syirik, yakni ikhlas. Ibnu Katsir menyebut keduanya rukun amal yang diterima.
+
+As-Sa'di dan Ath-Thabari memasukkan riya' ke dalam larangan menyekutukan ini.
+
+➡️ **Ma'rifatullah:** Allah Maha Esa, satu-satunya yang berhak diibadahi, dan akan ditemui hamba-Nya.
+
+➡️ **Dimensi Hati:** Ikhlas diuji oleh keinginan dipuji. Rasa takut dan harap berjalan bersama.
+
+➡️ **Kaitan Ayat:** Ayat 103–104 memperingatkan amal yang sia-sia. Ayat ini memberi jalan keluarnya: sesuai tuntunan dan ikhlas.
+
+➡️ **Ibrah:** • Nabi ﷺ dimuliakan sebagai hamba dan rasul, tidak diangkat melebihi kedudukan itu.
+
+➡️ **Muhasabah:** • Untuk siapa sebenarnya saya beramal?
+• Apakah amal saya ada tuntunannya?
+
+➡️ **Amal:** • Perbarui niat sebelum beramal.
+• Berdoa agar dijauhkan dari riya'.
 
 ---

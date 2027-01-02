@@ -1,9 +1,9 @@
 ### **✍️ Sub-Tema 22 : Ayat 83-85 ↠ (3)**
 ➥ Kekuasaan yang Allah Berikan kepada Dzulqarnain _(pecahan)_
 
-> **💫✧ Alur Memori Hafalan:** (83) Pertanyaan tentang Dzulqarnain → (84) Diberi sarana → (85) Maka ia menempuh jalan
+> **💫✧ Alur Memori Hafalan:** (83) Pertanyaan tentang Dzulqarnain → (84) Diberi kedudukan di bumi → (85) Menempuh jalan
 >
-> **🏷️✧ Inti Tema:** Allah ﷻ memberi Dzulqarnain kekuasaan dan sarana, dan ia menempuh sarana itu.
+> **🏷️✧ Inti Tema:** Kekuasaan dan segala sarana Dzulqarnain adalah pemberian Allah, lalu ia menggunakannya dengan sungguh-sungguh.
 
 ### **⟪83⟫💫 وَيَسْـَٔلُونَكَ عَن ⋯⋯ ⇚ ذِكْرًا🌟**
 &nbsp;
@@ -14,24 +14,40 @@
 **💡💬 Per Kata**
 * وَيَسْـَٔلُونَكَ = dan mereka bertanya kepadamu
 * عَن = tentang
-* ذِى = Dzul
-* ٱلْقَرْنَيْنِ = Qarnain
+* ذِى = pemilik
+* ٱلْقَرْنَيْنِ = dua tanduk
 * قُلْ = katakanlah
 * سَأَتْلُوا۟ = akan aku bacakan
 * عَلَيْكُم = kepada kalian
-* مِّنْهُ = tentangnya
-* ذِكْرًا = peringatan (kisah)
+* مِّنْهُ = darinya
+* ذِكْرًا = sebuah peringatan
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **ذِكْرًا** Bagian kisah yang mengandung pelajaran; tidak semua rinciannya diceritakan. _(saddi)_
+➡️ Lafaz **وَيَسْـَٔلُونَكَ عَن** Wa yas'alunaka 'an berarti mereka bertanya kepadamu tentang. As-Sa'di: penanyanya Ahli Kitab atau orang musyrik. _(saddi, thabari, muyassar)_
+
+➡️ Lafaz **ذِى ٱلْقَرْنَيْنِ** Dzil-qarnain berarti pemilik dua tanduk, sebuah julukan. Sebab penamaannya diperselisihkan. _(baghawi, thabari)_
+
+➡️ Lafaz **قُلْ سَأَتْلُوا۟ عَلَيْكُم** Qul sa'atlu 'alaikum berarti katakanlah: akan aku bacakan kepada kalian. _(saddi, muyassar, thabari)_
+
+➡️ Lafaz **مِّنْهُ ذِكْرًا** Minhu dzikra berarti sebagian dari beritanya sebagai pelajaran. As-Sa'di: selain itu tidak dibacakan. _(saddi, muyassar)_
 
 #### **🧠💭 TADABBUR AYAT 83**
-Al-Qur'an menceritakan sejarah sebatas yang memberi pelajaran.
+Al-Qur'an menyampaikan bagian kisah yang bermanfaat, bukan semua rinciannya.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** As-Sa'di: yang bertanya Ahli Kitab atau kaum musyrikin; Ibnu Katsir: kaum kafir Makkah atas saran Ahli Kitab.
+➡️ **Pesan Utama:** Pertanyaan diajukan kepada Nabi ﷺ, dan jawabannya datang dari wahyu. Beliau diperintahkan membacakan sebagian kisahnya sebagai peringatan.
 
-➡️ **Amal:** Fokus pada pelajaran, bukan rincian yang tidak dijelaskan wahyu.
+As-Sa'di menekankan bahwa yang dibacakan adalah bagian yang mengandung berita bermanfaat dan pelajaran. Rincian lain tidak disampaikan.
+
+Al-Baghawi menyebut mayoritas ulama berpendapat Dzulqarnain adalah raja yang adil dan saleh. Sebagian berpendapat ia nabi.
+
+➡️ **Ma'rifatullah:** Allah mengetahui berita umat terdahulu dan memilihkan bagian yang berguna bagi hamba-Nya.
+
+➡️ **Dimensi Hati:** Rasa ingin tahu diarahkan pada pelajaran, bukan pada rincian yang tidak mengubah amal.
+
+➡️ **Muhasabah:** • Apakah saya lebih sibuk dengan nama dan tanggal daripada pelajarannya?
+
+➡️ **Amal:** • Setelah membaca satu kisah Al-Qur'an, tulis satu pelajaran untuk diamalkan.
 
 ---
 
@@ -51,18 +67,34 @@ Al-Qur'an menceritakan sejarah sebatas yang memberi pelajaran.
 * مِن = dari
 * كُلِّ = segala
 * شَىْءٍ = sesuatu
-* سَبَبًا = jalan (sarana)
+* سَبَبًا = jalan
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **سَبَبًا** Jalan dan sarana untuk mencapai tujuan; banyak salaf memaknainya ilmu. _(muyassar, katsir)_
+➡️ Lafaz **إِنَّا مَكَّنَّا لَهُۥ** Inna makkanna lahu berarti Kami memberinya kekuasaan dan kemudahan. Al-Baghawi: dimudahkan baginya jalan-jalan di bumi. _(baghawi, saddi, thabari)_
+
+➡️ Lafaz **فِى ٱلْأَرْضِ** Fil-ardh berarti di bumi; berbagai wilayah tunduk kepadanya. _(saddi)_
+
+➡️ Lafaz **وَءَاتَيْنَٰهُ مِن كُلِّ شَىْءٍ** Wa atainahu min kulli syai' berarti Kami beri ia dari segala sesuatu yang diperlukan. _(baghawi, muyassar)_
+
+➡️ Lafaz **سَبَبًا** Sababa berarti sarana yang menyampaikan kepada tujuan, termasuk ilmu. _(baghawi, thabari, saddi)_
 
 #### **🧠💭 TADABBUR AYAT 84**
-Kekuasaan dan kemampuan adalah pemberian, bukan milik asli.
+Kekuasaannya diawali kata Kami memberi.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Ma'rifatullah:** Allah yang meneguhkan dan menyediakan jalan.
+➡️ **Pesan Utama:** Kedudukan Dzulqarnain adalah pemberian. Allah memberinya kekuasaan dan sarana untuk mencapai tujuannya.
 
-➡️ **Dimensi Hati:** Syukur mencegah sombong saat diberi kemampuan.
+As-Sa'di dalam tafsir ayat 86 menegaskan bahwa rincian sarana itu tidak dikabarkan Allah dan Rasul-Nya, sehingga kita tidak perlu mengikuti cerita Israiliyat tentangnya.
+
+➡️ **Ma'rifatullah:** Allah pemberi kekuasaan dan sebab-sebabnya.
+
+➡️ **Dimensi Hati:** Menyadari asal nikmat mencegah bangga diri.
+
+➡️ **Kaitan Ayat:** Sesudah kisah pemilik kebun yang membanggakan hartanya, hadir penguasa yang mengembalikan nikmat kepada Tuhannya.
+
+➡️ **Muhasabah:** • Keberhasilan apa yang saya anggap murni hasil sendiri?
+
+➡️ **Amal:** • Syukuri tiga sarana yang Allah berikan hari ini.
 
 ---
 
@@ -73,20 +105,26 @@ Kekuasaan dan kemampuan adalah pemberian, bukan milik asli.
 ❝Maka, dia menyusuri suatu jalan.❞
 
 **💡💬 Per Kata**
-* فَأَتْبَعَ = lalu ia mengikuti
-* سَبَبًا = suatu jalan
+* فَأَتْبَعَ = maka ia menempuh
+* سَبَبًا = sebuah jalan
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **فَأَتْبَعَ سَبَبًا** Ia memakai sarana itu dengan sungguh-sungguh. _(muyassar, saddi)_
+➡️ Lafaz **فَأَتْبَعَ** Fa atba'a berarti lalu ia menempuh dan mengikuti. _(baghawi, muyassar)_
+
+➡️ Lafaz **سَبَبًا** Sababa berarti jalan. Ada pula yang memaknainya ilmu atau tempat singgah. _(katsir, baghawi)_
 
 #### **🧠💭 TADABBUR AYAT 85**
-Sarana baru berbuah bila digunakan.
+Sarana yang diberikan tidak dibiarkan menganggur.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** As-Sa'di: tidak setiap yang punya sarana mau menempuhnya.
+➡️ **Pesan Utama:** Ayat yang sangat pendek ini memuat kerja. As-Sa'di menjelaskan bahwa tidak semua orang yang punya sarana mau menempuhnya; tujuan tercapai bila ada kemampuan dan ada usaha.
 
-➡️ **Muhasabah:** Kemampuan apa yang saya miliki tetapi belum saya pakai?
+➡️ **Ma'rifatullah:** Allah menetapkan hasil lewat sebab yang ditempuh.
 
-➡️ **Amal:** Gunakan satu kemampuan untuk kebaikan hari ini.
+➡️ **Dimensi Hati:** Bersandar kepada Allah berjalan bersama usaha.
+
+➡️ **Muhasabah:** • Sarana apa yang sudah ada tetapi belum saya tempuh?
+
+➡️ **Amal:** • Mulai langkah pertama dari satu rencana baik yang tertunda.
 
 ---

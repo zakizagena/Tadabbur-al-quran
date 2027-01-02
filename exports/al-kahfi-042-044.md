@@ -1,9 +1,9 @@
 ### **✍️ Sub-Tema 14 : Ayat 42-44 ↠ (3)**
 ➥ Kebinasaan Kebun dan Penyesalan Pemiliknya _(pecahan)_
 
-> **💫✧ Alur Memori Hafalan:** (42) Binasa lalu menyesal → (43) Tak ada penolong → (44) Pertolongan milik Allah
+> **💫✧ Alur Memori Hafalan:** (42) Harta dibinasakan → (43) Tiada golongan penolong → (44) Pertolongan milik Allah
 >
-> **🏷️✧ Inti Tema:** Kebun binasa, penyesalan datang, dan pertolongan hanya milik Allah ﷻ.
+> **🏷️✧ Inti Tema:** Harta musnah, penyesalan datang, dan pertolongan hanya milik Allah Yang Maha Benar.
 
 ### **⟪42⟫💫 وَأُحِيطَ بِثَمَرِهِۦ ⋯⋯ ⇚ أَحَدًا🌟**
 &nbsp;
@@ -12,40 +12,56 @@
 ❝Harta kekayaannya dibinasakan, lalu dia membolak-balikkan kedua telapak tangannya (tanda sangat menyesal) terhadap apa yang telah dia belanjakan untuk itu, sedangkan pohon anggur roboh bersama penyangganya dan dia berkata, “Aduhai, seandainya saja dahulu aku tidak mempersekutukan sesuatu pun dengan Tuhanku.”❞
 
 **💡💬 Per Kata**
-* وَأُحِيطَ = dan dibinasakan
-* بِثَمَرِهِۦ = buah (harta)nya
-* فَأَصْبَحَ = maka jadilah ia
+* وَأُحِيطَ = dan diliputi kebinasaan
+* بِثَمَرِهِۦ = buahnya
+* فَأَصْبَحَ = lalu jadilah dia
 * يُقَلِّبُ = membolak-balikkan
 * كَفَّيْهِ = kedua telapak tangannya
 * عَلَىٰ = atas
 * مَآ = apa yang
-* أَنفَقَ = ia belanjakan
-* فِيهَا = untuknya
+* أَنفَقَ = dia belanjakan
+* فِيهَا = padanya
 * وَهِىَ = sedang kebun itu
 * خَاوِيَةٌ = roboh
 * عَلَىٰ = di atas
 * عُرُوشِهَا = penyangganya
-* وَيَقُولُ = dan ia berkata
-* يَٰلَيْتَنِى = aduhai seandainya aku
+* وَيَقُولُ = dan dia berkata
+* يَٰلَيْتَنِى = aduhai aku
 * لَمْ = tidak
-* أُشْرِكْ = mempersekutukan
-* بِرَبِّىٓ = dengan Rabbku
+* أُشْرِكْ = aku mempersekutukan
+* بِرَبِّىٓ = dengan Tuhanku
 * أَحَدًا = seorang pun
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **وَأُحِيطَ** Dikepung kehancuran sehingga tidak tersisa. _(muyassar, saddi, katsir)_
+➡️ Lafaz **وَأُحِيطَ بِثَمَرِهِۦ** Wa uhitha bitsamarihi berarti buahnya diliputi kebinasaan. _(gharib, thabari, saddi)_
 
-➡️ Lafaz **يُقَلِّبُ كَفَّيْهِ** Ungkapan penyesalan yang mendalam. _(muyassar, saddi, katsir)_
+➡️ Lafaz **فَأَصْبَحَ يُقَلِّبُ كَفَّيْهِ** Fa ashbaha yuqallibu kaffaihi berarti lalu ia membolak-balikkan kedua tangannya, tanda menyesal. _(gharib, katsir, baghawi)_
+
+➡️ Lafaz **عَلَىٰ مَآ أَنفَقَ فِيهَا** 'Ala ma anfaqa fiha berarti atas apa yang telah ia belanjakan untuknya. _(saddi, thabari)_
+
+➡️ Lafaz **وَهِىَ خَاوِيَةٌ عَلَىٰ عُرُوشِهَا** Wa hiya khawiyatun 'ala 'urusyiha berarti kebun itu runtuh di atas penyangga atau atapnya. _(baghawi, gharib, thabari)_
+
+➡️ Lafaz **وَيَقُولُ يَٰلَيْتَنِى** Wa yaqulu ya laitani berarti dan ia berkata: aduhai, sekiranya aku. _(muyassar, saddi)_
+
+➡️ Lafaz **لَمْ أُشْرِكْ بِرَبِّىٓ أَحَدًا** Lam usyrik birabbi ahada berarti tidak mempersekutukan seorang pun dengan Tuhanku. _(muyassar, saddi, katsir)_
 
 #### **🧠💭 TADABBUR AYAT 42**
-Penyesalan paling berharga adalah yang datang sebelum terlambat.
+Yang dikira abadi hancur. Yang disesali akhirnya bukan hanya kebunnya, tetapi syiriknya.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Apa yang diperingatkan temannya terjadi.
+➡️ **Pesan Utama:** Peringatan itu menjadi kenyataan. Seluruh hasil kebun binasa, dan pemiliknya membolak-balikkan tangan menyesali biaya yang hilang.
 
-➡️ **Dimensi Hati:** As-Sa'di: tidak mustahil ia kemudian bertaubat; bila Allah menghendaki kebaikan, hukuman disegerakan di dunia. Muyassar memandang penyesalannya saat itu tidak lagi bermanfaat.
+Ibnu Katsir menyatakan terjadilah apa yang ia takuti, menimpa kebun yang telah memperdaya dan melalaikannya dari Allah.
 
-➡️ **Amal:** Bertaubatlah hari ini dari satu kelalaian.
+Ia pun berharap tidak pernah syirik. Al-Muyassar menilai penyesalan itu datang ketika tidak berguna. As-Sa'di menyebut tidak mustahil ia kemudian bertaubat, sebab penyesalan atas syirik tampak darinya dan hukuman disegerakan di dunia.
+
+➡️ **Ma'rifatullah:** Allah mampu menghentikan kesombongan dengan mencabut sebabnya. Hukuman dunia pun bisa menjadi jalan kembali.
+
+➡️ **Dimensi Hati:** Kehilangan dapat menyadarkan hati. Lebih baik sadar sebelum kehilangan.
+
+➡️ **Muhasabah:** • Pernahkah musibah mengembalikan saya kepada Allah?
+
+➡️ **Amal:** • Saat kehilangan sesuatu, periksa hubungan dengan Allah lebih dulu.
 
 ---
 
@@ -65,19 +81,33 @@ Penyesalan paling berharga adalah yang datang sebelum terlambat.
 * دُونِ = selain
 * ٱللَّهِ = Allah
 * وَمَا = dan tidak
-* كَانَ = adalah ia
-* مُنتَصِرًا = dapat membela diri
+* كَانَ = dia
+* مُنتَصِرًا = mampu membela diri
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **فِئَةٌ** Kelompok: kerabat dan anak yang dahulu dibanggakan. _(muyassar, saddi, katsir)_
+➡️ Lafaz **وَلَمْ تَكُن لَّهُۥ** Wa lam takun lahu berarti dan tidak ada baginya. _(thabari)_
+
+➡️ Lafaz **فِئَةٌ** Fi'ah berarti sekelompok orang. Ibnu Katsir: kerabat atau anak yang dahulu ia banggakan. _(katsir, thabari)_
+
+➡️ Lafaz **يَنصُرُونَهُۥ مِن دُونِ ٱللَّهِ** Yanshurunahu min dunillah berarti yang menolongnya selain Allah. _(saddi, katsir)_
+
+➡️ Lafaz **وَمَا كَانَ مُنتَصِرًا** Wa ma kana muntashira berarti ia pun tidak mampu membela diri. _(muyassar, saddi, thabari)_
 
 #### **🧠💭 TADABBUR AYAT 43**
-Yang dibanggakan tidak dapat menolak ketetapan Allah ﷻ.
+Pengikut yang dibanggakan tidak hadir saat paling dibutuhkan.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Pengikut yang disombongkan di ayat 34 tidak berguna.
+➡️ **Pesan Utama:** Pada ayat 34 ia membanggakan pengikut yang kuat. Saat azab turun, mereka tidak mampu menolak apa pun, dan dirinya sendiri juga tidak.
 
-➡️ **Sambungan:** Hubungkan "wa a'azzu nafara" dengan tidak adanya golongan penolong.
+As-Sa'di menegaskan bahwa bila Allah telah menetapkan sesuatu, seluruh penduduk langit dan bumi tidak sanggup menghilangkannya.
+
+➡️ **Ma'rifatullah:** Ketetapan Allah tidak dapat dilawan siapa pun.
+
+➡️ **Dimensi Hati:** Bersandar kepada manusia berakhir kecewa.
+
+➡️ **Muhasabah:** • Apakah rasa aman saya bertumpu pada relasi dan kedudukan?
+
+➡️ **Amal:** • Mohon pertolongan Allah lebih dulu sebelum meminta bantuan orang.
 
 ---
 
@@ -89,26 +119,43 @@ Yang dibanggakan tidak dapat menolak ketetapan Allah ﷻ.
 
 **💡💬 Per Kata**
 * هُنَالِكَ = di sana
-* ٱلْوَلَٰيَةُ = pertolongan itu
+* ٱلْوَلَٰيَةُ = pertolongan
 * لِلَّهِ = milik Allah
 * ٱلْحَقِّ = Yang Maha Benar
 * هُوَ = Dia
 * خَيْرٌ = sebaik-baik
 * ثَوَابًا = pemberi pahala
 * وَخَيْرٌ = dan sebaik-baik
-* عُقْبًا = pemberi kesudahan
+* عُقْبًا = kesudahan
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **ٱلْوَلَٰيَةُ** Ada qiraat al-walayah (loyalitas, pertolongan) dan al-wilayah (kekuasaan, hukum). _(katsir)_
+➡️ Lafaz **هُنَالِكَ** Hunalika berarti di sana, yaitu pada keadaan ketika azab berlaku. _(saddi, katsir)_
 
-➡️ Lafaz **عُقْبًا** Kesudahan. _(muyassar, saddi, katsir)_
+➡️ Lafaz **ٱلْوَلَٰيَةُ لِلَّهِ ٱلْحَقِّ** Al-walayatu lillahil-haqq berarti perwalian dan pertolongan milik Allah Yang Maha Benar. _(muyassar, saddi, katsir, thabari)_
+
+➡️ Lafaz **هُوَ خَيْرٌ ثَوَابًا** Huwa khairun tsawaba berarti Dia sebaik-baik pemberi pahala. _(muyassar, saddi)_
+
+➡️ Lafaz **وَخَيْرٌ عُقْبًا** Wa khairun 'uqba berarti dan sebaik-baik kesudahan. Ibnu Qutaibah: 'uqba berarti akibat. _(gharib, muyassar)_
 
 #### **🧠💭 TADABBUR AYAT 44**
-Bergantunglah pada Yang kesudahan dari-Nya selalu baik.
+Saat debu reda, tampak siapa pelindung yang sebenarnya.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Ma'rifatullah:** Allah al-Haqq, sebaik-baik pemberi balasan bagi hamba yang beriman.
+➡️ **Pesan Utama:** Kisah ditutup dengan kesimpulan: pada saat genting, perwalian dan pertolongan hanya milik Allah.
 
-➡️ **Amal:** Serahkan satu kekhawatiran kepada Allah dalam doa.
+As-Sa'di menjelaskan bahwa yang beriman dan bertakwa menjadikan Allah walinya, dimuliakan, dan dihindarkan dari keburukan. Yang tidak, rugi dunia dan agamanya.
+
+As-Sa'di memetik pelajaran dari kisah ini: nikmat yang melalaikan akan terputus, harta dan anak tidak berguna bila tidak membantu taat, dan hasil perwalian Allah jelas ketika balasan tiba.
+
+➡️ **Ma'rifatullah:** Allah Al-Haqq, pelindung, pemberi pahala dan kesudahan terbaik.
+
+➡️ **Dimensi Hati:** Harapan pada balasan Allah membuat ketaatan terasa tidak sia-sia.
+
+➡️ **Ibrah:** • Menikmati sebentar dapat berujung kehilangan lama.
+• Orang beriman yang sedikit hartanya tidak kalah.
+
+➡️ **Muhasabah:** • Apakah saya sedang mencari kesudahan yang baik atau hasil cepat?
+
+➡️ **Amal:** • Pilih satu keputusan hari ini berdasarkan akibat akhiratnya.
 
 ---

@@ -1,9 +1,9 @@
 ### **✍️ Sub-Tema 17 : Ayat 60-61 ↠ (2)**
 ➥ Tekad Nabi Musa Mencari Ilmu _(pecahan)_
 
-> **💫✧ Alur Memori Hafalan:** (60) Tekad mencari ilmu → (61) Ikan yang terlupa
+> **💫✧ Alur Memori Hafalan:** (60) Tekad Musa berjalan → (61) Ikan yang terlupa
 >
-> **🏷️✧ Inti Tema:** Nabi Musa a.s. bertekad menempuh perjalanan jauh untuk menuntut ilmu.
+> **🏷️✧ Inti Tema:** Tekad kuat menuntut ilmu membawa Nabi Musa berjalan jauh sampai tanda yang dijanjikan terjadi.
 
 ### **⟪60⟫💫 وَإِذْ قَالَ ⋯⋯ ⇚ حُقُبًا🌟**
 &nbsp;
@@ -12,34 +12,51 @@
 ❝(Ingatlah) ketika Musa berkata kepada pembantunya, “Aku tidak akan berhenti (berjalan) sebelum sampai ke pertemuan dua laut atau aku akan berjalan (terus sampai) bertahun-tahun.”❞
 
 **💡💬 Per Kata**
-* وَإِذْ = dan (ingatlah) ketika
+* وَإِذْ = dan ketika
 * قَالَ = berkata
 * مُوسَىٰ = Musa
-* لِفَتَىٰهُ = kepada pemuda pembantunya
+* لِفَتَىٰهُ = kepada pembantunya
 * لَآ = tidak
 * أَبْرَحُ = aku akan berhenti
 * حَتَّىٰٓ = sampai
-* أَبْلُغَ = aku tiba
-* مَجْمَعَ = di pertemuan
+* أَبْلُغَ = aku mencapai
+* مَجْمَعَ = pertemuan
 * ٱلْبَحْرَيْنِ = dua laut
 * أَوْ = atau
 * أَمْضِىَ = aku berjalan
 * حُقُبًا = bertahun-tahun
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **مَجْمَعَ ٱلْبَحْرَيْنِ** Tempat yang diberitahukan kepada Musa bahwa di sana ada hamba yang memiliki ilmu yang tidak ia miliki. _(muyassar, saddi)_
+➡️ Lafaz **وَإِذْ قَالَ مُوسَىٰ** Wa idz qala Musa berarti ingatlah ketika Musa berkata. _(muyassar, thabari)_
 
-➡️ Lafaz **حُقُبًا** Waktu yang sangat panjang; ada riwayat salaf yang berbeda tentang ukurannya. _(muyassar, katsir)_
+➡️ Lafaz **لِفَتَىٰهُ** Lifatahu berarti kepada pembantunya, yaitu Yusya' bin Nun. _(saddi, katsir, muyassar)_
+
+➡️ Lafaz **لَآ أَبْرَحُ** La abrahu berarti aku tidak akan berhenti berjalan. _(muyassar, katsir, thabari)_
+
+➡️ Lafaz **حَتَّىٰٓ أَبْلُغَ** Hatta ablugha berarti sampai aku mencapai. _(muyassar, saddi)_
+
+➡️ Lafaz **مَجْمَعَ ٱلْبَحْرَيْنِ** Majma'al-bahrain berarti pertemuan dua laut. As-Sa'di: tempat yang diwahyukan untuk bertemu hamba yang berilmu. Letak pastinya diperselisihkan. _(saddi, katsir)_
+
+➡️ Lafaz **أَوْ أَمْضِىَ حُقُبًا** Au amdhiya huquba berarti atau aku terus berjalan dalam waktu yang lama. Ada yang memaknai huqub delapan puluh tahun. _(muyassar, gharib, katsir, thabari)_
 
 #### **🧠💭 TADABBUR AYAT 60**
-Ilmu dicari dengan tekad, bukan menunggu datang.
+Seorang nabi besar rela berjalan sejauh apa pun untuk satu ilmu yang belum ia punya.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Ibnu Katsir membawakan hadis Bukhari dari Ubay bin Ka'b: Musa ditanya siapa yang paling berilmu, lalu ditegur karena tidak mengembalikan ilmu kepada Allah.
+➡️ **Pesan Utama:** Kisah ini berawal dari teguran ilmu. Dalam hadis Ubay bin Ka'ab yang diriwayatkan Al-Bukhari dan dinukil Ibnu Katsir, Musa ditanya siapa manusia paling berilmu, lalu menjawab dirinya. Allah menegurnya karena tidak mengembalikan ilmu kepada-Nya, dan mewahyukan bahwa ada hamba-Nya yang memiliki ilmu yang tidak ia miliki.
 
-➡️ **Dimensi Hati:** Kerinduan kepada ilmu membuat jarak terasa ringan.
+Maka Musa berangkat bersama pembantunya dengan tekad tidak berhenti sebelum sampai. As-Sa'di menyebut kerinduan pada kebaikan yang mendorong ucapan itu, dan tekadnya benar-benar dijalankan.
 
-➡️ **Amal:** Tetapkan satu target belajar dan jangan berhenti sebelum tercapai.
+Letak pertemuan dua laut disebut berbeda-beda oleh para mufasir. Pelajarannya tidak bergantung pada kepastian tempat itu.
+
+➡️ **Ma'rifatullah:** Allah pemilik seluruh ilmu dan membagikannya kepada siapa yang Dia kehendaki.
+
+➡️ **Dimensi Hati:** Rendah hati adalah pintu ilmu. Merasa paling tahu menutupnya.
+
+➡️ **Muhasabah:** • Kapan terakhir saya berkata Allahu a'lam dengan jujur?
+• Apakah saya malu belajar dari orang yang kurang dikenal?
+
+➡️ **Amal:** • Hadiri atau simak satu majelis ilmu pekan ini.
 
 ---
 
@@ -52,7 +69,7 @@ Ilmu dicari dengan tekad, bukan menunggu datang.
 **💡💬 Per Kata**
 * فَلَمَّا = maka ketika
 * بَلَغَا = keduanya sampai
-* مَجْمَعَ = di pertemuan
+* مَجْمَعَ = pertemuan
 * بَيْنِهِمَا = antara keduanya
 * نَسِيَا = keduanya lupa
 * حُوتَهُمَا = ikan mereka
@@ -60,17 +77,31 @@ Ilmu dicari dengan tekad, bukan menunggu datang.
 * سَبِيلَهُۥ = jalannya
 * فِى = di
 * ٱلْبَحْرِ = laut
-* سَرَبًا = dengan menerobos
+* سَرَبًا = seperti lorong
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **سَرَبًا** Seperti lorong; ikan itu masuk ke laut dan hidup dengan izin Allah. _(muyassar, saddi, katsir)_
+➡️ Lafaz **فَلَمَّا بَلَغَا مَجْمَعَ بَيْنِهِمَا** Fa lamma balagha majma'a bainihima berarti ketika keduanya sampai di pertemuan dua laut. _(saddi, baghawi, thabari)_
+
+➡️ Lafaz **نَسِيَا حُوتَهُمَا** Nasiya hutahuma berarti keduanya lupa pada ikan mereka. Al-Baghawi dan Ath-Thabari: pembawanya satu orang, tetapi bekal itu milik berdua. _(baghawi, thabari)_
+
+➡️ Lafaz **فَٱتَّخَذَ سَبِيلَهُۥ** Fattakhadza sabilahu berarti ikan itu mengambil jalannya. _(gharib, thabari)_
+
+➡️ Lafaz **فِى ٱلْبَحْرِ سَرَبًا** Fil-bahri saraba berarti di laut sebagai jalan terusan. As-Sa'di: ini termasuk tanda kekuasaan Allah. _(gharib, saddi, muyassar)_
 
 #### **🧠💭 TADABBUR AYAT 61**
-Hal yang tampak seperti kelalaian bisa menjadi tanda yang Allah tunjukkan.
+Tanda yang ditunggu datang, tetapi terlewat karena lupa.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Hilangnya ikan adalah tanda tempat hamba yang dicari.
+➡️ **Pesan Utama:** Ikan yang dibawa sebagai bekal menjadi tanda. Dalam hadis Al-Bukhari, Musa diberi tahu bahwa di tempat ikan itu hilang, di sanalah hamba yang dicari.
 
-➡️ **Sambungan:** Ayat 60 tekad sampai ke pertemuan dua laut, ayat 61 sampai lalu lupa ikan.
+Di dekat batu ikan itu bergerak hidup kembali dengan izin Allah lalu masuk ke laut, meninggalkan jalan seperti lorong.
+
+➡️ **Ma'rifatullah:** Allah mampu menghidupkan yang mati dan mengatur petunjuk lewat hal yang sederhana.
+
+➡️ **Dimensi Hati:** Lupa adalah sifat manusia. Pengingat dan bantuan Allah selalu diperlukan.
+
+➡️ **Muhasabah:** • Apakah ada tanda atau nasihat yang sering saya lewatkan?
+
+➡️ **Amal:** • Catat pelajaran penting segera agar tidak terlupa.
 
 ---

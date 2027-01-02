@@ -1,9 +1,9 @@
 ### **✍️ Sub-Tema 19 : Ayat 74-76 ↠ (3)**
 ➥ Khidhr membunuh seorang pemuda
 
-> **💫✧ Alur Memori Hafalan:** (74) Anak muda dibunuh → (75) Sudah kukatakan kepadamu → (76) Batas uzur
+> **💫✧ Alur Memori Hafalan:** (74) Anak itu dibunuh → (75) Sudah kukatakan kepadamu → (76) Jika bertanya lagi
 >
-> **🏷️✧ Inti Tema:** Peristiwa anak muda membuat Musa mengingkari lebih keras, lalu ia memberi batas bagi dirinya.
+> **🏷️✧ Inti Tema:** Peristiwa anak yang dibunuh terasa jauh lebih berat, dan Musa membatasi sendiri kesempatannya.
 
 ### **⟪74⟫💫 فَٱنطَلَقَا حَتَّىٰٓ ⋯⋯ ⇚ نُّكْرًا🌟**
 &nbsp;
@@ -13,36 +13,54 @@
 
 **💡💬 Per Kata**
 * فَٱنطَلَقَا = maka keduanya berjalan
-* حَتَّىٰٓ = sehingga
+* حَتَّىٰٓ = hingga
 * إِذَا = ketika
 * لَقِيَا = keduanya bertemu
 * غُلَٰمًا = seorang anak
-* فَقَتَلَهُۥ = lalu ia membunuhnya
-* قَالَ = ia berkata
+* فَقَتَلَهُۥ = lalu dia membunuhnya
+* قَالَ = dia berkata
 * أَقَتَلْتَ = apakah engkau membunuh
 * نَفْسًا = jiwa
 * زَكِيَّةًۢ = yang bersih
-* بِغَيْرِ = tanpa
-* نَفْسٍ = (membunuh) jiwa
+* بِغَيْرِ = bukan karena
+* نَفْسٍ = jiwa lain
 * لَّقَدْ = sungguh
 * جِئْتَ = engkau telah melakukan
 * شَيْـًٔا = sesuatu
 * نُّكْرًا = yang mungkar
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **زَكِيَّةًۢ** Bersih; belum memikul dosa. _(muyassar, katsir)_
+➡️ Lafaz **فَٱنطَلَقَا حَتَّىٰٓ إِذَا لَقِيَا** Fanthalaqa hatta idza laqiya berarti keduanya berjalan hingga bertemu. _(muyassar, thabari)_
 
-➡️ Lafaz **نُّكْرًا** Kemungkaran yang nyata. _(katsir)_
+➡️ Lafaz **غُلَٰمًا فَقَتَلَهُۥ** Ghulaman fa qatalahu berarti seorang anak, lalu ia membunuhnya. Perincian caranya diriwayatkan berbeda. _(saddi, katsir)_
+
+➡️ Lafaz **قَالَ أَقَتَلْتَ** Qala aqatalta berarti Musa berkata: apakah engkau membunuh. _(saddi, thabari)_
+
+➡️ Lafaz **نَفْسًا زَكِيَّةًۢ** Nafsan zakiyyah berarti jiwa yang bersih, belum menanggung dosa. _(katsir, muyassar, thabari)_
+
+➡️ Lafaz **بِغَيْرِ نَفْسٍ** Bi ghairi nafs berarti bukan sebagai balasan karena membunuh jiwa lain. _(thabari, saddi)_
+
+➡️ Lafaz **لَّقَدْ جِئْتَ شَيْـًٔا نُّكْرًا** Laqad ji'ta syai'an nukra berarti sungguh engkau melakukan hal yang sangat mungkar. _(gharib, katsir, thabari)_
 
 #### **🧠💭 TADABBUR AYAT 74**
-Musa tidak diam terhadap sesuatu yang secara lahir mungkar.
+Menurut ukuran lahir, Musa benar. Yang belum ia tahu adalah perintah khusus di baliknya.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Perbuatan Khidhr ini atas perintah Allah yang khusus (ayat 82). Hukum yang berlaku bagi manusia dinilai dari lahirnya, sehingga tidak boleh ditiru siapa pun.
+➡️ **Pesan Utama:** Ujian kedua lebih berat. Musa terdorong oleh kecemburuan agama, menurut As-Sa'di, sehingga mengingkarinya dengan keras.
 
-➡️ **Dimensi Hati:** Pembelaan terhadap jiwa yang tak bersalah adalah tanda iman yang hidup.
+Nadanya meningkat dari perkara besar menjadi perkara mungkar. Ibnu Katsir menyebut pengingkaran ini lebih kuat daripada yang pertama.
 
-➡️ **Amal:** Jaga lisan dan tangan dari menyakiti siapa pun.
+Peristiwa ini bukan teladan untuk ditiru. Khidhr bertindak dengan ilmu khusus dari Allah, sebagaimana dijelaskan pada ayat 80–82. As-Sa'di menetapkan bahwa hukum dunia tentang harta dan nyawa berjalan menurut yang tampak.
+
+➡️ **Ma'rifatullah:** Allah pemilik hidup dan mati. Keputusan-Nya didasari ilmu yang sempurna.
+
+➡️ **Dimensi Hati:** Hati yang hidup tidak rela pada kezaliman.
+
+➡️ **Ibrah:** • Tidak seorang pun boleh melanggar syariat dengan alasan ilham atau firasat.
+
+➡️ **Muhasabah:** • Apakah saya masih peka terhadap kemungkaran?
+
+➡️ **Amal:** • Ingkari satu keburukan dengan cara yang benar sesuai kemampuan.
 
 ---
 
@@ -53,9 +71,9 @@ Musa tidak diam terhadap sesuatu yang secara lahir mungkar.
 ❝Dia berkata, “Bukankah sudah kukatakan kepadamu bahwa sesungguhnya engkau tidak akan mampu bersabar bersamaku?”❞
 
 **💡💬 Per Kata**
-* قَالَ = ia berkata
+* قَالَ = dia berkata
 * أَلَمْ = bukankah
-* أَقُل = sudah aku katakan
+* أَقُل = aku katakan
 * لَّكَ = kepadamu
 * إِنَّكَ = sesungguhnya engkau
 * لَن = tidak akan
@@ -64,13 +82,27 @@ Musa tidak diam terhadap sesuatu yang secara lahir mungkar.
 * صَبْرًا = bersabar
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **لَّكَ** Tambahan "kepadamu" yang tidak ada pada ayat 72; Ibnu Katsir menyebutnya penegasan pengingat. _(katsir)_
+➡️ Lafaz **قَالَ أَلَمْ أَقُل** Qala alam aqul berarti ia berkata: bukankah sudah aku katakan. _(muyassar, saddi)_
+
+➡️ Lafaz **لَّكَ** Laka berarti kepadamu. Al-Baghawi menukil pendapat bahwa tambahan ini karena janji dilanggar dua kali. _(baghawi)_
+
+➡️ Lafaz **إِنَّكَ لَن تَسْتَطِيعَ** Innaka lan tastathi'a berarti sesungguhnya engkau tidak akan sanggup. _(muyassar, thabari)_
+
+➡️ Lafaz **مَعِىَ صَبْرًا** Ma'iya shabra berarti bersabar bersamaku. _(muyassar, thabari)_
 
 #### **🧠💭 TADABBUR AYAT 75**
-Teguran kedua lebih tegas daripada yang pertama.
+Satu kata tambahan membuat teguran kedua lebih terasa.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Sambungan:** Hafalan: ayat 72 "alam aqul", ayat 75 bertambah "laka".
+➡️ **Pesan Utama:** Teguran diulang dengan tambahan kepadamu. Al-Muyassar menyebutnya celaan sekaligus pengingat.
+
+➡️ **Ma'rifatullah:** Allah mengetahui batas kemampuan setiap hamba.
+
+➡️ **Dimensi Hati:** Teguran yang bertahap memberi ruang untuk sadar.
+
+➡️ **Muhasabah:** • Kesalahan apa yang saya ulangi setelah diingatkan?
+
+➡️ **Amal:** • Buat satu pengingat agar kesalahan itu tidak terulang.
 
 ---
 
@@ -81,29 +113,43 @@ Teguran kedua lebih tegas daripada yang pertama.
 ❝Dia (Musa) berkata, “Jika aku bertanya kepadamu tentang sesuatu setelah ini, jangan lagi engkau memperbolehkan aku menyertaimu. Sungguh engkau telah mencapai batas (yang wajar dalam) memberikan uzur (maaf) kepadaku.”❞
 
 **💡💬 Per Kata**
-* قَالَ = ia berkata
+* قَالَ = dia berkata
 * إِن = jika
 * سَأَلْتُكَ = aku bertanya kepadamu
 * عَن = tentang
 * شَىْءٍۭ = sesuatu
 * بَعْدَهَا = setelah ini
-* فَلَا = maka janganlah
+* فَلَا = maka jangan
 * تُصَٰحِبْنِى = engkau menyertaiku
 * قَدْ = sungguh
-* بَلَغْتَ = engkau telah sampai
+* بَلَغْتَ = engkau telah mencapai
 * مِن = dari
 * لَّدُنِّى = sisiku
-* عُذْرًا = (pada) uzur
+* عُذْرًا = uzur
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **عُذْرًا** Alasan yang membolehkanmu berpisah. _(muyassar, saddi, katsir)_
+➡️ Lafaz **قَالَ إِن سَأَلْتُكَ** Qala in sa'altuka berarti Musa berkata: jika aku bertanya kepadamu. _(muyassar, saddi)_
+
+➡️ Lafaz **عَن شَىْءٍۭ بَعْدَهَا** 'An syai'in ba'daha berarti tentang sesuatu setelah kali ini. _(thabari, saddi)_
+
+➡️ Lafaz **فَلَا تُصَٰحِبْنِى** Fa la tushahibni berarti jangan lagi menyertaiku. _(baghawi, thabari, muyassar)_
+
+➡️ Lafaz **قَدْ بَلَغْتَ مِن لَّدُنِّى عُذْرًا** Qad balaghta min ladunni 'udzra berarti engkau sudah punya alasan yang cukup terhadapku dan tidak lalai. _(saddi, muyassar, thabari)_
 
 #### **🧠💭 TADABBUR AYAT 76**
-Orang yang jujur berani menetapkan batas atas dirinya.
+Ia jujur mengakui bahwa gurunya sudah cukup sabar.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Ibnu Katsir membawakan riwayat Ibnu Jarir: Nabi ﷺ berharap Musa bertahan agar melihat lebih banyak keajaiban.
+➡️ **Pesan Utama:** Musa menetapkan batas bagi dirinya. Bila sekali lagi bertanya, Khidhr berhak berpisah.
 
-➡️ **Amal:** Akui bila Anda yang belum memenuhi kesepakatan.
+Ia mengakui bahwa Khidhr telah memberi uzur yang cukup. As-Sa'di memaknainya: engkau tidak bersalah bila meninggalkanku.
+
+➡️ **Ma'rifatullah:** Allah memberi kesempatan dan menegakkan alasan sebelum memutus.
+
+➡️ **Dimensi Hati:** Adil kepada orang lain berarti mengakui kesabarannya.
+
+➡️ **Muhasabah:** • Apakah saya menghargai orang yang sudah bersabar kepada saya?
+
+➡️ **Amal:** • Ucapkan terima kasih kepada guru atau orang tua atas kesabarannya.
 
 ---

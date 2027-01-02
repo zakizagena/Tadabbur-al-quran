@@ -1,9 +1,9 @@
 ### **✍️ Sub-Tema 30 : Ayat 107-108 ↠ (2)**
 ➥ Syurga Firdaus bagi orang-orang yang beramal shaleh
 
-> **💫✧ Alur Memori Hafalan:** (107) Surga Firdaus → (108) Tak ingin pindah
+> **💫✧ Alur Memori Hafalan:** (107) Surga bagi yang beriman → (108) Tak ingin pindah
 >
-> **🏷️✧ Inti Tema:** Orang beriman dan beramal saleh mendapat surga Firdaus, kekal tanpa ingin berpindah.
+> **🏷️✧ Inti Tema:** Iman dan amal saleh berbuah surga Firdaus yang kekal dan tidak membosankan.
 
 ### **⟪107⟫💫 إِنَّ ٱلَّذِينَ ⋯⋯ ⇚ نُزُلًا🌟**
 &nbsp;
@@ -15,8 +15,8 @@
 * إِنَّ = sesungguhnya
 * ٱلَّذِينَ = orang-orang yang
 * ءَامَنُوا۟ = beriman
-* وَعَمِلُوا۟ = dan mengerjakan
-* ٱلصَّٰلِحَٰتِ = kebajikan
+* وَعَمِلُوا۟ = dan beramal
+* ٱلصَّٰلِحَٰتِ = saleh
 * كَانَتْ = adalah
 * لَهُمْ = bagi mereka
 * جَنَّٰتُ = surga
@@ -24,19 +24,31 @@
 * نُزُلًا = sebagai tempat tinggal
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **ٱلْفِرْدَوْسِ** Tingkatan surga yang tertinggi, tengah, dan terbaik. _(muyassar, katsir)_
+➡️ Lafaz **إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ** Innal-ladzina amanu wa 'amilush-shalihat berarti yang beriman di hati dan beramal dengan anggota badan. _(saddi, muyassar, thabari)_
 
-➡️ Lafaz **نُزُلًا** Hidangan penyambutan bagi tamu. _(saddi, katsir)_
+➡️ Lafaz **كَانَتْ لَهُمْ** Kanat lahum berarti adalah bagi mereka. _(thabari, muyassar)_
+
+➡️ Lafaz **جَنَّٰتُ ٱلْفِرْدَوْسِ** Jannatul-firdaus berarti surga Firdaus. Maknanya disebut sebagai kebun, serta bagian surga tertinggi dan paling utama. _(katsir, saddi, muyassar)_
+
+➡️ Lafaz **نُزُلًا** Nuzula berarti jamuan dan tempat tinggal. Kata yang sama dipakai pada ayat 102. _(katsir, saddi)_
 
 #### **🧠💭 TADABBUR AYAT 107**
-Bercita-citalah setinggi yang diajarkan Nabi ﷺ.
+Sesudah kabar tentang yang paling rugi, datang kabar tentang yang paling beruntung.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Ibnu Katsir membawakan hadis Shahihain: bila meminta surga kepada Allah, mintalah Firdaus.
+➡️ **Pesan Utama:** Dua syarat disebut bersama: iman dan amal saleh. As-Sa'di menjelaskan bahwa keduanya mencakup seluruh agama, lahir dan batin.
 
-➡️ **Dimensi Hati:** Harapan yang tinggi menghidupkan semangat beramal.
+As-Sa'di memandang lebih kuat bahwa Firdaus di sini mencakup semua tingkatan ahli iman menurut keadaan masing-masing.
 
-➡️ **Amal:** Mohon Firdaus dalam doa setelah shalat.
+Ibnu Katsir menukil hadis dalam Al-Bukhari dan Muslim: bila meminta surga kepada Allah, mintalah Firdaus, karena ia surga yang paling tinggi dan paling tengah.
+
+➡️ **Ma'rifatullah:** Allah memuliakan hamba-Nya sebagai tamu.
+
+➡️ **Dimensi Hati:** Harapan kepada surga menguatkan kesabaran dalam taat.
+
+➡️ **Muhasabah:** • Seberapa sering saya sungguh-sungguh meminta surga?
+
+➡️ **Amal:** • Sertakan permohonan Firdaus dalam doa setelah salat.
 
 ---
 
@@ -47,7 +59,7 @@ Bercita-citalah setinggi yang diajarkan Nabi ﷺ.
 ❝Mereka kekal di dalamnya, mereka tidak ingin pindah dari sana.❞
 
 **💡💬 Per Kata**
-* خَٰلِدِينَ = mereka kekal
+* خَٰلِدِينَ = kekal
 * فِيهَا = di dalamnya
 * لَا = tidak
 * يَبْغُونَ = mereka menginginkan
@@ -55,14 +67,26 @@ Bercita-citalah setinggi yang diajarkan Nabi ﷺ.
 * حِوَلًا = berpindah
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **حِوَلًا** Pindah atau berganti. _(muyassar, saddi, katsir)_
+➡️ Lafaz **خَٰلِدِينَ فِيهَا** Khalidina fiha berarti kekal di dalamnya, tidak pernah meninggalkannya. _(muyassar, saddi, katsir)_
+
+➡️ Lafaz **لَا يَبْغُونَ** La yabghuna berarti mereka tidak mencari atau menginginkan. _(baghawi, saddi)_
+
+➡️ Lafaz **عَنْهَا حِوَلًا** 'Anha hiwala berarti perpindahan darinya ke tempat lain. _(gharib, baghawi, muyassar)_
 
 #### **🧠💭 TADABBUR AYAT 108**
-Nikmat dunia membosankan; nikmat surga tidak.
+Tempat di dunia lama-lama membosankan; surga tidak.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Ibnu Katsir: walau kekal, mereka tidak jemu dan tidak mencari gantinya.
+➡️ **Pesan Utama:** Nikmat surga sempurna karena tidak terputus.
 
-➡️ **Sambungan:** Kebalikan dari ayat 106: dua tempat tinggal, dua akhir.
+Ibnu Katsir menjelaskan bahwa orang yang menetap lama biasanya dikira akan bosan, tetapi penghuni surga tidak memilih selainnya karena cinta kepadanya.
+
+➡️ **Ma'rifatullah:** Karunia Allah tidak habis dan tidak membosankan.
+
+➡️ **Dimensi Hati:** Kegelisahan mencari yang lebih baik hanya tuntas di sisi Allah.
+
+➡️ **Muhasabah:** • Apakah saya memperlakukan dunia seolah tempat menetap?
+
+➡️ **Amal:** • Sisihkan waktu mengingat akhirat sebelum tidur.
 
 ---

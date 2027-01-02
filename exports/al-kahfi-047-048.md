@@ -1,9 +1,9 @@
 ### **✍️ Sub-Tema 15 : Ayat 47-48 ↠ (2)**
 ➥ Dahsyatnya Hari Manusia Dikumpulkan _(pecahan)_
 
-> **💫✧ Alur Memori Hafalan:** (47) Gunung dijalankan → (48) Datang seperti awal diciptakan
+> **💫✧ Alur Memori Hafalan:** (47) Hari gunung diperjalankan → (48) Dihadapkan dengan berbaris
 >
-> **🏷️✧ Inti Tema:** Pada hari Kiamat bumi diratakan dan seluruh manusia dihadapkan kepada Allah ﷻ tanpa membawa apa pun selain amal.
+> **🏷️✧ Inti Tema:** Gunung diperjalankan, seluruh manusia dikumpulkan dan dihadapkan kepada Allah tanpa membawa apa pun.
 
 ### **⟪47⟫💫 وَيَوْمَ نُسَيِّرُ ⋯⋯ ⇚ أَحَدًا🌟**
 &nbsp;
@@ -13,11 +13,11 @@
 
 **💡💬 Per Kata**
 * وَيَوْمَ = dan pada hari
-* نُسَيِّرُ = Kami jalankan
+* نُسَيِّرُ = Kami perjalankan
 * ٱلْجِبَالَ = gunung-gunung
 * وَتَرَى = dan engkau melihat
 * ٱلْأَرْضَ = bumi
-* بَارِزَةً = rata (tampak jelas)
+* بَارِزَةً = tampak rata
 * وَحَشَرْنَٰهُمْ = dan Kami kumpulkan mereka
 * فَلَمْ = maka tidak
 * نُغَادِرْ = Kami tinggalkan
@@ -25,19 +25,33 @@
 * أَحَدًا = seorang pun
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **نُسَيِّرُ ٱلْجِبَالَ** Gunung-gunung disingkirkan dari tempatnya. _(muyassar, saddi, katsir)_
+➡️ Lafaz **وَيَوْمَ نُسَيِّرُ** Wa yauma nusayyiru berarti pada hari Kami memperjalankan. Al-Muyassar dan As-Sa'di: menghilangkannya dari tempatnya. _(muyassar, saddi, baghawi)_
 
-➡️ Lafaz **بَارِزَةً** Tampak terbuka; tidak ada bangunan, pohon, atau tempat berlindung. _(muyassar, katsir)_
+➡️ Lafaz **ٱلْجِبَالَ** Al-jibal berarti gunung-gunung. As-Sa'di: menjadi tumpukan, lalu seperti bulu, lalu lenyap. _(saddi, katsir)_
+
+➡️ Lafaz **وَتَرَى ٱلْأَرْضَ بَارِزَةً** Wa taral-ardha barizah berarti engkau melihat bumi tampak terbuka, tanpa gunung, pohon, atau tempat berlindung. _(baghawi, katsir, muyassar)_
+
+➡️ Lafaz **وَحَشَرْنَٰهُمْ** Wa hasyarnahum berarti Kami kumpulkan mereka ke tempat hisab, yang awal dan yang akhir. _(muyassar, saddi, baghawi, thabari)_
+
+➡️ Lafaz **فَلَمْ نُغَادِرْ مِنْهُمْ أَحَدًا** Fa lam nughadir minhum ahada berarti tidak Kami tinggalkan seorang pun dari mereka. _(gharib, thabari, baghawi)_
 
 #### **🧠💭 TADABBUR AYAT 47**
-Yang hari ini tampak paling kokoh pun akan disingkirkan.
+Tidak ada tempat bersembunyi dan tidak ada yang terlewat.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Setelah perumpamaan dunia yang fana, disebut hari ketika dunia benar-benar berakhir.
+➡️ **Pesan Utama:** Dari layunya dunia, pembicaraan berpindah ke akhirnya. Gunung yang tampak kokoh diperjalankan dan hilang.
 
-➡️ **Ma'rifatullah:** Allah Mahakuasa mengumpulkan yang awal dan yang akhir tanpa terlewat seorang pun.
+Bumi menjadi terbuka. Ibnu Katsir menerangkan bahwa tidak ada lagi tanda atau tempat yang menyembunyikan seseorang, semua makhluk tampak di hadapan Tuhannya.
 
-➡️ **Amal:** Saat melihat gunung, ingatlah hari ini dan berzikirlah.
+Semua dikumpulkan. As-Sa'di menyebut Allah menghimpun mereka dari padang dan dasar laut setelah tercerai-berai, lalu menciptakan mereka kembali.
+
+➡️ **Ma'rifatullah:** Allah Maha Kuasa dan ilmu-Nya meliputi. Tidak ada satu pun yang luput.
+
+➡️ **Dimensi Hati:** Kesadaran bahwa tidak ada tempat bersembunyi menumbuhkan kejujuran saat sendirian.
+
+➡️ **Muhasabah:** • Apa yang saya sembunyikan dan akan tampak pada hari itu?
+
+➡️ **Amal:** • Tinggalkan satu kebiasaan yang hanya dilakukan diam-diam.
 
 ---
 
@@ -50,8 +64,8 @@ Yang hari ini tampak paling kokoh pun akan disingkirkan.
 **💡💬 Per Kata**
 * وَعُرِضُوا۟ = dan mereka dihadapkan
 * عَلَىٰ = kepada
-* رَبِّكَ = Rabbmu
-* صَفًّا = berbaris
+* رَبِّكَ = Tuhanmu
+* صَفًّا = dengan berbaris
 * لَّقَدْ = sungguh
 * جِئْتُمُونَا = kalian telah datang kepada Kami
 * كَمَا = sebagaimana
@@ -59,25 +73,43 @@ Yang hari ini tampak paling kokoh pun akan disingkirkan.
 * أَوَّلَ = pertama
 * مَرَّةٍۭ = kali
 * بَلْ = bahkan
-* زَعَمْتُمْ = kalian mengira
+* زَعَمْتُمْ = kalian menyangka
 * أَلَّن = bahwa tidak akan
-* نَّجْعَلَ = Kami tetapkan
+* نَّجْعَلَ = Kami jadikan
 * لَكُم = bagi kalian
 * مَّوْعِدًا = waktu yang dijanjikan
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **صَفًّا** Berbaris; Ibnu Katsir: bisa satu saf atau beberapa saf. _(katsir)_
+➡️ Lafaz **وَعُرِضُوا۟ عَلَىٰ رَبِّكَ** Wa 'uridhu 'ala rabbika berarti mereka dihadapkan kepada Tuhanmu. _(muyassar, saddi, thabari)_
 
-➡️ Lafaz **مَّوْعِدًا** Waktu yang dijanjikan untuk dibangkitkan dan dibalas. _(muyassar, saddi)_
+➡️ Lafaz **صَفًّا** Shaffa berarti berbaris. Al-Baghawi: bershaf-shaf, berkelompok-kelompok. _(baghawi, muyassar)_
+
+➡️ Lafaz **لَّقَدْ جِئْتُمُونَا** Laqad ji'tumuna berarti sungguh kalian telah datang kepada Kami. _(saddi, thabari)_
+
+➡️ Lafaz **كَمَا خَلَقْنَٰكُمْ أَوَّلَ مَرَّةٍۭ** Kama khalaqnakum awwala marrah berarti seperti Kami ciptakan pertama kali: tanpa harta, keluarga, dan kerabat; hanya amal. _(saddi, muyassar, baghawi)_
+
+➡️ Lafaz **بَلْ زَعَمْتُمْ** Bal za'amtum berarti bahkan kalian dahulu menyangka. Ditujukan kepada pengingkar kebangkitan. _(baghawi, saddi)_
+
+➡️ Lafaz **أَلَّن نَّجْعَلَ لَكُم مَّوْعِدًا** Allan naj'ala lakum mau'ida berarti Kami tidak menetapkan bagi kalian waktu yang dijanjikan. _(muyassar, saddi, baghawi)_
 
 #### **🧠💭 TADABBUR AYAT 48**
-Semua yang dibanggakan di dunia ditinggalkan; yang dibawa hanya amal.
+Datang sendirian, seperti lahir. Yang ikut hanya amal.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** As-Sa'di: datang tanpa harta, keluarga, dan kabilah.
+➡️ **Pesan Utama:** Manusia dihadapkan kepada Allah dalam barisan. As-Sa'di menjelaskan bahwa amal mereka diperiksa dan diputuskan dengan hukum yang adil.
 
-➡️ **Dimensi Hati:** Bayangan berdiri di hadapan Allah melembutkan hati yang keras.
+Mereka datang seperti pertama diciptakan. Harta, anak, dan pengikut yang dibanggakan pemilik kebun tidak dibawa.
 
-➡️ **Sambungan:** Bandingkan dengan pemilik kebun yang membanggakan harta dan pengikut di ayat 34.
+Lalu ditegur orang yang dahulu menyangka tidak ada hari perjanjian. As-Sa'di menyebut kini mereka menyaksikan dan merasakannya sendiri.
+
+➡️ **Ma'rifatullah:** Allah hakim yang adil dan menepati janji.
+
+➡️ **Dimensi Hati:** Yakin kepada pertemuan dengan Allah membuat gelar dan harta tampak kecil.
+
+➡️ **Kaitan Ayat:** Ayat 46 menyebut harta dan anak sebagai perhiasan dunia. Ayat ini menunjukkan manusia datang tanpanya.
+
+➡️ **Muhasabah:** • Bila datang sendirian hari ini, apa yang saya punya?
+
+➡️ **Amal:** • Tunaikan satu kewajiban yang tertunda kepada Allah atau manusia.
 
 ---

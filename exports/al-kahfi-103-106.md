@@ -1,9 +1,9 @@
 ### **✍️ Sub-Tema 29 : Ayat 103-106 ↠ (4)**
 ➥ Amat merugilah orang-orang yang terpedaya oleh dirinya sendiri
 
-> **💫✧ Alur Memori Hafalan:** (103) Siapa paling rugi? → (104) Mengira berbuat baik → (105) Tanpa bobot timbangan → (106) Balasan mengolok ayat
+> **💫✧ Alur Memori Hafalan:** (103) Siapa paling rugi → (104) Merasa sudah baik → (105) Amal tanpa bobot → (106) Balasan olok-olok
 >
-> **🏷️✧ Inti Tema:** Orang paling rugi adalah yang amalnya sia-sia padahal menyangka telah berbuat baik.
+> **🏷️✧ Inti Tema:** Orang paling rugi adalah yang beramal dalam kesesatan sambil mengira amalnya baik.
 
 ### **⟪103⟫💫 قُلْ هَلْ ⋯⋯ ⇚ أَعْمَٰلًا🌟**
 &nbsp;
@@ -14,20 +14,32 @@
 **💡💬 Per Kata**
 * قُلْ = katakanlah
 * هَلْ = maukah
-* نُنَبِّئُكُم = kami beri tahukan kepada kalian
-* بِٱلْأَخْسَرِينَ = tentang orang yang paling rugi
+* نُنَبِّئُكُم = Kami beritahukan kepada kalian
+* بِٱلْأَخْسَرِينَ = tentang orang paling rugi
 * أَعْمَٰلًا = amalnya
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **بِٱلْأَخْسَرِينَ أَعْمَٰلًا** Paling merugi dalam hal perbuatan. _(muyassar)_
+➡️ Lafaz **قُلْ** Qul berarti katakanlah, wahai Muhammad. _(saddi, muyassar, thabari)_
+
+➡️ Lafaz **هَلْ نُنَبِّئُكُم** Hal nunabbi'ukum berarti maukah kalian Kami kabari. As-Sa'di: sebagai peringatan. _(saddi, muyassar)_
+
+➡️ Lafaz **بِٱلْأَخْسَرِينَ أَعْمَٰلًا** Bil-akhsarina a'mala berarti orang yang paling rugi amalnya. Al-Baghawi: lelah beramal mengharap untung, tetapi mendapat binasa. _(baghawi, thabari, muyassar)_
 
 #### **🧠💭 TADABBUR AYAT 103**
-Pertanyaan ini mengajak setiap orang memeriksa dirinya.
+Pertanyaan ini mengajak setiap pendengar memeriksa dirinya.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Ibnu Katsir: ayat ini umum bagi setiap yang beribadah dengan cara yang tidak diridhai namun merasa benar.
+➡️ **Pesan Utama:** Allah memerintahkan Nabi ﷺ mengajukan pertanyaan yang menggugah: siapa yang paling rugi?
 
-➡️ **Muhasabah:** Bagaimana jika saya termasuk yang salah sangka?
+Al-Baghawi mengumpamakannya seperti pedagang yang membeli barang mengharap laba, lalu justru rugi.
+
+➡️ **Ma'rifatullah:** Allah memberi peringatan sebelum penyesalan.
+
+➡️ **Dimensi Hati:** Takut amal tertolak mendorong perbaikan, bukan putus asa.
+
+➡️ **Muhasabah:** • Apakah saya pernah khawatir amal saya tidak diterima?
+
+➡️ **Amal:** • Berdoa agar amal diterima setelah beribadah.
 
 ---
 
@@ -44,24 +56,40 @@ Pertanyaan ini mengajak setiap orang memeriksa dirinya.
 * فِى = dalam
 * ٱلْحَيَوٰةِ = kehidupan
 * ٱلدُّنْيَا = dunia
-* وَهُمْ = sedang mereka
+* وَهُمْ = dan mereka
 * يَحْسَبُونَ = mengira
 * أَنَّهُمْ = bahwa mereka
-* يُحْسِنُونَ = memperbagus
+* يُحْسِنُونَ = memperbaiki
 * صُنْعًا = perbuatan
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **ضَلَّ سَعْيُهُمْ** Lenyap dan tidak bernilai apa yang mereka kerjakan. _(saddi)_
+➡️ Lafaz **ٱلَّذِينَ ضَلَّ سَعْيُهُمْ** Alladzina dhalla sa'yuhum berarti orang yang usaha mereka sesat dan batal. _(saddi, baghawi, muyassar)_
+
+➡️ Lafaz **فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا** Fil-hayatid-dunya berarti dalam kehidupan dunia. _(saddi, muyassar)_
+
+➡️ Lafaz **وَهُمْ يَحْسَبُونَ** Wa hum yahsabuna berarti sedangkan mereka mengira. _(saddi, muyassar)_
+
+➡️ Lafaz **أَنَّهُمْ يُحْسِنُونَ صُنْعًا** Annahum yuhsinuna shun'a berarti bahwa mereka berbuat sebaik-baiknya. _(baghawi, katsir, saddi)_
 
 #### **🧠💭 TADABBUR AYAT 104**
-Perasaan sudah baik bukan ukuran; ukurannya iman dan tuntunan.
+Bahayanya bukan hanya salah, tetapi merasa benar sehingga tidak memperbaiki.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Muyassar: mereka tidak berada di atas petunjuk dan kebenaran.
+➡️ **Pesan Utama:** Mereka bekerja keras, tetapi di jalan yang keliru. Keyakinan bahwa dirinya baik menutup pintu koreksi.
 
-➡️ **Dimensi Hati:** Takut amal tertolak menjaga dari ujub.
+Para ulama menyebut contoh yang berbeda-beda. Ibnu Katsir dan Ath-Thabari memandang ayat ini umum: setiap orang yang beribadah dengan cara yang tidak diridhai Allah sambil mengira dirinya benar.
 
-➡️ **Amal:** Periksa satu amalan: adakah tuntunannya?
+Maka ayat ini menjadi cermin bagi diri sendiri, bukan alat untuk mudah memvonis orang lain.
+
+➡️ **Ma'rifatullah:** Allah menerima amal yang ikhlas dan sesuai syariat-Nya.
+
+➡️ **Dimensi Hati:** Ujub membuat orang tidak melihat kekurangannya.
+
+➡️ **Kaitan Ayat:** Ayat 7 menyebut ujian: siapa yang paling baik amalnya. Ayat ini menunjukkan kebalikannya.
+
+➡️ **Muhasabah:** • Kapan terakhir saya mengubah kebiasaan karena tahu dalilnya berbeda?
+
+➡️ **Amal:** • Pelajari tata cara satu ibadah dari sumber yang terpercaya.
 
 ---
 
@@ -72,31 +100,47 @@ Perasaan sudah baik bukan ukuran; ukurannya iman dan tuntunan.
 ❝Mereka itu adalah orang-orang yang kufur terhadap ayat-ayat Tuhannya dan (kufur pula terhadap) pertemuan dengan-Nya. Maka, amal mereka sia-sia dan Kami tidak memberikan penimbangan terhadap (amal) mereka pada hari Kiamat.❞
 
 **💡💬 Per Kata**
-* أُو۟لَٰٓئِكَ = mereka itulah
+* أُو۟لَٰٓئِكَ = mereka itu
 * ٱلَّذِينَ = orang-orang yang
 * كَفَرُوا۟ = kufur
 * بِـَٔايَٰتِ = terhadap ayat-ayat
-* رَبِّهِمْ = Rabb mereka
+* رَبِّهِمْ = Tuhan mereka
 * وَلِقَآئِهِۦ = dan pertemuan dengan-Nya
-* فَحَبِطَتْ = maka sia-sialah
+* فَحَبِطَتْ = maka gugurlah
 * أَعْمَٰلُهُمْ = amal mereka
 * فَلَا = maka tidak
 * نُقِيمُ = Kami tegakkan
 * لَهُمْ = bagi mereka
 * يَوْمَ = pada hari
 * ٱلْقِيَٰمَةِ = Kiamat
-* وَزْنًا = timbangan (nilai)
+* وَزْنًا = timbangan
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **وَزْنًا** Tidak ada nilai atau bobot bagi mereka. _(muyassar, saddi, katsir)_
+➡️ Lafaz **أُو۟لَٰٓئِكَ ٱلَّذِينَ كَفَرُوا۟** Ula'ikal-ladzina kafaru berarti mereka itulah orang-orang yang kufur. _(saddi, muyassar, thabari)_
+
+➡️ Lafaz **بِـَٔايَٰتِ رَبِّهِمْ وَلِقَآئِهِۦ** Bi ayati rabbihim wa liqa'ih berarti kepada ayat-ayat Tuhan mereka dan pertemuan dengan-Nya. _(saddi, katsir, thabari)_
+
+➡️ Lafaz **فَحَبِطَتْ أَعْمَٰلُهُمْ** Fa habithat a'maluhum berarti amal mereka batal dan tidak berpahala. _(thabari, saddi, muyassar)_
+
+➡️ Lafaz **فَلَا نُقِيمُ لَهُمْ يَوْمَ ٱلْقِيَٰمَةِ وَزْنًا** Fa la nuqimu lahum yaumal-qiyamati wazna berarti tidak ada bobot bagi mereka di timbangan. Al-Muyassar: tidak diberi nilai. _(katsir, thabari, muyassar, saddi)_
 
 #### **🧠💭 TADABBUR AYAT 105**
-Besar di mata manusia belum tentu berbobot di sisi Allah.
+Ukuran di sisi Allah adalah iman dan amal, bukan besar tubuh atau kedudukan.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Ibnu Katsir membawakan hadis Bukhari dan Muslim: orang yang besar dan gemuk pada hari Kiamat tidak seberat sayap nyamuk di sisi Allah.
+➡️ **Pesan Utama:** Akar kerugian itu dijelaskan: kufur kepada ayat-ayat Allah dan pertemuan dengan-Nya.
 
-➡️ **Amal:** Kurangi perhatian pada penampilan, tambah perhatian pada amal.
+Karena itu amal mereka gugur. As-Sa'di menjelaskan bahwa amal tetap dihitung dan diperlihatkan, tetapi tidak ada kebaikan yang memberatkan timbangan karena syaratnya, iman, tidak ada.
+
+Ibnu Katsir menukil hadis Abu Hurairah dalam Al-Bukhari dan Muslim: orang yang besar dan gemuk datang pada hari Kiamat, tetapi beratnya di sisi Allah tidak sebanding sayap nyamuk.
+
+➡️ **Ma'rifatullah:** Allah Maha Adil dalam menimbang.
+
+➡️ **Dimensi Hati:** Yang perlu dikejar adalah nilai di sisi Allah, bukan kesan di mata manusia.
+
+➡️ **Muhasabah:** • Apa yang memberatkan timbangan saya?
+
+➡️ **Amal:** • Biasakan zikir yang ringan diucapkan dan berat di timbangan.
 
 ---
 
@@ -109,23 +153,35 @@ Besar di mata manusia belum tentu berbobot di sisi Allah.
 **💡💬 Per Kata**
 * ذَٰلِكَ = itulah
 * جَزَآؤُهُمْ = balasan mereka
-* جَهَنَّمُ = Jahannam
-* بِمَا = karena
+* جَهَنَّمُ = Jahanam
+* بِمَا = karena apa
 * كَفَرُوا۟ = mereka kufur
 * وَٱتَّخَذُوٓا۟ = dan mereka menjadikan
 * ءَايَٰتِى = ayat-ayat-Ku
 * وَرُسُلِى = dan rasul-rasul-Ku
-* هُزُوًا = sebagai olok-olok
+* هُزُوًا = olok-olokan
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **هُزُوًا** Ejekan dan cemoohan. _(muyassar, katsir)_
+➡️ Lafaz **ذَٰلِكَ جَزَآؤُهُمْ جَهَنَّمُ** Dzalika jaza'uhum jahannam berarti itulah balasan mereka, Jahanam. _(baghawi, muyassar)_
+
+➡️ Lafaz **بِمَا كَفَرُوا۟** Bima kafaru berarti disebabkan kekufuran mereka. _(muyassar, saddi)_
+
+➡️ Lafaz **وَٱتَّخَذُوٓا۟ ءَايَٰتِى وَرُسُلِى هُزُوًا** Wattakhadzu ayati wa rusuli huzuwa berarti menjadikan ayat dan rasul-Ku bahan ejekan. _(baghawi, saddi, thabari)_
 
 #### **🧠💭 TADABBUR AYAT 106**
-Ayat dan Rasul wajib diimani dan diagungkan.
+Yang semestinya diagungkan justru ditertawakan.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** As-Sa'di: mereka membalik kewajiban pengagungan menjadi olok-olok, maka keadaan mereka pun dibalik.
+➡️ **Pesan Utama:** Balasan itu disebabkan dua hal: kekufuran dan olok-olok terhadap ayat serta rasul.
 
-➡️ **Sambungan:** Ayat 56 juga menyebut olok-olok terhadap ayat Allah.
+As-Sa'di menjelaskan bahwa kewajiban terhadap ayat dan rasul adalah beriman, mengagungkan, dan menjalankannya. Mereka membalik keadaan itu.
+
+➡️ **Ma'rifatullah:** Allah menjaga kehormatan wahyu dan para utusan-Nya.
+
+➡️ **Dimensi Hati:** Pengagungan terhadap wahyu adalah tanda hati yang hidup.
+
+➡️ **Muhasabah:** • Apakah saya ikut tertawa saat agama dijadikan lelucon?
+
+➡️ **Amal:** • Tinggalkan atau luruskan dengan santun percakapan yang mengejek agama.
 
 ---

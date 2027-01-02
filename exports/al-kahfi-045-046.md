@@ -1,9 +1,9 @@
 ### **✍️ Sub-Tema 14 : Ayat 45-46 ↠ (2)**
 ➥ Perumpamaan Kehidupan Dunia dan Amalan yang Kekal _(pecahan)_
 
-> **💫✧ Alur Memori Hafalan:** (45) Dunia seperti tanaman → (46) Amal yang kekal
+> **💫✧ Alur Memori Hafalan:** (45) Dunia ibarat air hujan → (46) Harta, anak, perhiasan
 >
-> **🏷️✧ Inti Tema:** Dunia seperti tanaman yang cepat mengering; amal saleh yang kekal lebih baik.
+> **🏷️✧ Inti Tema:** Dunia cepat layu; amal saleh yang kekal lebih baik balasan dan harapannya.
 
 ### **⟪45⟫💫 وَٱضْرِبْ لَهُم ⋯⋯ ⇚ مُّقْتَدِرًا🌟**
 &nbsp;
@@ -13,43 +13,63 @@
 
 **💡💬 Per Kata**
 * وَٱضْرِبْ = dan buatkanlah
-* لَهُم = untuk mereka
+* لَهُم = bagi mereka
 * مَّثَلَ = perumpamaan
 * ٱلْحَيَوٰةِ = kehidupan
 * ٱلدُّنْيَا = dunia
 * كَمَآءٍ = seperti air
-* أَنزَلْنَٰهُ = Kami menurunkannya
+* أَنزَلْنَٰهُ = Kami turunkan ia
 * مِنَ = dari
 * ٱلسَّمَآءِ = langit
-* فَٱخْتَلَطَ = maka bercampur
+* فَٱخْتَلَطَ = lalu bercampur
 * بِهِۦ = dengannya
 * نَبَاتُ = tumbuh-tumbuhan
 * ٱلْأَرْضِ = bumi
-* فَأَصْبَحَ = lalu menjadi
+* فَأَصْبَحَ = kemudian menjadi
 * هَشِيمًا = kering hancur
-* تَذْرُوهُ = diterbangkannya
-* ٱلرِّيَٰحُ = oleh angin
+* تَذْرُوهُ = menerbangkannya
+* ٱلرِّيَٰحُ = angin
 * وَكَانَ = dan adalah
 * ٱللَّهُ = Allah
 * عَلَىٰ = atas
 * كُلِّ = segala
 * شَىْءٍ = sesuatu
-* مُّقْتَدِرًا = Mahakuasa
+* مُّقْتَدِرًا = Maha Kuasa
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **هَشِيمًا** Kering dan patah-patah. _(muyassar, saddi, katsir)_
+➡️ Lafaz **وَٱضْرِبْ لَهُم مَّثَلَ** Wadhrib lahum matsala berarti buatkanlah bagi mereka perumpamaan. _(thabari, baghawi)_
 
-➡️ Lafaz **تَذْرُوهُ** Diceraiberaikan angin ke segala arah. _(muyassar, katsir)_
+➡️ Lafaz **ٱلْحَيَوٰةِ ٱلدُّنْيَا** Al-hayatid-dunya berarti kehidupan dunia. _(katsir, saddi)_
+
+➡️ Lafaz **كَمَآءٍ أَنزَلْنَٰهُ مِنَ ٱلسَّمَآءِ** Kama'in anzalnahu minas-sama' berarti seperti air hujan yang Kami turunkan dari langit. _(baghawi, thabari)_
+
+➡️ Lafaz **فَٱخْتَلَطَ بِهِۦ نَبَاتُ ٱلْأَرْضِ** Fakhtalatha bihi nabatul-ardh berarti tumbuhan bumi bercampur dengan air itu lalu tumbuh beraneka. _(baghawi, thabari, saddi)_
+
+➡️ Lafaz **فَأَصْبَحَ هَشِيمًا** Fa ashbaha hasyima berarti lalu menjadi kering dan remuk. _(baghawi, thabari)_
+
+➡️ Lafaz **تَذْرُوهُ ٱلرِّيَٰحُ** Tadzruhur-riyah berarti diterbangkan dan dicerai-beraikan angin. _(baghawi, gharib, thabari, katsir)_
+
+➡️ Lafaz **وَكَانَ ٱللَّهُ عَلَىٰ كُلِّ شَىْءٍ مُّقْتَدِرًا** Wa kanallahu 'ala kulli syai'in muqtadira berarti Allah Maha Kuasa atas segala sesuatu. _(muyassar, katsir, baghawi)_
 
 #### **🧠💭 TADABBUR AYAT 45**
-Keindahan dunia nyata, tetapi singkat.
+Hijau, lalu kering, lalu terbang. Begitulah dunia.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Air turun, tanaman subur, lalu kering dan diterbangkan angin.
+➡️ **Pesan Utama:** Perumpamaan dua kebun kini diluaskan menjadi perumpamaan seluruh dunia: hujan turun, tanaman subur, lalu kering dan diterbangkan angin.
 
-➡️ **Dimensi Hati:** As-Sa'di menganjurkan bertanya pada diri: bila kematian datang, keadaan mana yang ingin saya pilih?
+As-Sa'di menggambarkan manusia yang kagum pada masa muda, harta, dan kesenangannya, menyangka akan terus begitu, lalu kematian atau kehancuran harta datang dan ia tinggal bersama amalnya.
 
-➡️ **Amal:** Kurangi satu kesibukan dunia yang tidak perlu.
+Beliau mengajak membayangkan diri sudah wafat lalu memilih: tertipu perhiasan, atau beramal untuk negeri yang kekal. Di situlah tampak untung dan rugi.
+
+➡️ **Ma'rifatullah:** Allah Maha Kuasa menumbuhkan dan menghancurkan.
+
+➡️ **Dimensi Hati:** Zuhud lahir dari memandang dunia sampai ujungnya, bukan hanya saat mekarnya.
+
+➡️ **Kaitan Ayat:** Ayat 7–8 menyebut perhiasan bumi sebagai ujian yang akan menjadi tandus. Ayat ini menggambarkan prosesnya.
+
+➡️ **Muhasabah:** • Apa yang saya kejar yang akan segera layu?
+
+➡️ **Amal:** • Saat melihat tanaman atau daun kering, ingat akhir dunia.
 
 ---
 
@@ -65,26 +85,43 @@ Keindahan dunia nyata, tetapi singkat.
 * زِينَةُ = perhiasan
 * ٱلْحَيَوٰةِ = kehidupan
 * ٱلدُّنْيَا = dunia
-* وَٱلْبَٰقِيَٰتُ = dan amalan yang kekal
+* وَٱلْبَٰقِيَٰتُ = sedang amal yang kekal
 * ٱلصَّٰلِحَٰتُ = lagi saleh
 * خَيْرٌ = lebih baik
 * عِندَ = di sisi
-* رَبِّكَ = Rabbmu
+* رَبِّكَ = Tuhanmu
 * ثَوَابًا = pahalanya
 * وَخَيْرٌ = dan lebih baik
 * أَمَلًا = harapannya
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **وَٱلْبَٰقِيَٰتُ ٱلصَّٰلِحَٰتُ** Tafsiran salaf beragam: shalat lima waktu; zikir subhanallah, alhamdulillah, la ilaha illallah, Allahu akbar (sebagian menambah la haula wa la quwwata illa billah); atau seluruh amal saleh, pilihan Ibnu Jarir. As-Sa'di dan Muyassar juga menyebut ketaatan dan zikir. _(muyassar, saddi, katsir)_
+➡️ Lafaz **ٱلْمَالُ وَٱلْبَنُونَ** Al-malu wal-banun berarti harta dan anak-anak. _(muyassar, saddi, thabari)_
+
+➡️ Lafaz **زِينَةُ ٱلْحَيَوٰةِ ٱلدُّنْيَا** Zinatul-hayatid-dunya berarti perhiasan kehidupan dunia, bukan bekal akhirat dengan sendirinya. _(thabari, saddi)_
+
+➡️ Lafaz **وَٱلْبَٰقِيَٰتُ ٱلصَّٰلِحَٰتُ** Wal-baqiyatush-shalihat berarti amal saleh yang kekal. As-Sa'di: semua ketaatan wajib dan sunah; Al-Muyassar menonjolkan tasbih, tahmid, takbir, dan tahlil. _(saddi, muyassar, gharib, thabari)_
+
+➡️ Lafaz **خَيْرٌ عِندَ رَبِّكَ ثَوَابًا** Khairun 'inda rabbika tsawaba berarti lebih baik pahalanya di sisi Tuhanmu. _(saddi, thabari, muyassar)_
+
+➡️ Lafaz **وَخَيْرٌ أَمَلًا** Wa khairun amala berarti dan lebih baik untuk diharapkan. _(gharib, thabari, saddi)_
 
 #### **🧠💭 TADABBUR AYAT 46**
-Harta dan anak menjadi bekal bila dipakai untuk taat.
+Yang ikut sampai ke sisi Allah hanya amal.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Ibnu Katsir menyebut hadis shahih bahwa dunia itu manis dan hijau.
+➡️ **Pesan Utama:** Harta dan anak diakui sebagai perhiasan, tetapi perhiasan dunia. As-Sa'di menjelaskan bahwa keduanya dinikmati sebentar lalu hilang.
 
-➡️ **Muhasabah:** Apa yang saya kumpulkan dan tetap bersama saya setelah mati?
+Amal saleh yang kekal lebih baik. As-Sa'di memasukkan di dalamnya shalat, zakat, sedekah, haji, zikir, tilawah, menuntut ilmu, amar makruf nahi mungkar, silaturahim, berbakti kepada orang tua, dan berbuat baik kepada makhluk.
 
-➡️ **Amal:** Perbanyak subhanallah, alhamdulillah, la ilaha illallah, dan Allahu akbar.
+Pahalanya terus bertambah dan dapat diharapkan saat dibutuhkan. Inilah yang layak diperlombakan.
+
+➡️ **Ma'rifatullah:** Allah menyimpan dan membalas amal, sehingga tidak ada ketaatan yang hilang.
+
+➡️ **Dimensi Hati:** Berharap pada amal yang diterima Allah lebih menenangkan daripada berharap pada harta.
+
+➡️ **Muhasabah:** • Apakah harta dan anak membantu saya taat atau melalaikan?
+
+➡️ **Amal:** • Baca zikir selepas shalat dengan sadar.
+• Ajarkan satu kebaikan kepada anak atau adik.
 
 ---

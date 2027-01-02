@@ -1,9 +1,9 @@
 ### **✍️ Sub-Tema 16 : Ayat 58-59 ↠ (2)**
 ➥ Ampunan Allah dan Penangguhan Azab _(pecahan)_
 
-> **💫✧ Alur Memori Hafalan:** (58) Maha Pengampun, penuh rahmat → (59) Negeri yang dibinasakan
+> **💫✧ Alur Memori Hafalan:** (58) Tuhanmu Maha Pengampun → (59) Negeri-negeri yang binasa
 >
-> **🏷️✧ Inti Tema:** Allah ﷻ Maha Pengampun dan menangguhkan azab, tetapi ada waktu yang telah ditetapkan.
+> **🏷️✧ Inti Tema:** Allah Maha Pengampun dan menunda hukuman, tetapi waktu yang ditetapkan pasti datang.
 
 ### **⟪58⟫💫 وَرَبُّكَ ٱلْغَفُورُ ⋯⋯ ⇚ مَوْئِلًا🌟**
 &nbsp;
@@ -12,38 +12,56 @@
 ❝Tuhanmu Maha Pengampun lagi Maha Pemilik rahmat. Seandainya Dia hendak menyiksa mereka karena perbuatan mereka, tentu Dia akan menyegerakan siksa bagi mereka. Akan tetapi, bagi mereka ada waktu (untuk mendapat siksa) yang mereka tidak akan menemukan tempat berlindung selain-Nya.❞
 
 **💡💬 Per Kata**
-* وَرَبُّكَ = dan Rabbmu
+* وَرَبُّكَ = dan Tuhanmu
 * ٱلْغَفُورُ = Maha Pengampun
-* ذُو = pemilik
+* ذُو = Pemilik
 * ٱلرَّحْمَةِ = rahmat
 * لَوْ = sekiranya
 * يُؤَاخِذُهُم = Dia menyiksa mereka
 * بِمَا = karena apa
 * كَسَبُوا۟ = yang mereka perbuat
-* لَعَجَّلَ = tentu Dia menyegerakan
+* لَعَجَّلَ = tentu Dia segerakan
 * لَهُمُ = bagi mereka
 * ٱلْعَذَابَ = azab
 * بَل = tetapi
 * لَّهُم = bagi mereka
-* مَّوْعِدٌ = waktu yang dijanjikan
+* مَّوْعِدٌ = ada waktu yang dijanjikan
 * لَّن = tidak akan
-* يَجِدُوا۟ = mereka temukan
+* يَجِدُوا۟ = mereka dapati
 * مِن = dari
 * دُونِهِۦ = selain-Nya
 * مَوْئِلًا = tempat berlindung
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **مَوْئِلًا** Tempat lari atau berlindung. _(muyassar, saddi, katsir)_
+➡️ Lafaz **وَرَبُّكَ ٱلْغَفُورُ** Wa rabbukal-ghafur berarti Tuhanmu Maha Pengampun bagi dosa hamba yang bertaubat. _(muyassar, thabari, saddi)_
+
+➡️ Lafaz **ذُو ٱلرَّحْمَةِ** Dzur-rahmah berarti pemilik rahmat yang luas. _(katsir, muyassar)_
+
+➡️ Lafaz **لَوْ يُؤَاخِذُهُم بِمَا كَسَبُوا۟** Lau yu'akhidzuhum bima kasabu berarti sekiranya Dia menghukum mereka karena perbuatannya. _(baghawi, thabari)_
+
+➡️ Lafaz **لَعَجَّلَ لَهُمُ ٱلْعَذَابَ** La'ajjala lahumul-'adzab berarti tentu Dia menyegerakan azab, di dunia. _(baghawi, saddi)_
+
+➡️ Lafaz **بَل لَّهُم مَّوْعِدٌ** Bal lahum mau'id berarti tetapi bagi mereka ada waktu yang dijanjikan. _(saddi, baghawi, thabari)_
+
+➡️ Lafaz **لَّن يَجِدُوا۟ مِن دُونِهِۦ مَوْئِلًا** Lan yajidu min dunihi mau'ila berarti mereka tidak akan menemukan tempat berlindung darinya. _(gharib, saddi, baghawi)_
 
 #### **🧠💭 TADABBUR AYAT 58**
-Penangguhan adalah kesempatan bertaubat, bukan tanda aman.
+Ditunda bukan berarti dilupakan.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Ma'rifatullah:** Allah Maha Penyantun: tidak tergesa menghukum dan membuka pintu taubat.
+➡️ **Pesan Utama:** Setelah ancaman yang keras, ampunan dan rahmat Allah disebut. As-Sa'di menjelaskan bahwa Dia mengampuni dosa dan menerima taubat.
 
-➡️ **Pesan Utama:** As-Sa'di: Dia memberi tempo, bukan mengabaikan.
+Penundaan hukuman adalah kesantunan-Nya. Menurut As-Sa'di, Allah memberi tempo untuk bertaubat, tetapi tidak membiarkan.
 
-➡️ **Amal:** Manfaatkan tempo hari ini dengan taubat.
+Bila mereka tetap zalim, waktu yang ditetapkan datang tanpa tempat lari. Al-Baghawi memaknainya hari kebangkitan dan hisab, sedangkan Ath-Thabari menyebut Perang Badar.
+
+➡️ **Ma'rifatullah:** Al-Ghafur, pemilik rahmat, Maha Santun, dan pasti menepati waktu-Nya.
+
+➡️ **Dimensi Hati:** Harap pada ampunan berjalan bersama takut pada waktu yang pasti.
+
+➡️ **Muhasabah:** • Berapa kali Allah menutupi kesalahan saya?
+
+➡️ **Amal:** • Syukuri penundaan itu dengan istighfar dan perubahan nyata.
 
 ---
 
@@ -59,21 +77,33 @@ Penangguhan adalah kesempatan bertaubat, bukan tanda aman.
 * أَهْلَكْنَٰهُمْ = Kami binasakan mereka
 * لَمَّا = ketika
 * ظَلَمُوا۟ = mereka berbuat zalim
-* وَجَعَلْنَا = dan Kami tetapkan
+* وَجَعَلْنَا = dan Kami jadikan
 * لِمَهْلِكِهِم = bagi kebinasaan mereka
 * مَّوْعِدًا = waktu tertentu
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **مَّوْعِدًا** Waktu yang pasti, tidak maju dan tidak mundur. _(saddi, katsir)_
+➡️ Lafaz **وَتِلْكَ ٱلْقُرَىٰٓ** Wa tilkal-qura berarti itulah negeri-negeri, seperti kaum Ad, Tsamud, dan Luth. _(baghawi, thabari, muyassar)_
+
+➡️ Lafaz **أَهْلَكْنَٰهُمْ** Ahlaknahum berarti Kami binasakan penduduknya. Ath-Thabari: kata gantinya kembali kepada penduduk negeri. _(thabari)_
+
+➡️ Lafaz **لَمَّا ظَلَمُوا۟** Lamma zhalamu berarti ketika mereka berbuat zalim, yaitu karena kezaliman mereka sendiri. _(saddi, muyassar)_
+
+➡️ Lafaz **وَجَعَلْنَا لِمَهْلِكِهِم مَّوْعِدًا** Wa ja'alna limahlikihim mau'ida berarti Kami tetapkan waktu kebinasaan yang tidak maju dan tidak mundur. _(saddi, baghawi, thabari)_
 
 #### **🧠💭 TADABBUR AYAT 59**
-Sejarah umat terdahulu adalah peringatan bagi yang hidup.
+Sejarah adalah bukti bahwa janji itu ditepati.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Muyassar mencontohkan negeri kaum Hud, Shalih, Luth, dan Syu'aib.
+➡️ **Pesan Utama:** Negeri-negeri terdahulu dijadikan bukti. Mereka binasa karena kezaliman sendiri, bukan karena dizalimi.
 
-➡️ **Sambungan:** Ayat 58 menyebut waktu yang dijanjikan, ayat 59 memberi buktinya.
+Kebinasaan itu berwaktu. Ath-Thabari menerangkan bahwa demikian pula orang musyrik dari kaum Nabi ﷺ yang tidak beriman punya waktu yang ditetapkan.
 
-➡️ **Amal:** Ambil satu pelajaran dari kisah umat terdahulu.
+➡️ **Ma'rifatullah:** Allah adil dan ketetapan-Nya teratur pada waktunya.
+
+➡️ **Dimensi Hati:** Melihat akhir orang zalim menahan diri dari menzalimi.
+
+➡️ **Muhasabah:** • Kezaliman apa yang masih saya anggap biasa?
+
+➡️ **Amal:** • Minta maaf kepada satu orang yang pernah dirugikan.
 
 ---

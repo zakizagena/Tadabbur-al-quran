@@ -1,9 +1,9 @@
 ### **✍️ Sub-Tema 28 : Ayat 102-102 ↠ (1)**
 ➥ Celakalah orang-orang musyrik
 
-> **💫✧ Alur Memori Hafalan:** (102) Sangkaan yang keliru
+> **💫✧ Alur Memori Hafalan:** (102) Sangkaan yang batil
 >
-> **🏷️✧ Inti Tema:** Mengambil hamba Allah sebagai penolong selain-Nya adalah sangkaan yang batil.
+> **🏷️✧ Inti Tema:** Menjadikan hamba Allah sebagai pelindung selain Allah adalah sangkaan yang batil.
 
 ### **⟪102⟫💫 أَفَحَسِبَ ٱلَّذِينَ ⋯⋯ ⇚ نُزُلًا🌟**
 &nbsp;
@@ -14,32 +14,50 @@
 **💡💬 Per Kata**
 * أَفَحَسِبَ = maka apakah mengira
 * ٱلَّذِينَ = orang-orang yang
-* كَفَرُوٓا۟ = kufur
+* كَفَرُوٓا۟ = kafir
 * أَن = bahwa
-* يَتَّخِذُوا۟ = mereka mengambil
+* يَتَّخِذُوا۟ = mereka menjadikan
 * عِبَادِى = hamba-hamba-Ku
 * مِن = dari
-* دُونِىٓ = selain-Ku
+* دُونِىٓ = selain Aku
 * أَوْلِيَآءَ = sebagai penolong
 * إِنَّآ = sesungguhnya Kami
 * أَعْتَدْنَا = telah menyediakan
-* جَهَنَّمَ = Jahannam
+* جَهَنَّمَ = Jahanam
 * لِلْكَٰفِرِينَ = bagi orang-orang kafir
 * نُزُلًا = sebagai tempat tinggal
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **أَوْلِيَآءَ** Penolong dan pelindung yang diibadahi. _(muyassar, saddi, katsir)_
+➡️ Lafaz **أَفَحَسِبَ ٱلَّذِينَ كَفَرُوٓا۟** Afa hasibal-ladzina kafaru berarti apakah orang-orang kafir mengira. Pertanyaan ini berisi pengingkaran. _(saddi, muyassar, thabari)_
 
-➡️ Lafaz **نُزُلًا** Tempat singgah; hidangan bagi tamu. _(muyassar, saddi)_
+➡️ Lafaz **أَن يَتَّخِذُوا۟ عِبَادِى مِن دُونِىٓ** An yattakhidzu 'ibadi min duni berarti bahwa mereka mengambil hamba-hamba-Ku selain Aku. Ath-Thabari: seperti penyembah malaikat dan Al-Masih. _(thabari, saddi)_
+
+➡️ Lafaz **أَوْلِيَآءَ** Auliya' berarti penolong dan pelindung; mereka diharapkan memberi manfaat dan menolak bahaya. _(saddi, muyassar)_
+
+➡️ Lafaz **إِنَّآ أَعْتَدْنَا جَهَنَّمَ** Inna a'tadna jahannam berarti Kami telah menyiapkan Jahanam. _(thabari, muyassar)_
+
+➡️ Lafaz **لِلْكَٰفِرِينَ نُزُلًا** Lil-kafirina nuzula berarti bagi orang kafir sebagai tempat dan suguhan. Nuzul ialah hidangan bagi tamu. _(gharib, saddi, muyassar)_
 
 #### **🧠💭 TADABBUR AYAT 102**
-Semulia apa pun seorang hamba, ia tetap hamba, bukan tempat bergantung menggantikan Allah.
+Yang diharapkan menolong pun hamba, sama-sama bergantung kepada Allah.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** As-Sa'di: wali Allah mencintai apa yang Allah cintai, sehingga tidak akan membela orang yang memusuhi-Nya.
+➡️ **Pesan Utama:** Ayat dibuka dengan pertanyaan yang mengingkari: apakah mereka mengira cara itu akan berguna?
 
-➡️ **Ma'rifatullah:** Manfaat dan mudarat hanya di tangan Allah.
+As-Sa'di menyebut makna yang lebih tampak: tidak ada makhluk yang memegang manfaat dan mudarat, sehingga harapan kepada selain Allah sia-sia.
 
-➡️ **Amal:** Mintalah langsung kepada Allah dalam satu hajat.
+Ath-Thabari menambahkan bahwa hamba-hamba saleh yang disembah itu justru menjadi lawan bagi para penyembahnya.
+
+Kata nuzul, hidangan tamu, dipakai untuk Jahanam. As-Sa'di menyebutnya seburuk-buruk suguhan.
+
+➡️ **Ma'rifatullah:** Hanya Allah pelindung yang sebenarnya; seluruh yang lain adalah hamba-Nya.
+
+➡️ **Dimensi Hati:** Tauhid membebaskan hati dari bergantung kepada makhluk.
+
+➡️ **Kaitan Ayat:** Ayat 50 mengingkari orang yang mengambil Iblis sebagai pelindung. Di sini hamba Allah pun tidak boleh dijadikan pelindung selain Dia.
+
+➡️ **Muhasabah:** • Apakah takut atau harap saya kepada manusia melebihi kepada Allah?
+
+➡️ **Amal:** • Baca Ayat Kursi dan renungkan bahwa tidak ada syafaat tanpa izin-Nya.
 
 ---

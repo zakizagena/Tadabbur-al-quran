@@ -1,9 +1,9 @@
 ### **✍️ Sub-Tema 6 : Ayat 17-17 ↠ (1)**
 ➥ Penjagaan Allah dari Sinar Matahari di dalam Gua _(pecahan)_
 
-> **💫✧ Alur Memori Hafalan:** (17) Matahari condong dari gua
+> **💫✧ Alur Memori Hafalan:** (17) Matahari condong, mereka terjaga
 >
-> **🏷️✧ Inti Tema:** Allah ﷻ menjaga tubuh para pemuda dari terik matahari; petunjuk sepenuhnya di tangan-Nya.
+> **🏷️✧ Inti Tema:** Allah ﷻ menjaga para pemuda di dalam gua dari sengatan matahari, sebagai tanda kekuasaan-Nya dan bukti bahwa petunjuk ada di tangan-Nya.
 
 ### **⟪17⟫💫 وَتَرَى ٱلشَّمْسَ ⋯⋯ ⇚ مُّرْشِدًا🌟**
 &nbsp;
@@ -14,62 +14,96 @@
 **💡💬 Per Kata**
 * وَتَرَى = dan engkau akan melihat
 * ٱلشَّمْسَ = matahari
-* إِذَا = ketika
-* طَلَعَت = ia terbit
+* إِذَا = apabila
+* طَلَعَت = terbit
 * تَّزَٰوَرُ = condong
 * عَن = dari
 * كَهْفِهِمْ = gua mereka
 * ذَاتَ = ke arah
 * ٱلْيَمِينِ = kanan
-* وَإِذَا = dan ketika
-* غَرَبَت = ia terbenam
-* تَّقْرِضُهُمْ = meninggalkan mereka
+* وَإِذَا = dan apabila
+* غَرَبَت = terbenam
+* تَّقْرِضُهُمْ = menjauhi mereka
 * ذَاتَ = ke arah
 * ٱلشِّمَالِ = kiri
 * وَهُمْ = sedang mereka
-* فِى = di
+* فِى = berada di
 * فَجْوَةٍ = tempat yang luas
 * مِّنْهُ = darinya
 * ذَٰلِكَ = itu
 * مِنْ = sebagian dari
 * ءَايَٰتِ = tanda-tanda
 * ٱللَّهِ = Allah
-* مَن = siapa
+* مَن = siapa yang
 * يَهْدِ = diberi petunjuk
-* ٱللَّهُ = oleh Allah
+* ٱللَّهُ = (oleh) Allah
 * فَهُوَ = maka dialah
 * ٱلْمُهْتَدِ = yang mendapat petunjuk
-* وَمَن = dan siapa
+* وَمَن = dan siapa yang
 * يُضْلِلْ = Dia sesatkan
 * فَلَن = maka tidak akan
-* تَجِدَ = engkau dapati
+* تَجِدَ = engkau mendapati
 * لَهُۥ = baginya
 * وَلِيًّا = penolong
 * مُّرْشِدًا = yang memberi petunjuk
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **تَّزَٰوَرُ** Tazawaru berarti condong dan miring menjauh. Ath-Thabari menjelaskan asalnya dari kata yang bermakna bengkok atau berpaling, sehingga sinar matahari terbit tidak menimpa para pemuda. _(thabari, katsir, baghawi)_
+➡️ Lafaz **وَتَرَى** Wa tara berarti dan engkau akan melihat. Al-Muyassar menjelaskan sapaan ini kepada siapa pun yang menyaksikan mereka; Ath-Thabari memaknainya kepada Nabi ﷺ. _(muyassar, thabari)_
 
-➡️ Lafaz **تَّقْرِضُهُمْ** Taqridhuhum berarti meninggalkan dan melewati mereka. Asal kata al-qardh adalah memotong; matahari terbenam pun tidak mengenai mereka. _(baghawi, thabari, gharib)_
+➡️ Lafaz **ٱلشَّمْسَ** Asy-Syams berarti matahari. Panasnya dapat merusak tubuh dan pakaian, maka arahnya diatur agar tidak mengenai mereka. _(saddi, thabari, katsir)_
 
-➡️ Lafaz **فَجْوَةٍ** Fajwah berarti tempat yang lapang. As-Sa'di menjelaskan udara dan angin segar dapat sampai kepada mereka, sehingga tidak tersiksa oleh sempit dan pengapnya gua. _(saddi, gharib, baghawi)_
+➡️ Lafaz **إِذَا طَلَعَت** Idza thala'at berarti apabila terbit, yaitu pada awal hari. _(muyassar, katsir)_
 
-➡️ Lafaz **وَلِيًّا مُّرْشِدًا** Waliyyan mursyidan berarti penolong yang membimbing. Maksudnya, orang yang disesatkan Allah tidak mendapat siapa pun yang mengurusnya menuju kebaikan. _(saddi, muyassar, thabari)_
+➡️ Lafaz **تَّزَٰوَرُ عَن كَهْفِهِمْ** Tazawaru 'an kahfihim berarti condong menjauh dari gua mereka. Sa'id bin Jubair dan Qatadah: condong. Asalnya dari kata yang bermakna miring. _(thabari, katsir, baghawi)_
+
+➡️ Lafaz **ذَاتَ ٱلْيَمِينِ** Dzatal-yamin berarti ke arah kanan. _(baghawi, thabari)_
+
+➡️ Lafaz **وَإِذَا غَرَبَت** Wa idza gharabat berarti dan apabila terbenam, yaitu pada akhir hari. Dengan demikian penjagaan itu meliputi pagi dan petang. _(muyassar, saddi)_
+
+➡️ Lafaz **تَّقْرِضُهُمْ** Taqridhuhum berarti meninggalkan dan melewati mereka. Asal qardh adalah memotong. Ibnu 'Abbas dan Mujahid: meninggalkan mereka. _(gharib, baghawi, thabari, katsir)_
+
+➡️ Lafaz **ذَاتَ ٱلشِّمَالِ** Dzatasy-syimal berarti ke arah kiri. _(baghawi, thabari)_
+
+➡️ Lafaz **وَهُمْ فِى فَجْوَةٍ مِّنْهُ** Wa hum fi fajwatin minhu berarti sedang mereka berada di bagian yang luas dari gua. As-Sa'di: agar udara dan angin sepoi sampai kepada mereka. _(saddi, gharib, thabari, baghawi)_
+
+➡️ Lafaz **ذَٰلِكَ مِنْ ءَايَٰتِ ٱللَّهِ** Dzalika min ayatillah berarti itu sebagian dari tanda-tanda Allah, yaitu bukti kekuasaan dan rahmat-Nya. _(saddi, thabari, muyassar)_
+
+➡️ Lafaz **مَن يَهْدِ ٱللَّهُ** Man yahdillahu berarti siapa yang diberi petunjuk oleh Allah. Ath-Thabari: diberi taufik untuk mengambil petunjuk dari tanda-tanda-Nya menuju kebenaran. _(thabari, muyassar, saddi)_
+
+➡️ Lafaz **فَهُوَ ٱلْمُهْتَدِ** Fahuwal-muhtad berarti maka dialah yang mendapat petunjuk, yang benar-benar menemukan jalan kebenaran. _(thabari, saddi)_
+
+➡️ Lafaz **وَمَن يُضْلِلْ** Wa man yudhlil berarti dan siapa yang Dia sesatkan. Al-Muyassar menjelaskan bahwa taufik dan dibiarkan tersesat berada di tangan Allah semata. _(muyassar, thabari)_
+
+➡️ Lafaz **فَلَن تَجِدَ لَهُۥ** Falan tajida lahu berarti maka engkau sekali-kali tidak akan mendapati baginya. Penafian ini tegas: tidak ada yang mampu menolak ketetapan Allah. _(saddi, thabari)_
+
+➡️ Lafaz **وَلِيًّا مُّرْشِدًا** Waliyyan mursyida berarti penolong yang memberi petunjuk, yang mengurus kebaikannya dan membimbingnya kepada kebenaran. _(saddi, baghawi, thabari)_
 
 #### **🧠💭 TADABBUR AYAT 17**
-Allah ﷻ menjaga hamba yang berlindung kepada-Nya sampai pada perkara yang rinci. Penjagaan badan dan hidayah hati sama-sama dari-Nya.
+Penjagaan Allah ﷻ sampai pada hal sehalus arah sinar matahari dan lapangnya tempat berbaring. Yang menjaga tubuh mereka juga yang memberi petunjuk kepada hati mereka.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** As-Sa'di menjelaskan Allah memudahkan bagi mereka gua yang tidak membuat panas matahari merusak badan, serta lapang sehingga udara masuk. Ayat ini ditutup dengan penegasan bahwa hidayah hanya diperoleh dari Allah.
+➡️ **Pesan Utama:** Ayat 16 menyebut harapan bahwa Allah akan membentangkan rahmat-Nya. Ayat ini memperlihatkan salah satu wujudnya. Al-Muyassar menjelaskan bahwa setelah mereka berlindung, Allah menidurkan dan menjaga mereka.
 
-➡️ **Ma'rifatullah:** Allah Mahakuasa dan Maha Penyayang: arah terbit dan terbenam matahari pun menjadi sarana penjagaan-Nya. Ath-Thabari menerangkan ini termasuk bukti bahwa tidak ada yang melemahkan kehendak-Nya.
+Saat terbit matahari condong ke kanan, dan saat terbenam melewati mereka ke kiri, sehingga panasnya tidak merusak tubuh. Mereka juga berada di bagian gua yang lapang. As-Sa'di menerangkan bahwa udara dapat sampai kepada mereka dan mereka terhindar dari pengapnya tempat sempit selama tinggal sekian lama.
 
-➡️ **Dimensi Hati:** Hati tidak bersandar pada kecerdasannya sendiri, sebab taufik ada di tangan Allah. Ibnu Katsir juga mengingatkan bahwa Allah mengabarkan sifat gua, bukan tempatnya, karena mengetahui lokasinya tidak membawa manfaat agama.
+Tentang caranya ada dua penjelasan. Ibnu Katsir menyimpulkan pintu gua menghadap ke utara. Al-Baghawi menukil pendapat Ibnu Qutaibah yang searah dengan itu, juga pendapat lain bahwa Allah memalingkan matahari dengan kekuasaan-Nya. Keduanya terjadi dengan pengaturan Allah.
 
-➡️ **Muhasabah:** Penjagaan Allah mana yang saya nikmati setiap hari tanpa saya sadari? Apakah saya merasa aman dengan petunjuk yang saya miliki sehingga jarang memintanya?
+Ibnu Katsir mengingatkan bahwa Allah menerangkan sifat gua itu untuk dipahami dan direnungkan, tetapi tidak menyebut tempatnya karena tidak ada faedah agama di dalamnya.
 
-➡️ **Amal:** Dalam shalat hari ini, baca permintaan petunjuk pada Al-Fatihah dengan sadar dan sungguh-sungguh. Sebutkan satu penjagaan Allah hari ini lalu ucapkan syukur.
+Ayat ditutup dengan kaidah hidayah. As-Sa'di menjelaskan bahwa petunjuk hanya diperoleh dari Allah. Menurut Ibnu Katsir, Dialah yang membimbing para pemuda itu dari tengah kaumnya. Ath-Thabari menambahkan hiburan bagi Nabi ﷺ agar tidak bersedih atas orang yang berpaling.
 
-➡️ **Kaitan Ayat:** Ayat 16 menyebut harapan akan rahmat dan kemudahan, ayat 17 memperlihatkan wujudnya.
+➡️ **Ma'rifatullah:** Allah Mahakuasa dan Maha Penyayang. Peredaran matahari, bentuk tempat, dan aliran udara berada dalam pengaturan-Nya. Dia pula pemberi petunjuk, dan tidak ada yang dapat membimbing orang yang Dia sesatkan.
+
+➡️ **Dimensi Hati:** Melihat detail penjagaan itu menumbuhkan rasa aman kepada Allah. Kesadaran bahwa hidayah adalah karunia menumbuhkan syukur, takut kehilangannya, dan menjauhkan hati dari merasa lebih baik daripada orang lain.
+
+➡️ **Kaitan Ayat:** As-Sa'di memandang penjagaan ini sebagai pengabulan doa mereka pada ayat 10, sampai pada urusan sekecil ini.
+
+➡️ **Muhasabah:** • Nikmat penjagaan apa yang selama ini tidak saya sadari?
+• Apakah saya merasa hidayah yang saya miliki hasil usaha sendiri?
+• Apakah saya sibuk dengan rincian yang tidak bermanfaat dan melewatkan pelajarannya?
+
+➡️ **Amal:** • Mintalah hidayah dan keteguhan dengan sungguh-sungguh.
+• Sebutkan tiga bentuk penjagaan Allah hari ini, lalu syukuri.
+• Doakan orang yang belum menerima kebenaran tanpa meremehkannya.
 
 ---

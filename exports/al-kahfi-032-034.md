@@ -1,9 +1,9 @@
 ### **✍️ Sub-Tema 14 : Ayat 32-34 ↠ (3)**
 ➥ Dua Kebun dan Kesombongan Pemiliknya _(pecahan)_
 
-> **💫✧ Alur Memori Hafalan:** (32) Perumpamaan dua lelaki → (33) Kebun tanpa kekurangan → (34) Bangga harta dan pengikut
+> **💫✧ Alur Memori Hafalan:** (32) Perumpamaan dua laki-laki → (33) Kedua kebun berbuah → (34) Dia punya kekayaan
 >
-> **🏷️✧ Inti Tema:** Perumpamaan dua orang: yang diberi dua kebun subur lalu membanggakan harta dan pengikutnya.
+> **🏷️✧ Inti Tema:** Dua kebun yang subur membuat pemiliknya lupa diri dan membanggakan harta serta pengikut.
 
 ### **⟪32⟫💫 وَٱضْرِبْ لَهُم ⋯⋯ ⇚ زَرْعًا🌟**
 &nbsp;
@@ -13,14 +13,14 @@
 
 **💡💬 Per Kata**
 * وَٱضْرِبْ = dan buatkanlah
-* لَهُم = untuk mereka
+* لَهُم = bagi mereka
 * مَّثَلًا = perumpamaan
 * رَّجُلَيْنِ = dua orang laki-laki
 * جَعَلْنَا = Kami jadikan
 * لِأَحَدِهِمَا = bagi salah satu dari keduanya
 * جَنَّتَيْنِ = dua kebun
 * مِنْ = dari
-* أَعْنَٰبٍ = pohon anggur
+* أَعْنَٰبٍ = anggur
 * وَحَفَفْنَٰهُمَا = dan Kami kelilingi keduanya
 * بِنَخْلٍ = dengan pohon kurma
 * وَجَعَلْنَا = dan Kami jadikan
@@ -28,15 +28,35 @@
 * زَرْعًا = ladang
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **وَحَفَفْنَٰهُمَا** Kami kelilingi kedua kebun itu. _(muyassar, katsir)_
+➡️ Lafaz **وَٱضْرِبْ لَهُم مَّثَلًا** Wadhrib lahum matsalan berarti buatkanlah perumpamaan bagi mereka. Ath-Thabari: bagi orang musyrik yang meminta agar para sahabat yang lemah diusir. _(thabari, muyassar)_
+
+➡️ Lafaz **رَّجُلَيْنِ** Rajulaini berarti dua laki-laki. As-Sa'di: yang satu mensyukuri nikmat dan yang lain mengingkarinya; mengetahui siapa, kapan, dan di mana mereka tidak membawa faedah. _(saddi, muyassar)_
+
+➡️ Lafaz **جَعَلْنَا لِأَحَدِهِمَا** Ja'alna li ahadihima berarti Kami jadikan bagi salah satunya. _(muyassar, saddi)_
+
+➡️ Lafaz **جَنَّتَيْنِ مِنْ أَعْنَٰبٍ** Jannataini min a'nab berarti dua kebun anggur. _(katsir, thabari)_
+
+➡️ Lafaz **وَحَفَفْنَٰهُمَا بِنَخْلٍ** Wa hafafnahuma binakhl berarti Kami kelilingi keduanya dengan pohon kurma. _(thabari, katsir)_
+
+➡️ Lafaz **وَجَعَلْنَا بَيْنَهُمَا زَرْعًا** Wa ja'alna bainahuma zar'a berarti Kami jadikan ladang di antara keduanya. _(thabari, katsir, muyassar)_
 
 #### **🧠💭 TADABBUR AYAT 32**
-Yang penting dari kisah ini adalah pelajarannya, bukan nama dan tempatnya.
+Kebun seindah apa pun adalah pemberian. Kata Kami jadikan menunjuk kepada Pemberinya.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** As-Sa'di: satu orang mensyukuri nikmat, satu mengingkarinya; mencari nama, waktu, atau tempat mereka tidak berfaedah.
+➡️ **Pesan Utama:** Setelah perintah bersabar bersama orang beriman, datang perumpamaan dua orang. Ibnu Katsir menghubungkannya dengan orang sombong yang enggan duduk bersama kaum lemah dan berbangga dengan harta serta keturunan.
 
-➡️ **Amal:** Sebut tiga nikmat yang Anda miliki beserta Pemberinya.
+Kebun itu lengkap: anggur di tengah, kurma mengelilingi, ladang di antaranya. As-Sa'di menjelaskan susunan ini indah sekaligus membuat buahnya matang sempurna.
+
+Yang dipentingkan adalah pelajarannya. As-Sa'di menegaskan bahwa mencari identitas dua orang itu tidak menambah faedah.
+
+➡️ **Ma'rifatullah:** Allah pemberi rezeki. Kesuburan, susunan, dan hasil kebun terjadi karena Dia yang menjadikannya.
+
+➡️ **Dimensi Hati:** Nikmat adalah ujian. Yang diuji bukan banyaknya, melainkan apakah hati ingat kepada pemberinya.
+
+➡️ **Muhasabah:** • Apakah saya menganggap yang saya miliki murni hasil usaha sendiri?
+
+➡️ **Amal:** • Ucapkan alhamdulillah saat melihat satu hasil kerja.
 
 ---
 
@@ -47,7 +67,7 @@ Yang penting dari kisah ini adalah pelajarannya, bukan nama dan tempatnya.
 ❝Kedua kebun itu menghasilkan buahnya dan tidak berkurang (buahnya) sedikit pun. Kami pun alirkan sungai dengan deras di celah-celah kedua (kebun) itu.❞
 
 **💡💬 Per Kata**
-* كِلْتَا = masing-masing
+* كِلْتَا = masing-masing dari
 * ٱلْجَنَّتَيْنِ = dua kebun itu
 * ءَاتَتْ = menghasilkan
 * أُكُلَهَا = buahnya
@@ -55,24 +75,34 @@ Yang penting dari kisah ini adalah pelajarannya, bukan nama dan tempatnya.
 * تَظْلِم = berkurang
 * مِّنْهُ = darinya
 * شَيْـًٔا = sedikit pun
-* وَفَجَّرْنَا = dan Kami alirkan
-* خِلَٰلَهُمَا = di celah-celah keduanya
+* وَفَجَّرْنَا = dan Kami pancarkan
+* خِلَٰلَهُمَا = di celah keduanya
 * نَهَرًا = sungai
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **أُكُلَهَا** Hasil buahnya. _(muyassar, katsir)_
+➡️ Lafaz **كِلْتَا ٱلْجَنَّتَيْنِ** Kiltal-jannataini berarti masing-masing dari dua kebun itu. _(thabari, muyassar)_
 
-➡️ Lafaz **تَظْلِم** Di sini bermakna berkurang. _(muyassar, saddi, katsir)_
+➡️ Lafaz **ءَاتَتْ أُكُلَهَا** Atat ukulaha berarti menghasilkan buahnya. Al-Baghawi: secara sempurna. _(baghawi, saddi, thabari)_
+
+➡️ Lafaz **وَلَمْ تَظْلِم مِّنْهُ شَيْـًٔا** Wa lam tazhlim minhu syai'a berarti tidak berkurang darinya sedikit pun. _(gharib, muyassar, baghawi, saddi)_
+
+➡️ Lafaz **وَفَجَّرْنَا خِلَٰلَهُمَا نَهَرًا** Wa fajjarna khilalahuma nahara berarti Kami pancarkan sungai di celah keduanya, sehingga pengairannya mudah. _(muyassar, baghawi, katsir)_
 
 #### **🧠💭 TADABBUR AYAT 33**
-Kelancaran nikmat adalah ujian, bukan bukti keridhaan.
+Tidak ada yang kurang dari kebunnya. Yang kurang ada pada hati pemiliknya.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Puncak kesempurnaan dunia: buah lengkap dan air berlimpah.
+➡️ **Pesan Utama:** Kedua kebun memberi hasil penuh tanpa berkurang, dan sungai mengalir di tengahnya. As-Sa'di menyebutnya puncak perhiasan dunia dalam hal pertanian.
 
-➡️ **Muhasabah:** Saat semua lancar, apakah saya semakin bersyukur?
+Justru dalam keadaan tanpa gangguan itu pemiliknya tertipu, membanggakan diri, dan melupakan akhirat, sebagaimana diterangkan As-Sa'di.
 
-➡️ **Amal:** Keluarkan sedekah dari rezeki yang lancar.
+➡️ **Ma'rifatullah:** Allah mencukupkan sebab-sebab hasil, termasuk air yang mengalir.
+
+➡️ **Dimensi Hati:** Kelancaran yang panjang mudah membuat hati merasa aman dan lupa.
+
+➡️ **Muhasabah:** • Apakah saat semua lancar doa saya berkurang?
+
+➡️ **Amal:** • Perbanyak zikir justru ketika urusan sedang lancar.
 
 ---
 
@@ -83,33 +113,45 @@ Kelancaran nikmat adalah ujian, bukan bukti keridhaan.
 ❝Dia (orang kafir itu) juga memiliki kekayaan besar. Dia lalu berkata kepada kawannya (yang beriman) ketika bercakap-cakap dengannya, “Hartaku lebih banyak daripada hartamu dan pengikutku lebih kuat.”❞
 
 **💡💬 Per Kata**
-* وَكَانَ = dan adalah
+* وَكَانَ = dan ada
 * لَهُۥ = baginya
 * ثَمَرٌ = kekayaan
-* فَقَالَ = maka ia berkata
-* لِصَٰحِبِهِۦ = kepada temannya
-* وَهُوَ = sedang ia
+* فَقَالَ = maka dia berkata
+* لِصَٰحِبِهِۦ = kepada kawannya
+* وَهُوَ = sedang dia
 * يُحَاوِرُهُۥٓ = bercakap-cakap dengannya
 * أَنَا۠ = aku
 * أَكْثَرُ = lebih banyak
-* مِنكَ = darimu
-* مَالًا = hartanya
+* مِنكَ = daripadamu
+* مَالًا = harta
 * وَأَعَزُّ = dan lebih kuat
-* نَفَرًا = pengikutnya
+* نَفَرًا = pengikut
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **ثَمَرٌ** Ada yang menafsirkan harta, ada yang menafsirkan buah-buahan; Ibnu Katsir menilai makna buah lebih tampak di sini. _(muyassar, katsir)_
+➡️ Lafaz **وَكَانَ لَهُۥ ثَمَرٌ** Wa kana lahu tsamar berarti ia memiliki buah atau harta. Ibnu Katsir: ada yang memaknai harta, dan makna buah lebih tampak di sini. _(katsir, baghawi, saddi)_
 
-➡️ Lafaz **نَفَرًا** Orang-orang yang membela: pelayan, kerabat, anak. _(muyassar, saddi, katsir)_
+➡️ Lafaz **فَقَالَ لِصَٰحِبِهِۦ** Fa qala lishahibihi berarti lalu ia berkata kepada kawannya. _(saddi, muyassar)_
+
+➡️ Lafaz **وَهُوَ يُحَاوِرُهُۥٓ** Wa huwa yuhawiruhu berarti ketika bercakap-cakap dengannya. _(saddi, muyassar)_
+
+➡️ Lafaz **أَنَا۠ أَكْثَرُ مِنكَ مَالًا** Ana aktsaru minka mala berarti hartaku lebih banyak daripada hartamu. _(saddi, muyassar)_
+
+➡️ Lafaz **وَأَعَزُّ نَفَرًا** Wa a'azzu nafara berarti pengikutku lebih kuat: pelayan, kerabat, dan pendukung. _(saddi, muyassar)_
 
 #### **🧠💭 TADABBUR AYAT 34**
-Membandingkan diri untuk merendahkan orang lain adalah tanda tertipu.
+Kalimat dimulai dengan aku lebih. Di situlah awal jatuhnya.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** As-Sa'di: berbangga dengan perkara luar yang bukan keutamaan diri adalah kebodohan.
+➡️ **Pesan Utama:** Dengan hartanya ia membandingkan diri: lebih banyak harta dan lebih kuat pengikut. Al-Muyassar menggambarkan bahwa ia berkata dengan penuh keterpedayaan.
 
-➡️ **Dimensi Hati:** Ujub tumbuh ketika nikmat dilupakan asalnya.
+As-Sa'di menilai ini kebodohan. Yang dibanggakan berada di luar dirinya, bukan keutamaan jiwa atau sifat baik, seperti anak kecil membanggakan angan-angan.
 
-➡️ **Amal:** Tahan diri dari memamerkan sesuatu hari ini.
+➡️ **Ma'rifatullah:** Allah yang memberi harta dan pendukung, sehingga keduanya bukan ukuran kemuliaan di sisi-Nya.
+
+➡️ **Dimensi Hati:** Sombong tumbuh dari membandingkan diri. Rendah hati tumbuh dari sadar bahwa semua titipan.
+
+➡️ **Muhasabah:** • Pernahkah saya menyebut kelebihan untuk merendahkan orang?
+
+➡️ **Amal:** • Hindari satu ucapan pamer hari ini, termasuk di media sosial.
 
 ---
