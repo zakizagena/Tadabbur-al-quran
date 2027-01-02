@@ -2,14 +2,14 @@
  "surah": 18,
  "dari": 56,
  "sampai": 56,
- "inti_tema": "Tugas rasul memberi kabar gembira dan peringatan; orang kafir membantah dengan kebatilan dan mengolok-olok.",
+ "inti_tema": "Rasul diutus membawa kabar gembira dan peringatan, sedangkan orang kafir membantah dengan kebatilan dan mengolok-olok.",
  "ayat": [
   {
    "no": 56,
    "per_kata": [
     [
      1,
-     "dan tidak"
+     "dan tidaklah"
     ],
     [
      1,
@@ -41,7 +41,7 @@
     ],
     [
      1,
-     "kufur"
+     "kafir"
     ],
     [
      1,
@@ -81,59 +81,124 @@
     ]
    ],
    "cue_arab": [
-    4,
+    1,
     3
    ],
-   "cue_makna": "Kabar gembira dan peringatan",
+   "cue_makna": "Tugas para rasul",
    "mufradat": [
     {
      "kata": [
-      11,
-      1
+      1,
+      3
      ],
-     "penjelasan": "Untuk melemahkan dan menghilangkan kebenaran.",
+     "penjelasan": "Wa ma nursilul-mursalin berarti Kami tidak mengutus para rasul.",
      "rujukan": [
       "muyassar",
-      "katsir"
+      "saddi"
      ]
     },
     {
      "kata": [
-      18,
-      1
+      4,
+      3
      ],
-     "penjelasan": "Bahan ejekan.",
+     "penjelasan": "Illa mubasysyirina wa mundzirin berarti kecuali sebagai pembawa kabar gembira dan pemberi peringatan.",
      "rujukan": [
       "muyassar",
+      "thabari",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      3
+     ],
+     "penjelasan": "Wa yujadilul-ladzina kafaru berarti orang kafir membantah.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      10,
+      1
+     ],
+     "penjelasan": "Bil-bathil berarti dengan kebatilan.",
+     "rujukan": [
       "saddi",
-      "katsir"
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      3
+     ],
+     "penjelasan": "Liyudhidhu bihil-haqq berarti untuk melenyapkan kebenaran dengannya.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      14,
+      2
+     ],
+     "penjelasan": "Wattakhadzu ayati berarti mereka menjadikan ayat-ayat-Ku.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      16,
+      3
+     ],
+     "penjelasan": "Wa ma undziru huzuwa berarti dan ancaman kepada mereka sebagai bahan olokan.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
      ]
     }
    ],
-   "tadabbur": "Kebatilan berusaha menutupi kebenaran, tetapi tidak akan berhasil.",
+   "tadabbur": "Tugas rasul menyampaikan. Kebenaran tidak padam oleh olok-olok.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: bantahan orang batil justru menjadi sebab kebenaran dan dalilnya makin jelas."
+     "isi": "As-Sa'di menjelaskan para rasul tidak diutus untuk disembah atau mengajak kepada diri sendiri, melainkan mengajak kepada kebaikan dengan kabar gembira dan peringatan, sehingga hujah tegak.\n\nOrang kafir membalas dengan debat batil. Ath-Thabari mencontohkan pertanyaan tentang para pemuda, orang yang sampai ke timur dan barat, dan ruh, yang diajukan untuk menyusahkan Nabi ﷺ.\n\nAs-Sa'di menyebut hikmahnya: bantahan para pembela kebatilan justru membuat bukti kebenaran makin jelas.\n\nMereka juga memperolok ayat dan ancaman, sikap yang menutup pintu pelajaran."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah mengutus rasul karena rahmat dan hikmah-Nya."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Jangan pernah menjadikan ayat Allah bahan candaan."
+     "isi": "Memuliakan ayat Allah adalah tanda hati yang hidup."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah pertanyaan saya tentang agama untuk mengamalkan atau menguji?"
     },
     {
      "judul": "Amal",
-     "isi": "Sampaikan satu kebaikan dengan cara yang menggembirakan."
+     "isi": "• Jaga lisan dan unggahan dari candaan yang menyentuh agama."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Satu ayat: tugas rasul, bantahan dengan batil, dan olok-olok.",
+  "ringkasan": "Para rasul hanya diutus untuk memberi kabar gembira dan peringatan. Orang kafir membantah dengan batil untuk menggugurkan kebenaran dan menjadikan ayat serta ancaman sebagai olok-olok.",
   "muhasabah": [
-   "Apakah saya menyeru dengan harapan dan peringatan secara seimbang?"
+   "Apakah saya berdebat untuk mencari kebenaran atau menang?",
+   "Pernahkah saya bercanda dengan urusan agama?"
   ],
   "amal": [
-   "Hentikan candaan yang menyentuh perkara agama."
+   "Tinggalkan satu perdebatan yang tidak mencari kebenaran.",
+   "Hafalkan ayat 56 dan sambungkan dengan ayat 54–55."
   ]
  }
 }

@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 54,
  "sampai": 55,
- "inti_tema": "Al-Qur'an telah menjelaskan dengan beragam perumpamaan, tetapi manusia banyak membantah.",
+ "inti_tema": "Al-Qur'an telah menjelaskan dengan berbagai perumpamaan, tetapi manusia banyak membantah dan menunda iman sampai azab.",
  "ayat": [
   {
    "no": 54,
@@ -13,7 +13,7 @@
     ],
     [
      1,
-     "Kami telah menjelaskan berulang-ulang"
+     "Kami telah menjelaskan berulang"
     ],
     [
      1,
@@ -37,7 +37,7 @@
     ],
     [
      1,
-     "setiap"
+     "segala"
     ],
     [
      1,
@@ -57,22 +57,25 @@
     ],
     [
      1,
-     "(dalam) hal"
+     "sesuatu"
     ],
     [
      1,
      "membantah"
     ]
    ],
-   "cue_arab": [12, 3],
-   "cue_makna": "Paling banyak membantah",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Al-Qur'an penuh perumpamaan",
    "mufradat": [
     {
      "kata": [
-      2,
-      1
+      1,
+      2
      ],
-     "penjelasan": "Menjelaskan dengan cara yang beragam.",
+     "penjelasan": "Wa laqad sharrafna berarti sungguh Kami telah menjelaskan dengan beragam cara.",
      "rujukan": [
       "muyassar",
       "saddi",
@@ -81,30 +84,71 @@
     },
     {
      "kata": [
-      14,
-      1
+      3,
+      3
      ],
-     "penjelasan": "Debat dan perbantahan.",
+     "penjelasan": "Fi hadzal-qur'an berarti dalam Al-Qur'an ini.",
+     "rujukan": [
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      4
+     ],
+     "penjelasan": "Linnasi min kulli matsal berarti bagi manusia segala perumpamaan, agar mereka mengambil pelajaran.",
      "rujukan": [
       "muyassar",
-      "saddi",
-      "katsir"
+      "thabari",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      10,
+      2
+     ],
+     "penjelasan": "Wa kanal-insan berarti dan manusia itu.",
+     "rujukan": [
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      12,
+      3
+     ],
+     "penjelasan": "Aktsara syai'in jadala berarti makhluk yang paling banyak membantah.",
+     "rujukan": [
+      "muyassar",
+      "katsir",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Masalahnya sering bukan kurang penjelasan, tetapi kurang tunduk.",
+   "tadabbur": "Penjelasannya lengkap. Yang sering kurang adalah ketundukan.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Ibnu Katsir membawakan hadis Shahihain: Ali menjawab dengan alasan takdir ketika diajak shalat malam, lalu Nabi ﷺ berpaling sambil membaca penutup ayat ini."
+     "isi": "Al-Qur'an menjelaskan kebenaran dengan banyak cara: halal dan haram, balasan amal, harapan dan ancaman, serta berita yang benar. As-Sa'di menilai ini mewajibkan sikap tunduk.\n\nIbnu Katsir menerangkan manusia tetap banyak membantah dan menentang kebenaran, kecuali yang diberi hidayah.\n\nIbnu Katsir juga menyebut hadis dalam Shahihain: ketika Ali menjawab ajakan shalat malam dengan alasan jiwa mereka di tangan Allah, Nabi ﷺ berpaling sambil membaca penutup ayat ini."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah sangat penyayang dalam menjelaskan, sehingga hujah-Nya sempurna."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Kebiasaan mencari alasan menutup manfaat nasihat."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Saat dinasihati, apakah saya menerima atau mencari alasan?"
+     "isi": "• Saat diingatkan, apakah saya langsung membantah?"
     },
     {
      "judul": "Amal",
-     "isi": "Terima satu nasihat tanpa membantah."
+     "isi": "• Saat diajak berbuat baik, jawab dengan melakukan."
     }
    ]
   },
@@ -113,11 +157,11 @@
    "per_kata": [
     [
      1,
-     "dan tidak ada yang"
+     "dan tidak ada"
     ],
     [
      1,
-     "menghalangi"
+     "yang menghalangi"
     ],
     [
      1,
@@ -145,11 +189,11 @@
     ],
     [
      1,
-     "dan (untuk) memohon ampun"
+     "dan memohon ampun"
     ],
     [
      1,
-     "kepada Rabb mereka"
+     "kepada Tuhan mereka"
     ],
     [
      1,
@@ -157,7 +201,7 @@
     ],
     [
      1,
-     "bahwa"
+     "untuk"
     ],
     [
      1,
@@ -169,7 +213,7 @@
     ],
     [
      1,
-     "(pada) umat terdahulu"
+     "umat terdahulu"
     ],
     [
      1,
@@ -185,60 +229,120 @@
     ],
     [
      1,
-     "dengan nyata"
+     "secara nyata"
     ]
    ],
    "cue_arab": [
     1,
     3
    ],
-   "cue_makna": "Menunggu azab nyata",
+   "cue_makna": "Apa yang menghalangi",
    "mufradat": [
     {
      "kata": [
-      14,
+      1,
+      3
+     ],
+     "penjelasan": "Wa ma mana'an-nas berarti tidak ada yang menghalangi manusia.",
+     "rujukan": [
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      4,
       2
      ],
-     "penjelasan": "Ketetapan Allah membinasakan umat terdahulu yang menolak.",
+     "penjelasan": "An yu'minu berarti untuk beriman.",
+     "rujukan": [
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      3
+     ],
+     "penjelasan": "Idz ja'ahumul-huda berarti ketika petunjuk datang: Al-Qur'an, Islam, atau Rasul ﷺ.",
+     "rujukan": [
+      "baghawi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      2
+     ],
+     "penjelasan": "Wa yastaghfiru rabbahum berarti dan memohon ampun kepada Tuhan mereka.",
      "rujukan": [
       "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      5
+     ],
+     "penjelasan": "Illa an ta'tiyahum sunnatul-awwalin berarti kecuali datang ketetapan pembinasaan seperti umat dahulu.",
+     "rujukan": [
+      "baghawi",
+      "gharib",
       "saddi",
       "katsir"
      ]
     },
     {
      "kata": [
-      19,
-      1
+      16,
+      4
      ],
-     "penjelasan": "Terlihat langsung di hadapan mata.",
+     "penjelasan": "Au ya'tiyahumul-'adzabu qubula berarti atau datang azab berhadapan langsung. Mujahid: tiba-tiba.",
      "rujukan": [
-      "muyassar",
-      "saddi",
-      "katsir"
+      "baghawi",
+      "gharib",
+      "saddi"
      ]
     }
    ],
-   "tadabbur": "Menunda taubat sampai melihat bukti yang menakutkan adalah pilihan yang berbahaya.",
+   "tadabbur": "Bukti sudah cukup. Menunggu lebih banyak hanyalah menunda.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: yang menghalangi bukan kurangnya penjelasan, melainkan kezaliman dan permusuhan."
+     "isi": "Petunjuk sudah sampai. As-Sa'di menegaskan bahwa yang menghalangi bukan kurangnya penjelasan, melainkan kezaliman dan permusuhan.\n\nIbnu Katsir menjelaskan mereka seakan meminta melihat azab lebih dahulu, sebagaimana umat terdahulu menantang nabinya.\n\nAs-Sa'di memetik peringatannya: takutlah dan bertaubatlah sebelum azab yang tidak dapat ditolak.\n\nPerhatikan bahwa istighfar disebut bersama iman. Keduanya adalah sambutan atas petunjuk."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah memberi penjelasan dan kesempatan sebelum menghukum."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Menunda taubat mengeraskan hati."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya menunggu musibah dulu untuk berubah?"
     },
     {
      "judul": "Amal",
-     "isi": "Beristighfar sekarang, jangan menunggu musibah."
+     "isi": "• Mulai hari ini satu perubahan yang sudah lama diketahui benar."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: penjelasan lengkap, manusia membantah, lalu apa yang menghalangi iman.",
+  "ringkasan": "Allah telah mengulang berbagai perumpamaan dalam Al-Qur'an, namun manusia paling banyak membantah. Setelah petunjuk datang, penghalang mereka hanyalah sikap yang menunggu datangnya azab.",
   "muhasabah": [
-   "Apa yang selama ini menunda taubat saya?"
+   "Apakah saya lebih sering membantah atau menerima?",
+   "Apa alasan saya menunda taubat?"
   ],
   "amal": [
-   "Baca istighfar dengan sadar akan satu dosa tertentu."
+   "Terima satu nasihat tanpa membela diri.",
+   "Perbanyak istighfar hari ini.",
+   "Hafalkan ayat 54–55 dan sambungkan dengan ayat 52–53."
   ]
  }
 }
