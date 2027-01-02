@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 83,
  "sampai": 85,
- "inti_tema": "Allah ﷻ memberi Dzulqarnain kekuasaan dan sarana, dan ia menempuh sarana itu.",
+ "inti_tema": "Kekuasaan dan segala sarana Dzulqarnain adalah pemberian Allah, lalu ia menggunakannya dengan sungguh-sungguh.",
  "ayat": [
   {
    "no": 83,
@@ -17,11 +17,11 @@
     ],
     [
      1,
-     "Dzul"
+     "pemilik"
     ],
     [
      1,
-     "Qarnain"
+     "dua tanduk"
     ],
     [
      1,
@@ -37,36 +37,87 @@
     ],
     [
      1,
-     "tentangnya"
+     "darinya"
     ],
     [
      1,
-     "peringatan (kisah)"
+     "sebuah peringatan"
     ]
    ],
-   "cue_arab": [5, 3],
+   "cue_arab": [
+    1,
+    3
+   ],
    "cue_makna": "Pertanyaan tentang Dzulqarnain",
    "mufradat": [
     {
      "kata": [
-      9,
-      1
+      1,
+      2
      ],
-     "penjelasan": "Bagian kisah yang mengandung pelajaran; tidak semua rinciannya diceritakan.",
+     "penjelasan": "Wa yas'alunaka 'an berarti mereka bertanya kepadamu tentang. As-Sa'di: penanyanya Ahli Kitab atau orang musyrik.",
      "rujukan": [
-      "saddi"
+      "saddi",
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      2
+     ],
+     "penjelasan": "Dzil-qarnain berarti pemilik dua tanduk, sebuah julukan. Sebab penamaannya diperselisihkan.",
+     "rujukan": [
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      3
+     ],
+     "penjelasan": "Qul sa'atlu 'alaikum berarti katakanlah: akan aku bacakan kepada kalian.",
+     "rujukan": [
+      "saddi",
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      2
+     ],
+     "penjelasan": "Minhu dzikra berarti sebagian dari beritanya sebagai pelajaran. As-Sa'di: selain itu tidak dibacakan.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Al-Qur'an menceritakan sejarah sebatas yang memberi pelajaran.",
+   "tadabbur": "Al-Qur'an menyampaikan bagian kisah yang bermanfaat, bukan semua rinciannya.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: yang bertanya Ahli Kitab atau kaum musyrikin; Ibnu Katsir: kaum kafir Makkah atas saran Ahli Kitab."
+     "isi": "Pertanyaan diajukan kepada Nabi ﷺ, dan jawabannya datang dari wahyu. Beliau diperintahkan membacakan sebagian kisahnya sebagai peringatan.\n\nAs-Sa'di menekankan bahwa yang dibacakan adalah bagian yang mengandung berita bermanfaat dan pelajaran. Rincian lain tidak disampaikan.\n\nAl-Baghawi menyebut mayoritas ulama berpendapat Dzulqarnain adalah raja yang adil dan saleh. Sebagian berpendapat ia nabi."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah mengetahui berita umat terdahulu dan memilihkan bagian yang berguna bagi hamba-Nya."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Rasa ingin tahu diarahkan pada pelajaran, bukan pada rincian yang tidak mengubah amal."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya lebih sibuk dengan nama dan tanggal daripada pelajarannya?"
     },
     {
      "judul": "Amal",
-     "isi": "Fokus pada pelajaran, bukan rincian yang tidak dijelaskan wahyu."
+     "isi": "• Setelah membaca satu kisah Al-Qur'an, tulis satu pelajaran untuk diamalkan."
     }
    ]
   },
@@ -111,33 +162,86 @@
     ],
     [
      1,
-     "jalan (sarana)"
+     "jalan"
     ]
    ],
-   "cue_arab": [6, 3],
-   "cue_makna": "Diberi sarana",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Diberi kedudukan di bumi",
    "mufradat": [
+    {
+     "kata": [
+      1,
+      3
+     ],
+     "penjelasan": "Inna makkanna lahu berarti Kami memberinya kekuasaan dan kemudahan. Al-Baghawi: dimudahkan baginya jalan-jalan di bumi.",
+     "rujukan": [
+      "baghawi",
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      2
+     ],
+     "penjelasan": "Fil-ardh berarti di bumi; berbagai wilayah tunduk kepadanya.",
+     "rujukan": [
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      4
+     ],
+     "penjelasan": "Wa atainahu min kulli syai' berarti Kami beri ia dari segala sesuatu yang diperlukan.",
+     "rujukan": [
+      "baghawi",
+      "muyassar"
+     ]
+    },
     {
      "kata": [
       10,
       1
      ],
-     "penjelasan": "Jalan dan sarana untuk mencapai tujuan; banyak salaf memaknainya ilmu.",
+     "penjelasan": "Sababa berarti sarana yang menyampaikan kepada tujuan, termasuk ilmu.",
      "rujukan": [
-      "muyassar",
-      "katsir"
+      "baghawi",
+      "thabari",
+      "saddi"
      ]
     }
    ],
-   "tadabbur": "Kekuasaan dan kemampuan adalah pemberian, bukan milik asli.",
+   "tadabbur": "Kekuasaannya diawali kata Kami memberi.",
    "mendalam": [
     {
+     "judul": "Pesan Utama",
+     "isi": "Kedudukan Dzulqarnain adalah pemberian. Allah memberinya kekuasaan dan sarana untuk mencapai tujuannya.\n\nAs-Sa'di dalam tafsir ayat 86 menegaskan bahwa rincian sarana itu tidak dikabarkan Allah dan Rasul-Nya, sehingga kita tidak perlu mengikuti cerita Israiliyat tentangnya."
+    },
+    {
      "judul": "Ma'rifatullah",
-     "isi": "Allah yang meneguhkan dan menyediakan jalan."
+     "isi": "Allah pemberi kekuasaan dan sebab-sebabnya."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Syukur mencegah sombong saat diberi kemampuan."
+     "isi": "Menyadari asal nikmat mencegah bangga diri."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Sesudah kisah pemilik kebun yang membanggakan hartanya, hadir penguasa yang mengembalikan nikmat kepada Tuhannya."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Keberhasilan apa yang saya anggap murni hasil sendiri?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Syukuri tiga sarana yang Allah berikan hari ini."
     }
    ]
   },
@@ -146,55 +250,76 @@
    "per_kata": [
     [
      1,
-     "lalu ia mengikuti"
+     "maka ia menempuh"
     ],
     [
      1,
-     "suatu jalan"
+     "sebuah jalan"
     ]
    ],
    "cue_arab": [
     1,
     2
    ],
-   "cue_makna": "Maka ia menempuh jalan",
+   "cue_makna": "Menempuh jalan",
    "mufradat": [
     {
      "kata": [
       1,
-      2
+      1
      ],
-     "penjelasan": "Ia memakai sarana itu dengan sungguh-sungguh.",
+     "penjelasan": "Fa atba'a berarti lalu ia menempuh dan mengikuti.",
      "rujukan": [
-      "muyassar",
-      "saddi"
+      "baghawi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      2,
+      1
+     ],
+     "penjelasan": "Sababa berarti jalan. Ada pula yang memaknainya ilmu atau tempat singgah.",
+     "rujukan": [
+      "katsir",
+      "baghawi"
      ]
     }
    ],
-   "tadabbur": "Sarana baru berbuah bila digunakan.",
+   "tadabbur": "Sarana yang diberikan tidak dibiarkan menganggur.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: tidak setiap yang punya sarana mau menempuhnya."
+     "isi": "Ayat yang sangat pendek ini memuat kerja. As-Sa'di menjelaskan bahwa tidak semua orang yang punya sarana mau menempuhnya; tujuan tercapai bila ada kemampuan dan ada usaha."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah menetapkan hasil lewat sebab yang ditempuh."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Bersandar kepada Allah berjalan bersama usaha."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Kemampuan apa yang saya miliki tetapi belum saya pakai?"
+     "isi": "• Sarana apa yang sudah ada tetapi belum saya tempuh?"
     },
     {
      "judul": "Amal",
-     "isi": "Gunakan satu kemampuan untuk kebaikan hari ini."
+     "isi": "• Mulai langkah pertama dari satu rencana baik yang tertunda."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: ditanya, diberi kedudukan dan sarana, lalu menempuh jalan.",
+  "ringkasan": "Nabi ﷺ ditanya tentang Dzulqarnain dan diperintahkan membacakan sebagian kisahnya. Allah memberinya kedudukan di bumi dan jalan menuju segala keperluan, lalu ia menempuh jalan itu.",
   "muhasabah": [
-   "Nikmat sarana apa yang belum saya syukuri dengan amal?"
+   "Sarana apa dari Allah yang belum saya gunakan?",
+   "Apakah saya bertanya untuk mengambil pelajaran?"
   ],
   "amal": [
-   "Rencanakan satu kebaikan dan siapkan sarananya."
+   "Pilih satu kemampuan atau sarana yang dimiliki dan gunakan untuk kebaikan pekan ini.",
+   "Hafalkan ayat 83–85 dan sambungkan dengan ayat 82."
   ]
  }
 }

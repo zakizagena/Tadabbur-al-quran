@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 89,
  "sampai": 91,
- "inti_tema": "Perjalanan ke arah timur menemui kaum tanpa pelindung dari matahari, dan semuanya dalam ilmu Allah ﷻ.",
+ "inti_tema": "Perjalanan berlanjut ke timur, dan seluruh keadaan Dzulqarnain berada dalam ilmu Allah.",
  "ayat": [
   {
    "no": 89,
@@ -13,35 +13,64 @@
     ],
     [
      1,
-     "ia mengikuti"
+     "ia menempuh"
     ],
     [
      1,
-     "suatu jalan"
+     "sebuah jalan"
     ]
    ],
    "cue_arab": [
     1,
     3
    ],
-   "cue_makna": "Lalu jalan berikutnya",
+   "cue_makna": "Kemudian jalan lain",
    "mufradat": [
     {
      "kata": [
-      3,
+      1,
       1
      ],
-     "penjelasan": "Jalan dan sarana yang Allah berikan.",
+     "penjelasan": "Tsumma berarti kemudian, setelah urusan di barat selesai.",
      "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      2,
+      2
+     ],
+     "penjelasan": "Atba'a sababa berarti menempuh jalan. Kali ini kembali menuju timur.",
+     "rujukan": [
+      "katsir",
+      "saddi",
       "muyassar"
      ]
     }
    ],
-   "tadabbur": "Satu keberhasilan tidak membuatnya berhenti.",
+   "tadabbur": "Selesai satu tugas, ia beranjak ke tugas berikutnya.",
    "mendalam": [
     {
-     "judul": "Sambungan",
-     "isi": "Kalimat ini berulang di ayat 85, 89, dan 92 sebagai penanda tiga perjalanan."
+     "judul": "Pesan Utama",
+     "isi": "Setelah dari barat, Dzulqarnain berbalik menuju tempat terbit matahari, tetap memakai sarana dari Allah.\n\nIbnu Katsir menyebut bahwa setiap melewati suatu umat, ia mengajak mereka kepada Allah."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah memberi kemampuan untuk istiqamah."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Orang yang punya misi tidak berhenti pada satu keberhasilan."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya cepat puas setelah satu amal?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Setelah menyelesaikan satu kebaikan, rencanakan yang berikutnya."
     }
    ]
   },
@@ -50,7 +79,7 @@
    "per_kata": [
     [
      1,
-     "sehingga"
+     "hingga"
     ],
     [
      1,
@@ -78,7 +107,7 @@
     ],
     [
      1,
-     "pada"
+     "atas"
     ],
     [
      1,
@@ -86,7 +115,7 @@
     ],
     [
      1,
-     "yang tidak"
+     "tidak"
     ],
     [
      1,
@@ -102,7 +131,7 @@
     ],
     [
      1,
-     "selainnya (matahari)"
+     "selainnya"
     ],
     [
      1,
@@ -110,32 +139,68 @@
     ]
    ],
    "cue_arab": [
-    3,
+    1,
     3
    ],
-   "cue_makna": "Sampai ke arah timur",
+   "cue_makna": "Sampai di ufuk timur",
    "mufradat": [
     {
      "kata": [
-      15,
-      1
+      1,
+      5
      ],
-     "penjelasan": "Penghalang: bangunan atau pepohonan yang menaungi.",
+     "penjelasan": "Hatta idza balagha mathli'asy-syams berarti hingga sampai di tempat terbit matahari.",
      "rujukan": [
       "muyassar",
-      "katsir"
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      4
+     ],
+     "penjelasan": "Wajadaha tathlu'u 'ala qaum berarti ia mendapatinya terbit pada suatu kaum.",
+     "rujukan": [
+      "katsir",
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      10,
+      6
+     ],
+     "penjelasan": "Lam naj'al lahum min duniha sitra berarti tidak ada pelindung dari matahari: tanpa bangunan dan pepohonan. Ada yang menyebut mereka berlindung di dalam tanah atau air.",
+     "rujukan": [
+      "muyassar",
+      "katsir",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Naungan dan rumah adalah nikmat yang sering tidak disadari.",
+   "tadabbur": "Ada manusia yang tidak memiliki atap, sesuatu yang sering dianggap biasa.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Para mufassir menyebut berbagai gambaran kaum itu; yang disebut ayat hanyalah tidak adanya pelindung dari matahari."
+     "isi": "Di timur ia menjumpai kaum yang tidak terlindung dari matahari.\n\nAs-Sa'di menyebut dua kemungkinan: mereka belum mengenal cara membangun tempat tinggal, atau matahari di sana hampir tidak terbenam.\n\nAyat tidak merinci siapa mereka, sehingga tidak perlu dipastikan."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah menciptakan manusia dalam keadaan dan lingkungan yang beragam."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Melihat kekurangan orang lain menumbuhkan syukur dan kepedulian."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya pernah bersyukur karena punya tempat berteduh?"
     },
     {
      "judul": "Amal",
-     "isi": "Syukuri rumah dan peneduh yang Anda miliki."
+     "isi": "• Bantu kebutuhan tempat tinggal atau pakaian orang yang membutuhkan."
     }
    ]
   },
@@ -152,7 +217,7 @@
     ],
     [
      1,
-     "Kami telah meliputi"
+     "Kami meliputi"
     ],
     [
      1,
@@ -164,44 +229,87 @@
     ],
     [
      1,
-     "dengan ilmu"
+     "dengan pengetahuan"
     ]
    ],
-   "cue_arab": [2, 3],
-   "cue_makna": "Diliputi ilmu Allah",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Allah meliputi keadaannya",
    "mufradat": [
     {
      "kata": [
-      6,
+      1,
       1
      ],
-     "penjelasan": "Ilmu yang menyeluruh atas keadaannya.",
+     "penjelasan": "Kadzalik berarti demikianlah. Al-Baghawi menguatkan: ia memutuskan di timur sebagaimana di barat.",
      "rujukan": [
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      2,
+      2
+     ],
+     "penjelasan": "Wa qad ahathna berarti sungguh Kami telah meliputi.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      3
+     ],
+     "penjelasan": "Bima ladaihi khubra berarti mengetahui segala yang ada padanya: pasukan, perlengkapan, dan kebaikannya.",
+     "rujukan": [
+      "baghawi",
       "muyassar",
-      "katsir"
+      "saddi"
      ]
     }
    ],
-   "tadabbur": "Ke mana pun pergi, tidak ada yang tersembunyi dari Allah ﷻ.",
+   "tadabbur": "Ke mana pun ia pergi, ilmu Allah menyertainya.",
    "mendalam": [
     {
+     "judul": "Pesan Utama",
+     "isi": "Kisah perjalanan timur ditutup dengan penegasan ilmu Allah. Seluruh kekuatan dan langkah Dzulqarnain diketahui-Nya.\n\nAs-Sa'di menambahkan bahwa semua itu berjalan dengan takdir Allah."
+    },
+    {
      "judul": "Ma'rifatullah",
-     "isi": "Allah mengetahui keadaan Dzulqarnain dan pasukannya."
+     "isi": "Allah Maha Mengetahui secara rinci, termasuk isi kekuasaan para penguasa."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Merasa diawasi Allah menjaga keadilan ketika tidak ada saksi."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Ayat 68 memakai kata khubra untuk keterbatasan pengetahuan Musa. Di sini pengetahuan Allah meliputi semuanya."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Amanah mana yang saya jalankan asal-asalan karena tidak diawasi?"
     },
     {
      "judul": "Amal",
-     "isi": "Ingat pengawasan Allah saat berada jauh dari orang yang mengenal Anda."
+     "isi": "• Kerjakan satu tugas tersembunyi dengan sebaik-baiknya."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: jalan berikutnya, sampai di timur, lalu penegasan ilmu Allah.",
+  "ringkasan": "Dzulqarnain menempuh jalan ke arah terbit matahari dan menjumpai kaum yang tidak punya pelindung dari panasnya. Allah mengetahui semua yang ada padanya.",
   "muhasabah": [
-   "Apakah perilaku saya sama saat jauh dari pengawasan manusia?"
+   "Nikmat tempat tinggal apa yang lupa saya syukuri?",
+   "Apakah saya sama baiknya saat tidak ada yang melihat?"
   ],
   "amal": [
-   "Jaga satu amal saat sendirian."
+   "Syukuri rumah dan pakaian yang melindungi, lalu bantu orang yang kekurangan.",
+   "Hafalkan ayat 89–91 dan sambungkan dengan ayat 86–88."
   ]
  }
 }

@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 92,
  "sampai": 94,
- "inti_tema": "Di antara dua gunung, kaum yang tertindas mengadukan kerusakan Ya'juj dan Ma'juj.",
+ "inti_tema": "Kaum yang lemah mengadukan kerusakan Ya'juj dan Ma'juj dan menawarkan upah untuk dibuatkan penghalang.",
  "ayat": [
   {
    "no": 92,
@@ -13,35 +13,64 @@
     ],
     [
      1,
-     "ia mengikuti"
+     "ia menempuh"
     ],
     [
      1,
-     "suatu jalan"
+     "sebuah jalan"
     ]
    ],
    "cue_arab": [
     1,
     3
    ],
-   "cue_makna": "Perjalanan ketiga",
+   "cue_makna": "Jalan ketiga ditempuh",
    "mufradat": [
     {
      "kata": [
-      3,
+      1,
       1
      ],
-     "penjelasan": "Jalan yang lain lagi.",
+     "penjelasan": "Tsumma berarti kemudian.",
      "rujukan": [
-      "muyassar"
+      "katsir",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      2,
+      2
+     ],
+     "penjelasan": "Atba'a sababa berarti menempuh jalan. As-Sa'di menukil para mufasir: dari timur menuju utara.",
+     "rujukan": [
+      "saddi",
+      "katsir",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Pemimpin yang baik terus bergerak menebar manfaat.",
+   "tadabbur": "Lafaznya sama dengan ayat 89, tujuannya berbeda.",
    "mendalam": [
     {
-     "judul": "Sambungan",
-     "isi": "Sama lafalnya dengan ayat 89."
+     "judul": "Pesan Utama",
+     "isi": "Perjalanan ketiga dimulai. As-Sa'di menukil para mufasir bahwa arahnya dari timur menuju utara."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah menggerakkan hamba-Nya ke tempat yang membutuhkan pertolongan."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Ketekunan dalam kebaikan tidak mudah lelah."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Ke mana langkah saya pekan ini membawa manfaat?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Datangi satu tempat atau orang yang membutuhkan bantuan."
     }
    ]
   },
@@ -50,7 +79,7 @@
    "per_kata": [
     [
      1,
-     "sehingga"
+     "hingga"
     ],
     [
      1,
@@ -78,7 +107,7 @@
     ],
     [
      1,
-     "di balik keduanya"
+     "sebelum keduanya"
     ],
     [
      1,
@@ -86,15 +115,15 @@
     ],
     [
      1,
-     "yang tidak"
+     "tidak"
     ],
     [
      1,
-     "hampir-hampir"
+     "hampir"
     ],
     [
      1,
-     "memahami"
+     "mereka memahami"
     ],
     [
      1,
@@ -102,44 +131,78 @@
     ]
    ],
    "cue_arab": [
-    3,
+    1,
     3
    ],
    "cue_makna": "Di antara dua gunung",
    "mufradat": [
     {
      "kata": [
-      5,
-      1
+      1,
+      3
      ],
-     "penjelasan": "Dua gunung yang menjadi penghalang.",
+     "penjelasan": "Hatta idza balagha berarti hingga ketika ia sampai.",
      "rujukan": [
       "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      2
+     ],
+     "penjelasan": "Bainas-saddain berarti di antara dua gunung penghalang. Sadd juga dipakai untuk gunung.",
+     "rujukan": [
+      "gharib",
       "saddi",
       "katsir"
      ]
     },
     {
      "kata": [
-      13,
-      1
+      6,
+      4
      ],
-     "penjelasan": "Bahasa selain bahasa mereka sulit dipahami.",
+     "penjelasan": "Wajada min dunihima qauma berarti ia mendapati suatu kaum di dekat kedua gunung itu.",
      "rujukan": [
       "muyassar",
-      "katsir"
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      10,
+      4
+     ],
+     "penjelasan": "La yakaduna yafqahuna qaula berarti hampir tidak memahami ucapan. As-Sa'di: karena bahasa yang asing.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Keterbatasan bahasa tidak menghalanginya menolong.",
+   "tadabbur": "Kesulitan bahasa tidak menghalanginya menolong.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: Allah memberinya sarana ilmu sehingga dapat berkomunikasi dengan mereka."
+     "isi": "Di antara dua gunung tinggal kaum yang sulit berkomunikasi dengan orang lain.\n\nAs-Sa'di menjelaskan bahwa Allah memberi Dzulqarnain ilmu untuk memahami bahasa mereka, sehingga mereka bisa berbicara dan ia menjawab."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah mengajarkan sebab untuk memahami hamba-hamba-Nya yang berbeda."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Sabar mendengar adalah bentuk kasih sayang."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya mudah kesal pada orang yang sulit menjelaskan?"
     },
     {
      "judul": "Amal",
-     "isi": "Sabar mendengarkan orang yang sulit menyampaikan maksudnya."
+     "isi": "• Ulangi dengan sabar apa yang dimaksud lawan bicara sebelum menjawab."
     }
    ]
   },
@@ -184,11 +247,11 @@
     ],
     [
      1,
-     "maka maukah"
+     "maka bolehkah"
     ],
     [
      1,
-     "kami berikan"
+     "kami memberikan"
     ],
     [
      1,
@@ -200,11 +263,11 @@
     ],
     [
      1,
-     "atas"
+     "atas dasar"
     ],
     [
      1,
-     "agar"
+     "bahwa"
     ],
     [
      1,
@@ -223,15 +286,29 @@
      "penghalang"
     ]
    ],
-   "cue_arab": [5, 3],
-   "cue_makna": "Aduan tentang Ya'juj dan Ma'juj",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Aduan tentang Ya'juj",
    "mufradat": [
     {
      "kata": [
-      13,
-      1
+      1,
+      3
      ],
-     "penjelasan": "Upah atau pungutan harta.",
+     "penjelasan": "Qalu ya dzal-qarnain berarti mereka berkata: wahai Dzulqarnain.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      3
+     ],
+     "penjelasan": "Inna ya'juja wa ma'juj berarti sesungguhnya Ya'juj dan Ma'juj, dua umat besar dari keturunan Adam.",
      "rujukan": [
       "muyassar",
       "saddi",
@@ -240,35 +317,73 @@
     },
     {
      "kata": [
-      19,
-      1
+      7,
+      3
      ],
-     "penjelasan": "Tembok penghalang.",
+     "penjelasan": "Mufsiduna fil-ardh berarti merusak di bumi: membunuh, merampas harta, membinasakan tanaman dan keturunan.",
      "rujukan": [
-      "muyassar"
+      "saddi",
+      "muyassar",
+      "katsir"
+     ]
+    },
+    {
+     "kata": [
+      10,
+      4
+     ],
+     "penjelasan": "Fa hal naj'alu laka kharja berarti bolehkah kami memberimu upah atau harta.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      14,
+      6
+     ],
+     "penjelasan": "'Ala an taj'ala bainana wa bainahum sadda berarti agar engkau membuat penghalang antara kami dan mereka.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
      ]
     }
    ],
-   "tadabbur": "Menyebut masalah dengan jelas dan siap berkorban untuk solusinya.",
+   "tadabbur": "Mereka tahu masalahnya, tetapi tidak mampu mengatasinya sendiri.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Keduanya dua umat besar keturunan Adam; Ibnu Katsir menyebut hadis Shahihain tentang hal ini."
+     "isi": "Kaum itu mengadukan kerusakan Ya'juj dan Ma'juj. As-Sa'di menyebutnya berupa pembunuhan, perampasan harta, dan lainnya.\n\nMereka menawarkan imbalan agar dibuatkan penghalang. Hal ini menunjukkan bahwa mereka tidak mampu membangunnya sendiri dan percaya pada kemampuan Dzulqarnain.\n\nIbnu Katsir menegaskan bahwa Ya'juj dan Ma'juj keturunan Adam, dan menukil hadis dalam Shahih Al-Bukhari dan Muslim tentang banyaknya mereka di antara penghuni neraka."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah menolong yang lemah melalui hamba yang Dia beri kekuatan."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Mengakui ketidakmampuan dan meminta bantuan bukan aib."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya diam melihat kerusakan yang bisa saya cegah?"
     },
     {
      "judul": "Amal",
-     "isi": "Bantu mencari solusi atas satu gangguan di lingkungan."
+     "isi": "• Ikut mencegah satu kerusakan di lingkungan."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: perjalanan ketiga, kaum di antara dua gunung, lalu permohonan dinding.",
+  "ringkasan": "Dzulqarnain menempuh jalan lain hingga tiba di antara dua gunung. Kaum yang sukar dipahami bahasanya mengadukan Ya'juj dan Ma'juj serta meminta dibuatkan dinding dengan imbalan.",
   "muhasabah": [
-   "Apakah saya peduli pada kesulitan orang di sekitar?"
+   "Apakah saya sabar mendengar orang yang sulit menyampaikan maksudnya?",
+   "Apakah saya peduli pada kerusakan yang menimpa orang lain?"
   ],
   "amal": [
-   "Tanyakan kebutuhan satu tetangga atau teman."
+   "Dengarkan satu keluhan sampai jelas, lalu bantu sesuai kemampuan.",
+   "Hafalkan ayat 92–94 dan sambungkan dengan ayat 89–91."
   ]
  }
 }

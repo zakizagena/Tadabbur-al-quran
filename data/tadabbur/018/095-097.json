@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 95,
  "sampai": 97,
- "inti_tema": "Dzulqarnain menolak upah, mengajak bekerja sama, dan membangun penghalang yang kokoh.",
+ "inti_tema": "Dzulqarnain menolak upah, mengajak kaum itu bekerja, dan membangun dinding besi berlapis tembaga yang tidak tertembus.",
  "ayat": [
   {
    "no": 95,
@@ -13,11 +13,11 @@
     ],
     [
      1,
-     "apa"
+     "apa yang"
     ],
     [
      1,
-     "yang dikuasakan kepadaku"
+     "telah menguasakanku"
     ],
     [
      1,
@@ -25,7 +25,7 @@
     ],
     [
      1,
-     "oleh Rabbku"
+     "Tuhanku"
     ],
     [
      1,
@@ -41,7 +41,7 @@
     ],
     [
      1,
-     "akan aku buat"
+     "agar aku membuat"
     ],
     [
      1,
@@ -53,41 +53,89 @@
     ],
     [
      1,
-     "dinding penghalang"
+     "dinding kokoh"
     ]
    ],
-   "cue_arab": [2, 3],
-   "cue_makna": "Pemberian Rabbku lebih baik",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Pemberian Tuhanku lebih baik",
    "mufradat": [
     {
      "kata": [
-      12,
+      1,
+      5
+     ],
+     "penjelasan": "Qala ma makkanni fihi rabbi berarti apa yang Tuhanku kuasakan kepadaku.",
+     "rujukan": [
+      "baghawi",
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      6,
       1
      ],
-     "penjelasan": "Penghalang yang kokoh.",
+     "penjelasan": "Khair berarti lebih baik daripada upah yang kalian tawarkan.",
      "rujukan": [
       "saddi",
-      "katsir"
+      "muyassar",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      2
+     ],
+     "penjelasan": "Fa a'inuni biquwwah berarti bantulah dengan tenaga: pekerja dan ahli bangunan.",
+     "rujukan": [
+      "baghawi",
+      "thabari",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      4
+     ],
+     "penjelasan": "Aj'al bainakum wa bainahum radma berarti akan aku buat penghalang. Ath-Thabari: radm lebih kokoh daripada sadd.",
+     "rujukan": [
+      "thabari",
+      "baghawi",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Merasa cukup dengan pemberian Allah membuat pertolongan menjadi tulus.",
+   "tadabbur": "Ia menolak uang, tetapi tidak menolak kerja sama.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: ia tidak meminta upah, hanya tenaga mereka."
+     "isi": "Dzulqarnain menjawab bahwa karunia Tuhannya sudah lebih baik daripada upah mereka.\n\nAs-Sa'di menjelaskan bahwa ia tidak tamak dan tujuannya memperbaiki keadaan.\n\nIa meminta tenaga mereka. Kaum yang diadukan lemah ikut menjadi pelaku penyelesaian."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Karunia Allah mencukupi hamba yang mengenalnya."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "'Iffah: menjaga diri dari tamak."
+     "isi": "Qana'ah membebaskan hati dari pamrih."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Pada ayat 77 upah atas dinding dipersoalkan. Di sini dinding kembali dibangun tanpa upah."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Apakah saya menolong demi imbalan?"
+     "isi": "• Apakah saya merasa cukup dengan pemberian Allah?"
     },
     {
      "judul": "Amal",
-     "isi": "Libatkan orang yang dibantu agar mereka juga berdaya."
+     "isi": "• Tawarkan tenaga untuk satu kerja bersama."
     }
    ]
   },
@@ -96,7 +144,7 @@
    "per_kata": [
     [
      1,
-     "berilah aku"
+     "berikanlah kepadaku"
     ],
     [
      1,
@@ -108,7 +156,7 @@
     ],
     [
      1,
-     "sehingga"
+     "hingga"
     ],
     [
      1,
@@ -116,7 +164,7 @@
     ],
     [
      1,
-     "sudah sama rata"
+     "sama rata"
     ],
     [
      1,
@@ -124,7 +172,7 @@
     ],
     [
      1,
-     "kedua puncak gunung"
+     "dua sisi gunung"
     ],
     [
      1,
@@ -136,7 +184,7 @@
     ],
     [
      1,
-     "sehingga"
+     "hingga"
     ],
     [
      1,
@@ -156,15 +204,15 @@
     ],
     [
      1,
-     "berilah aku"
+     "berikanlah kepadaku"
     ],
     [
      1,
-     "akan aku tuangkan"
+     "aku tuangkan"
     ],
     [
      1,
-     "ke atasnya"
+     "atasnya"
     ],
     [
      1,
@@ -175,40 +223,91 @@
     1,
     3
    ],
-   "cue_makna": "Besi lalu tembaga",
+   "cue_makna": "Besi dan tembaga",
    "mufradat": [
     {
      "kata": [
-      2,
-      1
+      1,
+      3
      ],
-     "penjelasan": "Potongan-potongan.",
+     "penjelasan": "Atuni zubaral-hadid berarti berikan kepadaku potongan-potongan besi.",
      "rujukan": [
-      "muyassar",
-      "katsir"
+      "saddi",
+      "gharib",
+      "baghawi",
+      "thabari"
      ]
     },
     {
      "kata": [
-      19,
-      1
+      4,
+      5
      ],
-     "penjelasan": "Tembaga yang dilelehkan.",
+     "penjelasan": "Hatta idza sawa bainash-shadafain berarti hingga susunannya rata dengan kedua sisi gunung.",
      "rujukan": [
       "saddi",
-      "katsir"
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      2
+     ],
+     "penjelasan": "Qalanfukhu berarti ia berkata: tiuplah apinya.",
+     "rujukan": [
+      "saddi",
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      4
+     ],
+     "penjelasan": "Hatta idza ja'alahu nara berarti hingga besi itu menjadi seperti api.",
+     "rujukan": [
+      "baghawi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      15,
+      5
+     ],
+     "penjelasan": "Atuni ufrigh 'alaihi qithra berarti berikan tembaga cair untuk kutuangkan.",
+     "rujukan": [
+      "gharib",
+      "saddi",
+      "muyassar",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Tawakal berjalan bersama ilmu dan kerja yang teliti.",
+   "tadabbur": "Tawakal tidak meniadakan ilmu bahan dan cara kerja.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Urutannya: susun besi, panaskan hingga merah, lalu tuangi tembaga."
+     "isi": "Dzulqarnain memimpin pekerjaan tahap demi tahap: menyusun besi, menyalakan api, lalu menuangkan tembaga.\n\nAs-Sa'di menjelaskan bahwa tembaga cair merekatkan potongan besi sehingga dinding menjadi sangat kokoh.\n\nUkuran dinding yang disebut dalam sebagian kisah tidak ditetapkan oleh Al-Qur'an, sehingga tidak dipegang sebagai kepastian."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah menundukkan besi dan api bagi manusia."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Bekerja dengan teliti adalah bagian dari amanah."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya mengerjakan tugas teknis dengan sungguh-sungguh?"
     },
     {
      "judul": "Amal",
-     "isi": "Kerjakan satu tugas sampai tuntas dan rapi."
+     "isi": "• Selesaikan satu pekerjaan secara bertahap dan rapi."
     }
    ]
   },
@@ -225,11 +324,11 @@
     ],
     [
      1,
-     "untuk"
+     "bahwa"
     ],
     [
      1,
-     "mendakinya"
+     "memanjatnya"
     ],
     [
      1,
@@ -237,51 +336,94 @@
     ],
     [
      1,
-     "mereka mampu"
+     "mereka mampu pula"
     ],
     [
      1,
-     "padanya"
+     "terhadapnya"
     ],
     [
      1,
      "melubangi"
     ]
    ],
-   "cue_arab": [1, 2],
-   "cue_makna": "Tak bisa didaki atau dilubangi",
+   "cue_arab": [
+    1,
+    2
+   ],
+   "cue_makna": "Tak tertembus",
    "mufradat": [
     {
      "kata": [
-      8,
-      1
+      1,
+      2
      ],
-     "penjelasan": "Lubang atau tembusan.",
+     "penjelasan": "Fa masta'u berarti maka mereka tidak sanggup.",
      "rujukan": [
+      "saddi",
       "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      2
+     ],
+     "penjelasan": "An yazhharuhu berarti mendakinya, karena tinggi dan licin.",
+     "rujukan": [
+      "gharib",
+      "baghawi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      4
+     ],
+     "penjelasan": "Wa mastatha'u lahu naqba berarti tidak sanggup melubanginya, karena tebal dan kuat.",
+     "rujukan": [
+      "muyassar",
+      "saddi",
+      "katsir"
      ]
     }
    ],
-   "tadabbur": "Pekerjaan yang dikerjakan sungguh-sungguh memberi perlindungan nyata.",
+   "tadabbur": "Kerja yang baik menghasilkan perlindungan yang nyata.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Tidak dapat didaki karena tinggi dan tidak dapat dilubangi karena kokoh."
+     "isi": "Dinding itu berhasil. Ya'juj dan Ma'juj tidak bisa memanjat maupun melubanginya.\n\nAda riwayat Ahmad dari Abu Hurairah bahwa mereka menggali dinding itu setiap hari. Ibnu Katsir menilai sanadnya kuat, tetapi penyandarannya kepada Nabi ﷺ janggal karena menyelisihi lahir ayat, dan menyebut kisah serupa diriwayatkan dari Ka'b Al-Ahbar."
     },
     {
-     "judul": "Sambungan",
-     "isi": "Di ayat ini \"isthaa'uu\" (untuk mendaki) lebih ringan daripada \"istathaa'uu\" (untuk melubangi)."
+     "judul": "Ma'rifatullah",
+     "isi": "Allah yang menjaga; sebab hanya bekerja dengan izin-Nya."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Aman adalah nikmat yang sering tidak disadari."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Benteng apa yang saya bangun untuk menjaga iman?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Tutup satu celah maksiat, misalnya aplikasi atau kebiasaan tertentu."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: tolak upah, potongan besi, api, tembaga, lalu hasilnya.",
+  "ringkasan": "Ia menyatakan pemberian Tuhannya lebih baik dan meminta bantuan tenaga. Potongan besi disusun, dipanaskan, lalu dituangi tembaga. Ya'juj dan Ma'juj tidak sanggup memanjat atau melubanginya.",
   "muhasabah": [
-   "Apakah kerja saya teliti?"
+   "Apakah saya menolong demi imbalan?",
+   "Apakah saya memberdayakan orang yang saya bantu?"
   ],
   "amal": [
-   "Selesaikan satu pekerjaan yang tertunda."
+   "Bantu satu pekerjaan tanpa meminta bayaran.",
+   "Libatkan orang yang dibantu dalam penyelesaiannya.",
+   "Hafalkan ayat 95–97 dan sambungkan dengan ayat 92–94."
   ]
  }
 }
