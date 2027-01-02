@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 19,
  "sampai": 20,
- "inti_tema": "Setelah bangun, para pemuda mengembalikan ilmu kepada Allah ﷻ, mencari makanan yang baik dengan hati-hati, dan menjaga agama dari ancaman.",
+ "inti_tema": "Allah ﷻ membangunkan para pemuda; mereka bertanya tentang lamanya tidur, lalu mencari makanan yang baik dengan sangat hati-hati demi menjaga iman.",
  "ayat": [
   {
    "no": 19,
@@ -13,7 +13,7 @@
     ],
     [
      1,
-     "Kami bangunkan mereka"
+     "Kami membangunkan mereka"
     ],
     [
      1,
@@ -41,7 +41,7 @@
     ],
     [
      1,
-     "kamu tinggal"
+     "kalian tinggal"
     ],
     [
      1,
@@ -61,7 +61,7 @@
     ],
     [
      1,
-     "setengah"
+     "sebagian"
     ],
     [
      1,
@@ -73,7 +73,7 @@
     ],
     [
      1,
-     "Rabb kalian"
+     "Tuhan kalian"
     ],
     [
      1,
@@ -81,11 +81,11 @@
     ],
     [
      1,
-     "berapa lama"
+     "tentang"
     ],
     [
      1,
-     "kalian tinggal"
+     "lamanya kalian tinggal"
     ],
     [
      1,
@@ -113,7 +113,7 @@
     ],
     [
      1,
-     "lalu hendaklah ia melihat"
+     "maka hendaklah dia melihat"
     ],
     [
      1,
@@ -121,7 +121,7 @@
     ],
     [
      1,
-     "yang paling baik"
+     "yang lebih baik"
     ],
     [
      1,
@@ -129,7 +129,7 @@
     ],
     [
      1,
-     "lalu hendaklah ia membawakan kalian"
+     "lalu hendaklah membawa untuk kalian"
     ],
     [
      1,
@@ -141,7 +141,7 @@
     ],
     [
      1,
-     "dan hendaklah ia berlaku lemah lembut"
+     "dan hendaklah dia berlaku lemah lembut"
     ],
     [
      1,
@@ -149,7 +149,7 @@
     ],
     [
      1,
-     "memberitahukan"
+     "dia memberitahukan"
     ],
     [
      1,
@@ -157,35 +157,163 @@
     ],
     [
      1,
-     "kepada siapa pun"
+     "kepada seorang pun"
     ]
    ],
    "cue_arab": [
     1,
-    3
+    4
    ],
-   "cue_makna": "Bangun dan saling bertanya",
+   "cue_makna": "Bangun, bertanya, mencari makanan",
    "mufradat": [
     {
      "kata": [
-      23,
-      1
+      1,
+      2
      ],
-     "penjelasan": "Uang perak milik kalian.",
+     "penjelasan": "Wa kadzalika ba'atsnahum berarti dan demikianlah Kami bangunkan mereka. Sebagaimana Allah menidurkan dan menjaga mereka, Dia pula yang membangunkan dalam keadaan utuh.",
      "rujukan": [
       "muyassar",
+      "katsir",
+      "baghawi",
+      "thabari",
+      "gharib"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      2
+     ],
+     "penjelasan": "Liyatasa'alu bainahum berarti agar mereka saling bertanya. As-Sa'di: saling membahas untuk mengetahui hakikat lamanya mereka tinggal.",
+     "rujukan": [
+      "saddi",
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      3
+     ],
+     "penjelasan": "Qala qa'ilun minhum berarti berkatalah seorang di antara mereka. Satu pertanyaan membuka pembicaraan di antara mereka.",
+     "rujukan": [
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      2
+     ],
+     "penjelasan": "Kam labitstum berarti berapa lama kalian tinggal. Ibnu Katsir: maksudnya, berapa lama kalian tidur.",
+     "rujukan": [
+      "katsir",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      10,
+      2
+     ],
+     "penjelasan": "Qalu labitsna berarti mereka menjawab: kita tinggal. As-Sa'di: jawaban itu didasarkan pada dugaan.",
+     "rujukan": [
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      12,
+      4
+     ],
+     "penjelasan": "Yauman au ba'dha yaum berarti sehari atau sebagian hari. Ibnu Katsir: mereka masuk pada awal siang dan bangun pada akhir siang.",
+     "rujukan": [
+      "katsir",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      16,
+      5
+     ],
+     "penjelasan": "Qalu rabbukum a'lamu bima labitstum berarti mereka berkata: Tuhan kalian lebih mengetahui lamanya kalian tinggal. Perkara yang samar dikembalikan kepada ilmu Allah.",
+     "rujukan": [
+      "saddi",
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      21,
+      2
+     ],
+     "penjelasan": "Fab'atsu ahadakum berarti maka utuslah salah seorang dari kalian. As-Sa'di mengambil darinya sahnya perwakilan dalam jual beli.",
+     "rujukan": [
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      23,
+      2
+     ],
+     "penjelasan": "Biwariqikum hadzihi berarti dengan uang perak kalian ini. Wariq adalah perak, berupa dirham maupun bukan.",
+     "rujukan": [
+      "gharib",
+      "baghawi",
       "katsir"
      ]
     },
     {
      "kata": [
-      29,
-      1
+      25,
+      2
      ],
-     "penjelasan": "Paling baik; Ibnu Katsir menguatkan makna yang halal lagi baik, Muyassar: paling halal dan baik.",
+     "penjelasan": "Ilal-madinah berarti ke kota, yaitu kota tempat mereka keluar.",
+     "rujukan": [
+      "katsir",
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      27,
+      2
+     ],
+     "penjelasan": "Falyanzhur ayyuha berarti hendaklah dia memperhatikan manakah. Membeli makanan pun dilakukan dengan memilih.",
      "rujukan": [
       "muyassar",
-      "katsir"
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      29,
+      2
+     ],
+     "penjelasan": "Azka tha'aman berarti makanan yang lebih baik. Al-Muyassar: lebih halal dan lebih baik; Ibnu Katsir menguatkan makna baik dan halal, sedikit atau banyak.",
+     "rujukan": [
+      "muyassar",
+      "katsir",
+      "baghawi",
+      "gharib"
+     ]
+    },
+    {
+     "kata": [
+      31,
+      3
+     ],
+     "penjelasan": "Falya'tikum birizqin minhu berarti hendaklah dia membawakan untuk kalian makanan darinya, yaitu bekal untuk dimakan.",
+     "rujukan": [
+      "baghawi",
+      "muyassar"
      ]
     },
     {
@@ -193,27 +321,52 @@
       34,
       1
      ],
-     "penjelasan": "Berlaku halus dan hati-hati saat pergi, membeli, dan pulang.",
+     "penjelasan": "Walyatalaththaf berarti hendaklah dia berlaku halus dan hati-hati, ketika pergi, membeli, dan kembali.",
      "rujukan": [
-      "muyassar",
+      "katsir",
       "saddi",
-      "katsir"
+      "baghawi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      35,
+      4
+     ],
+     "penjelasan": "Wa la yusy'iranna bikum ahada berarti dan jangan sekali-kali ia memberitahukan keadaan kalian kepada siapa pun.",
+     "rujukan": [
+      "gharib",
+      "katsir",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Saat tidak tahu, katakan \"Rabb lebih mengetahui\", lalu kerjakan hal yang lebih penting.",
+   "tadabbur": "Bangun dari tidur panjang, mereka mengembalikan yang samar kepada Allah ﷻ lalu mengurus kebutuhan dengan cermat: makanan yang halal dan baik, sikap yang halus, dan rahasia yang terjaga.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di mengambil faedah: dorongan mencari ilmu, mengembalikan perkara yang samar kepada yang mengetahui, bolehnya perwakilan, dan menikmati makanan baik tanpa berlebihan."
+     "isi": "Ayat 18 menggambarkan mereka selama tidur, dan ayat ini mengisahkan saat dibangunkan. Ibnu Katsir menjelaskan bahwa tubuh, rambut, dan keadaan mereka tidak berkurang sedikit pun setelah tiga ratus sembilan tahun. Ath-Thabari menerangkan bahwa mereka dibangunkan agar mengenal besarnya kekuasaan Allah dan bertambah mantap dalam tauhid.\n\nMereka saling bertanya tentang lamanya tinggal. Sebagian menduga sehari atau sebagian hari, karena menurut Ibnu Katsir mereka masuk pada awal siang dan bangun pada akhirnya. Ketika tidak ada kepastian, jawaban diserahkan kepada Allah yang lebih mengetahui.\n\nPembicaraan lalu beralih kepada hal yang lebih mendesak, yaitu makanan. Salah seorang diutus ke kota membawa dirham. Ia diminta memilih makanan yang paling baik. Ibnu Katsir menguatkan bahwa yang dimaksud adalah yang baik dan halal, bukan sekadar banyak.\n\nUtusan itu dipesan agar berlaku halus dan tidak membuka keberadaan mereka. As-Sa'di mengambil banyak faedah: dorongan mencari ilmu dan membahasnya, adab mengembalikan yang samar kepada yang mengetahui, sahnya perwakilan dan persekutuan, serta bolehnya memakan yang baik selama tidak berlebihan."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Ilmu Allah meliputi segala sesuatu, secara garis besar dan terperinci. Dia pula yang membangunkan setelah tidur yang sangat panjang, sebuah tanda atas kekuasaan-Nya membangkitkan."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Berhenti pada batas pengetahuan menenangkan hati dan memutus perdebatan yang tidak perlu. Sesudah itu perhatian diarahkan kepada yang bisa dikerjakan."
+    },
+    {
+     "judul": "Ibrah",
+     "isi": "• Bila tidak tahu, katakan Allah lebih mengetahui.\n• Utamakan makanan yang halal dan baik.\n• Urusan dijalankan dengan kehalusan dan kehati-hatian.\n• Rahasia saudara seiman perlu dijaga."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Apakah saya memperhatikan halal dan baiknya makanan?"
+     "isi": "• Apakah saya memaksakan pendapat dalam hal yang tidak saya ketahui?\n• Seberapa teliti saya terhadap kehalalan makanan saya?\n• Apakah saya mampu menjaga rahasia orang lain?"
     },
     {
      "judul": "Amal",
-     "isi": "Pilih makanan yang halal dan baik hari ini, dan hindari berlebihan."
+     "isi": "• Periksa kehalalan satu makanan atau sumber uang yang Anda ragukan.\n• Latih mengucapkan saya belum tahu dengan jujur.\n• Jaga satu amanah rahasia dengan baik."
     }
    ]
   },
@@ -238,7 +391,7 @@
     ],
     [
      1,
-     "mereka akan melempari kalian dengan batu"
+     "mereka akan merajam kalian"
     ],
     [
      1,
@@ -266,7 +419,7 @@
     ],
     [
      1,
-     "kalau begitu"
+     "kalau demikian"
     ],
     [
      1,
@@ -274,17 +427,17 @@
     ]
    ],
    "cue_arab": [
-    1,
+    5,
     3
    ],
-   "cue_makna": "Bahaya bila ketahuan",
+   "cue_makna": "Dirajam atau dipaksa murtad",
    "mufradat": [
     {
      "kata": [
-      3,
-      2
+      1,
+      1
      ],
-     "penjelasan": "Mengetahui dan menguasai keberadaan kalian.",
+     "penjelasan": "Innahum berarti sesungguhnya mereka, yaitu kaum yang mereka tinggalkan. Ayat ini menjadi alasan pesan berhati-hati.",
      "rujukan": [
       "muyassar",
       "katsir"
@@ -292,40 +445,108 @@
     },
     {
      "kata": [
+      2,
+      3
+     ],
+     "penjelasan": "In yazhharu 'alaikum berarti jika mereka mengetahui tempat kalian dan menguasai kalian.",
+     "rujukan": [
+      "baghawi",
+      "katsir",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
       5,
       1
      ],
-     "penjelasan": "Melempari kalian dengan batu hingga mati.",
+     "penjelasan": "Yarjumukum berarti mereka akan merajam kalian. Ibnu Qutaibah: membunuh kalian; Ibnu Juraij: mencela dan menyakiti dengan ucapan.",
+     "rujukan": [
+      "gharib",
+      "baghawi",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      2
+     ],
+     "penjelasan": "Au yu'idukum berarti atau mereka akan mengembalikan kalian, dengan tekanan dan siksaan.",
+     "rujukan": [
+      "katsir",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      2
+     ],
+     "penjelasan": "Fi millatihim berarti ke dalam agama mereka, yaitu kekafiran yang telah mereka tinggalkan.",
+     "rujukan": [
+      "baghawi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      10,
+      2
+     ],
+     "penjelasan": "Wa lan tuflihu berarti dan kalian tidak akan beruntung. Al-Muyassar: tidak meraih cita-cita masuk surga bila kembali kepada kekafiran.",
      "rujukan": [
       "muyassar",
       "saddi"
      ]
+    },
+    {
+     "kata": [
+      12,
+      2
+     ],
+     "penjelasan": "Idzan abada berarti kalau demikian, selama-lamanya. Maksudnya, bila kalian kembali kepada agama itu.",
+     "rujukan": [
+      "baghawi",
+      "katsir"
+     ]
     }
    ],
-   "tadabbur": "Kerugian terbesar bukan kehilangan nyawa, tetapi kehilangan agama.",
+   "tadabbur": "Yang paling mereka takuti bukan hanya batu, tetapi kehilangan iman. Keberuntungan diukur dengan keselamatan agama.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: ada dorongan berhati-hati, merahasiakan bila perlu, dan menjauhi tempat fitnah."
+     "isi": "Ayat ini menjelaskan mengapa utusan diminta berhati-hati pada ayat 19. Bila kaum mereka mengetahui tempat persembunyian, ada dua bahaya: dirajam atau dipaksa kembali kepada agama mereka.\n\nAs-Sa'di menerangkan bahwa rajam berarti pembunuhan yang sangat keji karena kebencian terhadap mereka dan agamanya, sedangkan pilihan lainnya adalah fitnah yang memalingkan dari agama. Dalam keadaan terakhir itu mereka tidak akan beruntung, di dunia maupun akhirat.\n\nAs-Sa'di mengambil pelajaran darinya: anjuran berjaga-jaga, menyembunyikan diri, menjauhi tempat fitnah agama, serta menjaga rahasia diri dan saudara seiman."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Keberuntungan yang sesungguhnya ada pada agama yang Allah ridai. Dia yang menjaga hamba dari makar, sebagaimana kisah ini menunjukkan."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Takut kehilangan iman adalah tanda iman itu berharga di hati."
+     "isi": "Takut yang benar adalah takut kehilangan iman. Rasa takut itu tidak membuat mereka putus asa, tetapi membuat mereka berhati-hati."
     },
     {
-     "judul": "Sambungan",
-     "isi": "Ayat 19 memberi perintah, ayat 20 memberi alasannya."
+     "judul": "Muhasabah",
+     "isi": "• Apa yang paling saya takutkan hilang dari hidup saya?\n• Apakah saya sengaja mendekati tempat atau pergaulan yang menggoyahkan iman?\n• Sudahkah saya berjaga-jaga terhadap fitnah di sekitar saya?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Mintalah keteguhan di atas iman sampai akhir hayat.\n• Batasi satu sumber pengaruh yang merusak keyakinan.\n• Saling mengingatkan dengan saudara seiman."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: bangun, bertanya lama tidur, menyerahkan ilmunya kepada Allah, mengutus pembeli makanan, dan alasan harus berhati-hati.",
+  "ringkasan": "Mereka dibangunkan, saling bertanya, mengembalikan ilmunya kepada Allah, lalu mengutus seorang membeli makanan dengan hati-hati karena takut dirajam atau dipaksa kembali kafir.",
   "muhasabah": [
-   "Beranikah saya berkata \"saya tidak tahu\" dalam urusan yang belum saya ketahui?"
+   "Apakah saya teliti terhadap yang saya makan?",
+   "Apakah keselamatan iman menjadi ukuran keputusan saya?"
   ],
   "amal": [
-   "Jawab satu pertanyaan yang belum Anda kuasai dengan \"Allahu a'lam\", lalu cari ilmunya."
+   "Utamakan yang halal dan baik.",
+   "Berhati-hatilah terhadap lingkungan yang menggoyahkan iman.",
+   "Hafalkan ayat 19–20 dan sambungkan dengan ayat 18."
   ]
  }
 }
