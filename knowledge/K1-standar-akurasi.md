@@ -12,9 +12,11 @@ Ambil dengan `python3 scripts/tafsir.py <surah> <awal> <akhir> <kode…>`.
 | muyassar | Al-Muyassar | wajib, makna pokok |
 | saddi | As-Sa'di | wajib, faedah dan tazkiyah |
 | katsir | Ibnu Katsir | wajib, atsar dan penjelasan ayat dengan ayat |
-| baghawi, thabari | Al-Baghawi, Ath-Thabari | bila ada perbedaan makna |
+| baghawi | Al-Baghawi | selalu diambil, pembanding makna |
+| gharib | Gharib al-Qur'an (Ibnu Qutaibah) | selalu diambil, rujukan bahasa utama |
+| thabari | Ath-Thabari | bila ada perbedaan makna |
 | qurthubi | Al-Qurthubi | ayat hukum |
-| syinqithi, syaukani, jalalain, gharib | pendukung | bahasa dan penguat |
+| syinqithi, syaukani, jalalain | pendukung | bahasa dan penguat |
 
 - Isi kolom `rujukan` hanya dengan kode yang teksnya dibaca.
 - Perbedaan pendapat mufassir disebut ringkas, jangan diputuskan sendiri.

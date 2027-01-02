@@ -29,11 +29,33 @@ Berkas `.md` dirakit `scripts/build.py` dari JSON; jangan disusun atau diketik m
 
 **Bagian II: per ayat**
 - Judul ayat (1–2 kata awal ⋯⋯ kata akhir), teks Utsmani, terjemahan Kemenag, per kata.
-- **Intisari Tafsir Mufradat:** lafaz kunci, makna bahasa disintesiskan dengan tafsir yang dibaca.
+- **Intisari Tafsir Mufradat:** semua frasa penting, makna bahasa disintesiskan dengan tafsir yang dibaca.
 - **Tadabbur Ayat:** 1–2 kalimat inti.
 - **Tadabbur Mendalam:** sesuai syarat kedalaman di K3.
 
 Heading hanya `###` (range dan ayat) dan `####` (mufradat dan tadabbur). Garis `---` hanya di akhir tiap ayat. Perataan kanan untuk teks Arab tidak bisa disimpan dalam Markdown; atur di Notion bila perlu.
+
+## Pedoman Konten
+
+### Tafsir Mufradat
+- Bahas semua frasa penting: akar kata dan makna asal, makna dalam ayat, faedahnya.
+- Rujukan bahasa: gharib dan penjelasan lafaz dalam tafsir yang dibaca. Akar kata yang tidak didukung teks itu dilewati.
+- Bila ada beberapa pendapat kuat, ringkas semuanya tanpa memutuskan sendiri.
+- Arti per kata, terjemahan Kemenag, dan mufradat harus selaras.
+
+### Tadabbur Mendalam
+- Wajib: Pesan Utama (konteks dan kaitan ayat) serta Amal.
+- Bila relevan dan didukung tafsir:
+  - Ma'rifatullah dan Aqidah: Nama dan Sifat Allah, keadilan-Nya, tauhid, iman, hari akhir.
+  - Hakikat Manusia dan Hati: kelemahan jiwa, khauf, raja', mahabbah, syukur, sabar, tawakkal, taubat.
+  - Ibrah dan Muhasabah: pelajaran, evaluasi diri, sikap yang ditinggalkan.
+- Jangan memaksakan aqidah, kisah, atau hukum yang tidak dikandung ayat.
+
+### Gaya
+Ringkas, lugas, sistematis, ilmiah, menyentuh hati. Jelaskan istilah teknis.
+
+### Huruf muqaththa'ah
+Satu kesatuan. Jelaskan menurut tafsir yang dibaca, termasuk pendapat jumhur bila disebut di sana.
 
 ## Rujukan
 Ikuti K1. Ar-Raghib, Lisan al-'Arab, Maqayis al-Lughah, Ibnul Qayyim, Ibnu Taimiyyah, Ibnu Rajab, dan Al-Wajiz tidak tersedia lewat skrip: kutip hanya bila teksnya dilampirkan pengguna.
