@@ -20,6 +20,9 @@ Alur pemahaman: **Tafsir/Mufradat → Pemahaman → Tadabbur → Tazkiyah → Mu
 
 P3 dijalankan setelah semua subtema surah selesai.
 
+### Mode pratinjau
+Dipakai bila pengguna menulis "pratinjau saja" (masa penyempurnaan format). Langkah 1–5 sama, lalu `python3 scripts/build.py --pratinjau <s> <awal> <akhir>` dan lampirkan `pratinjau/pratinjau.html` sebagai ganti halaman surah pada langkah 6. Jangan commit atau push, termasuk bila pengguna hanya memberi koreksi; commit dan push baru dilakukan bila diminta.
+
 ## Isi dan format hasil (halaman web)
 Tampilan diatur `template/halaman.html` dan dirakit `scripts/build.py`. AI hanya mengisi JSON sesuai K3; jangan menulis HTML atau Markdown.
 

@@ -3,8 +3,11 @@
 Sumber: K5 (tema/subtema), data/pecahan/ (pecahan hafalan), data/tadabbur/NNN/ (materi per unit),
 data/bagian.json (surah yang dipecah per part: {"2": [ayat akhir part 1, part 2]}).
 Pakai: python3 scripts/build.py
+       python3 scripts/build.py --pratinjau <surah> <awal> <akhir>
+         (tinjau hasil P2: hanya materi rentang itu, ke pratinjau/pratinjau.html; docs/ tidak disentuh)
 """
 import html, json, re, sys
+from datetime import datetime, timedelta, timezone
 from common import ROOT, load, jumlah_ayat, kata_ayat, terjemah, angka_arab, slug
 import peta_depag
 
@@ -152,7 +155,47 @@ def baca_rujukan():
     cek(len(bagian) == 5 and bool(nama), "K7: bagian A-E tidak terbaca")
     return bagian, nama
 
+def pratinjau(surah, arg, tpl, acuan, kitab):
+    s, awal, akhir = arg
+    cocok = [x for x in surah if x[0] == s]
+    pilih = [u for _, _, tema, _ in cocok for t in tema for x in t["sub"] for u in x["unit"]
+             if u.get("isi") and u["dari"] <= akhir and u["sampai"] >= awal]
+    if not pilih:
+        print(f"GAGAL: belum ada materi surah {s} ayat {awal}-{akhir} di data/tadabbur/"); sys.exit(1)
+    _, nama, tema, _ = cocok[0]
+    for t in tema:
+        for x in t["sub"]:
+            for u in x["unit"]:
+                if u not in pilih:
+                    u.pop("isi", None)
+    kode = {r for u in pilih for a in u["isi"]["ayat"] for m in a["mufradat"] for r in m["rujukan"]}
+    asing = sorted(kode - set(kitab))
+    if asing:
+        print(f"GAGAL VALIDASI: kode rujukan tidak ada di K7: {', '.join(asing)}"); sys.exit(1)
+    dari, sampai = pilih[0]["dari"], pilih[-1]["sampai"]
+    data = dict(s=s, nama=nama, jumlah=jumlah_ayat(s), tema=tema, part=0, nomor_tema=1,
+                parts=[dict(href="pratinjau.html", dari=1, sampai=jumlah_ayat(s))],
+                rujukan=dict(dibaca=[v for k, v in kitab.items() if k in kode], acuan=acuan))
+    js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    waktu = datetime.now(timezone(timedelta(hours=8))).strftime("%d-%m-%Y %H.%M WITA")
+    pita = (f'<div style="padding:8px 12px;background:#8a5a00;color:#fff;font-size:13px;text-align:center">'
+            f'<b>PRATINJAU</b> · {html.escape(nama)} ayat {dari}–{sampai} · dibuat {waktu}<br>'
+            f'Ayat di luar rentang ini sengaja tidak ditampilkan. Tanda hafal di sini hanya untuk uji coba.</div>')
+    page = tpl.replace("{{TITLE}}", html.escape(f"Pratinjau {nama} {dari}-{sampai}")).replace("<body>", "<body>" + pita)
+    # Buka langsung di unit yang ditinjau, dan pisahkan simpanan peramban dari halaman asli.
+    page = page.replace('"hafal-"', '"pratinjau-hafal-"').replace('"akhir-"', '"pratinjau-akhir-"')
+    page = page.replace("\nbuka();\n</script>", f'\nif (!location.hash) try {{ history.replaceState(null, "", "#u-{dari}"); }} catch(_){{}}\nbuka();\n</script>')
+    page = page.replace("/*DATA*/null", js)
+    out = ROOT / "pratinjau"; out.mkdir(exist_ok=True)
+    (out / "pratinjau.html").write_text(page, encoding="utf-8")
+    print(f"OK pratinjau/pratinjau.html (ayat {dari}-{sampai}, {len(page.encode())/1000:.0f} KB)")
+
 def main():
+    arg = None
+    if sys.argv[1:]:
+        if sys.argv[1] != "--pratinjau" or len(sys.argv) != 5 or not all(x.isdigit() for x in sys.argv[2:]):
+            print("Pakai: build.py [--pratinjau <surah> <awal> <akhir>]"); sys.exit(2)
+        arg = [int(x) for x in sys.argv[2:]]
     lines = peta_depag.MD.read_text(encoding="utf-8").splitlines()
     items, nama_k5, galat = peta_depag.parse(lines)
     errors.extend(peta_depag.cek(items, galat))
@@ -182,6 +225,8 @@ def main():
     tpl = (ROOT / "template/halaman.html").read_text(encoding="utf-8")
     body = []
     acuan, kitab = baca_rujukan()
+    if arg:
+        return pratinjau(surah, arg, tpl, acuan, kitab)
     for s, nama, tema, parts in surah:
         kode = {r for t in tema for x in t["sub"] for u in x["unit"] if u.get("isi")
                 for a in u["isi"]["ayat"] for m in a["mufradat"] for r in m["rujukan"]}
