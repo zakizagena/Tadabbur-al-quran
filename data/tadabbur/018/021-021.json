@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 21,
  "sampai": 21,
- "inti_tema": "Allah ﷻ memperlihatkan mereka kepada manusia sebagai bukti bahwa janji kebangkitan benar.",
+ "inti_tema": "Allah ﷻ memperlihatkan para pemuda kepada manusia sebagai bukti bahwa janji-Nya benar dan Kiamat pasti datang.",
  "ayat": [
   {
    "no": 21,
@@ -49,11 +49,11 @@
     ],
     [
      1,
-     "tidak ada"
+     "tidak"
     ],
     [
      1,
-     "keraguan"
+     "ada keraguan"
     ],
     [
      1,
@@ -73,7 +73,7 @@
     ],
     [
      1,
-     "tentang urusan mereka"
+     "urusan mereka"
     ],
     [
      1,
@@ -93,7 +93,7 @@
     ],
     [
      1,
-     "Rabb mereka"
+     "Tuhan mereka"
     ],
     [
      1,
@@ -125,7 +125,7 @@
     ],
     [
      1,
-     "sungguh kami akan membuat"
+     "sungguh kami pasti akan membuat"
     ],
     [
      1,
@@ -140,60 +140,223 @@
     1,
     3
    ],
-   "cue_makna": "Disingkap sebagai bukti kebangkitan",
+   "cue_makna": "Tersingkap sebagai bukti Kiamat",
    "mufradat": [
+    {
+     "kata": [
+      1,
+      1
+     ],
+     "penjelasan": "Wa kadzalika berarti dan demikianlah. Ibnu Katsir: sebagaimana Allah menidurkan dan membangunkan mereka dalam keadaan utuh, Dia pula yang memperlihatkan mereka kepada manusia.",
+     "rujukan": [
+      "katsir",
+      "muyassar",
+      "thabari"
+     ]
+    },
     {
      "kata": [
       2,
       2
      ],
-     "penjelasan": "Kami tampakkan keadaan mereka kepada orang-orang.",
+     "penjelasan": "A'tsarna 'alaihim berarti Kami perlihatkan mereka. Ibnu Qutaibah dan Al-Baghawi: Kami tampakkan dan beritahukan keberadaan mereka.",
+     "rujukan": [
+      "gharib",
+      "baghawi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      1
+     ],
+     "penjelasan": "Liya'lamu berarti agar mereka mengetahui. Yang mengetahui ialah orang-orang pada zaman itu yang mendapati para pemuda.",
      "rujukan": [
       "muyassar",
+      "thabari",
+      "katsir"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      4
+     ],
+     "penjelasan": "Anna wa'dallahi haqq berarti bahwa janji Allah itu benar, yaitu janji membangkitkan dan membalas.",
+     "rujukan": [
+      "muyassar",
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      2
+     ],
+     "penjelasan": "Wa annas-sa'ata berarti dan bahwa hari Kiamat. Wa anna menyambung kepada hal yang harus diketahui, sehingga kebangkitan ditegaskan secara khusus.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      3
+     ],
+     "penjelasan": "La raiba fiha berarti tidak ada keraguan padanya. As-Sa'di: tidak ada ragu dan tidak pula jauh dari kemungkinan.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      14,
+      2
+     ],
+     "penjelasan": "Idz yatanaza'una berarti ketika mereka berselisih. Menurut Al-Muyassar dan Ibnu Katsir, tentang Kiamat: ada yang menetapkan dan ada yang mengingkari.",
+     "rujukan": [
+      "muyassar",
+      "katsir",
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      16,
+      2
+     ],
+     "penjelasan": "Bainahum amrahum berarti urusan mereka di antara mereka. Al-Baghawi juga menukil pendapat bahwa perselisihan itu tentang bangunan, lama tinggal, atau jumlah.",
+     "rujukan": [
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      18,
+      1
+     ],
+     "penjelasan": "Faqalu berarti lalu mereka berkata, yaitu sebagian orang yang mendapati para pemuda itu.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      19,
+      3
+     ],
+     "penjelasan": "Ibnu 'alaihim bunyana berarti dirikanlah bangunan pada mereka. Ibnu Katsir: tutuplah pintu gua dan biarkan mereka.",
+     "rujukan": [
+      "katsir",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      22,
+      3
+     ],
+     "penjelasan": "Rabbuhum a'lamu bihim berarti Tuhan mereka lebih mengetahui tentang mereka, keadaan dan kesudahan mereka.",
+     "rujukan": [
+      "saddi",
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      25,
+      2
+     ],
+     "penjelasan": "Qalalladzina berarti berkatalah orang-orang yang. Ini pihak kedua dengan usulan yang berbeda.",
+     "rujukan": [
+      "katsir",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      27,
+      3
+     ],
+     "penjelasan": "Ghalabu 'ala amrihim berarti yang berkuasa atas urusan mereka. Ibnu Qutaibah: orang-orang yang ditaati dan para pemimpin.",
+     "rujukan": [
+      "gharib",
       "saddi",
       "katsir"
      ]
     },
     {
      "kata": [
-      27,
+      30,
       1
      ],
-     "penjelasan": "Yang memegang kekuasaan dan pengaruh.",
+     "penjelasan": "Lanattakhidzanna berarti sungguh kami pasti akan membuat. Ini tekad para penguasa, yang dikisahkan, bukan diperintahkan untuk ditiru.",
+     "rujukan": [
+      "saddi",
+      "katsir",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      31,
+      2
+     ],
+     "penjelasan": "'Alaihim masjida berarti di atas mereka sebuah masjid. Perbuatan menjadikan kubur sebagai masjid dilarang oleh Nabi ﷺ.",
      "rujukan": [
       "muyassar",
+      "saddi",
       "katsir"
      ]
     }
    ],
-   "tadabbur": "Peristiwa ini menjadi hujah: Yang membangunkan mereka berkuasa membangkitkan yang mati.",
+   "tadabbur": "Para pemuda yang dahulu bersembunyi kini diperlihatkan sebagai bukti kebangkitan. Memuliakan orang salih harus tetap dalam batas yang diajarkan Nabi ﷺ.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Ketika orang berselisih tentang kebangkitan, Allah menampakkan mereka sebagai bukti."
+     "isi": "Ayat 19 dan 20 menunjukkan betapa para pemuda berusaha tidak diketahui, tetapi Allah berkehendak lain. Al-Muyassar menjelaskan bahwa penjual mengenali jenis dirham yang dibawa utusan, lalu orang-orang pada zaman itu mengetahui mereka. As-Sa'di memandang hal itu sebagai kebaikan bagi manusia dan tambahan pahala bagi para pemuda.\n\nTujuannya disebut dengan jelas: agar manusia mengetahui bahwa janji Allah benar dan Kiamat tidak diragukan. Ibnu Katsir menjelaskan bahwa pada masa itu ada keraguan tentang kebangkitan. Orang yang melihat para pemuda bangun setelah tidur sepanjang itu mendapat bukti yang nyata. As-Sa'di menyebutnya tambahan keyakinan bagi orang beriman dan hujah atas yang mengingkari.\n\nSetelah itu muncul dua usulan: mendirikan bangunan dan membiarkan mereka, atau membuat masjid. Siapa pengucapnya diperselisihkan, apakah orang muslim atau orang musyrik. Ibnu Katsir menyatakan yang tampak mereka adalah orang yang memegang kekuasaan dan pengaruh.\n\nPenyebutan rencana itu bukan persetujuan. As-Sa'di menegaskan bahwa perbuatan tersebut terlarang, dan penyebutannya di sini tidak berarti tidak tercela. Ibnu Katsir membawakan sabda Nabi ﷺ yang melaknat Yahudi dan Nasrani karena menjadikan kubur para nabi dan orang salih mereka sebagai masjid. Al-Muyassar menambahkan larangan membangun di atas kubur, mengapurnya, dan menulisinya, karena termasuk sikap berlebihan yang dapat mengantar kepada penyembahan penghuninya."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah menepati janji-Nya dan berkuasa membangkitkan. Dia juga mengangkat derajat hamba yang bersabar: As-Sa'di menyebut orang yang menanggung kehinaan demi Allah akan berakhir dengan kemuliaan yang tidak disangkanya."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Membangun masjid di atas kubur orang saleh BUKAN contoh yang boleh ditiru. Muyassar, As-Sa'di, dan Ibnu Katsir menegaskan Nabi ﷺ melarangnya; Ibnu Katsir membawakan laknat beliau atas Yahudi dan Nasrani yang menjadikan kubur para nabi dan orang saleh sebagai masjid."
+     "isi": "Iman kepada Kiamat membuat hati siap mempertanggungjawabkan amal. Cinta kepada orang salih diwujudkan dengan meneladani mereka, bukan dengan berlebihan terhadap kubur."
+    },
+    {
+     "judul": "Ibrah",
+     "isi": "• As-Sa'di: siapa lari membawa agama dari fitnah, Allah menyelamatkannya.\n• Siapa berlindung kepada Allah, Dia melindunginya dan dapat menjadikannya petunjuk bagi orang lain.\n• Mengikuti orang yang berkuasa tidak sama dengan mengikuti kebenaran.\n• Kubur tidak dijadikan masjid."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Apakah penghormatan saya kepada orang saleh masih dalam batas syariat?"
+     "isi": "• Apakah keyakinan kepada hari Kiamat memengaruhi pilihan saya hari ini?\n• Apakah cara saya menghormati orang salih sesuai tuntunan Nabi ﷺ?\n• Apakah saya sabar saat kebaikan belum terlihat hasilnya?"
     },
     {
      "judul": "Amal",
-     "isi": "Doakan orang saleh dan teladani amalnya, tanpa berlebihan."
+     "isi": "• Ingat satu amal yang akan ditanya pada hari Kiamat, lalu perbaiki.\n• Pelajari adab ziarah dan larangan terkait kubur dari ahli ilmu.\n• Teladani satu sifat para pemuda, yaitu teguh di atas tauhid."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: disingkapkan, menjadi bukti kebangkitan, lalu orang-orang berbeda pendapat tentang bangunan di atas gua.",
+  "ringkasan": "Keadaan para pemuda tersingkap agar manusia yakin akan kebangkitan. Orang-orang lalu berselisih tentang apa yang didirikan di tempat mereka, dan membuat masjid di atas kubur adalah perbuatan yang dilarang.",
   "muhasabah": [
-   "Apakah keyakinan saya pada hari akhir memengaruhi pilihan saya hari ini?"
+   "Apakah iman saya kepada kebangkitan tampak dalam amal?",
+   "Apakah saya memuliakan orang salih sesuai batas syariat?"
   ],
   "amal": [
-   "Ingat hari kebangkitan sebelum mengambil satu keputusan."
+   "Perbaiki satu amal dengan mengingat Kiamat.",
+   "Pelajari batasan syariat tentang kubur.",
+   "Hafalkan ayat 21 dan sambungkan dengan ayat 19–20."
   ]
  }
 }
