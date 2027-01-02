@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 102,
  "sampai": 102,
- "inti_tema": "Mengambil hamba Allah sebagai penolong selain-Nya adalah sangkaan yang batil.",
+ "inti_tema": "Menjadikan hamba Allah sebagai pelindung selain Allah adalah sangkaan yang batil.",
  "ayat": [
   {
    "no": 102,
@@ -17,7 +17,7 @@
     ],
     [
      1,
-     "kufur"
+     "kafir"
     ],
     [
      1,
@@ -25,7 +25,7 @@
     ],
     [
      1,
-     "mereka mengambil"
+     "mereka menjadikan"
     ],
     [
      1,
@@ -37,7 +37,7 @@
     ],
     [
      1,
-     "selain-Ku"
+     "selain Aku"
     ],
     [
      1,
@@ -53,7 +53,7 @@
     ],
     [
      1,
-     "Jahannam"
+     "Jahanam"
     ],
     [
      1,
@@ -64,57 +64,108 @@
      "sebagai tempat tinggal"
     ]
    ],
-   "cue_arab": [5, 2],
-   "cue_makna": "Sangkaan yang keliru",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Sangkaan yang batil",
    "mufradat": [
+    {
+     "kata": [
+      1,
+      3
+     ],
+     "penjelasan": "Afa hasibal-ladzina kafaru berarti apakah orang-orang kafir mengira. Pertanyaan ini berisi pengingkaran.",
+     "rujukan": [
+      "saddi",
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      5
+     ],
+     "penjelasan": "An yattakhidzu 'ibadi min duni berarti bahwa mereka mengambil hamba-hamba-Ku selain Aku. Ath-Thabari: seperti penyembah malaikat dan Al-Masih.",
+     "rujukan": [
+      "thabari",
+      "saddi"
+     ]
+    },
     {
      "kata": [
       9,
       1
      ],
-     "penjelasan": "Penolong dan pelindung yang diibadahi.",
+     "penjelasan": "Auliya' berarti penolong dan pelindung; mereka diharapkan memberi manfaat dan menolak bahaya.",
      "rujukan": [
-      "muyassar",
       "saddi",
-      "katsir"
+      "muyassar"
      ]
     },
     {
      "kata": [
-      14,
-      1
+      10,
+      3
      ],
-     "penjelasan": "Tempat singgah; hidangan bagi tamu.",
+     "penjelasan": "Inna a'tadna jahannam berarti Kami telah menyiapkan Jahanam.",
      "rujukan": [
-      "muyassar",
-      "saddi"
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      13,
+      2
+     ],
+     "penjelasan": "Lil-kafirina nuzula berarti bagi orang kafir sebagai tempat dan suguhan. Nuzul ialah hidangan bagi tamu.",
+     "rujukan": [
+      "gharib",
+      "saddi",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Semulia apa pun seorang hamba, ia tetap hamba, bukan tempat bergantung menggantikan Allah.",
+   "tadabbur": "Yang diharapkan menolong pun hamba, sama-sama bergantung kepada Allah.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: wali Allah mencintai apa yang Allah cintai, sehingga tidak akan membela orang yang memusuhi-Nya."
+     "isi": "Ayat dibuka dengan pertanyaan yang mengingkari: apakah mereka mengira cara itu akan berguna?\n\nAs-Sa'di menyebut makna yang lebih tampak: tidak ada makhluk yang memegang manfaat dan mudarat, sehingga harapan kepada selain Allah sia-sia.\n\nAth-Thabari menambahkan bahwa hamba-hamba saleh yang disembah itu justru menjadi lawan bagi para penyembahnya.\n\nKata nuzul, hidangan tamu, dipakai untuk Jahanam. As-Sa'di menyebutnya seburuk-buruk suguhan."
     },
     {
      "judul": "Ma'rifatullah",
-     "isi": "Manfaat dan mudarat hanya di tangan Allah."
+     "isi": "Hanya Allah pelindung yang sebenarnya; seluruh yang lain adalah hamba-Nya."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Tauhid membebaskan hati dari bergantung kepada makhluk."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Ayat 50 mengingkari orang yang mengambil Iblis sebagai pelindung. Di sini hamba Allah pun tidak boleh dijadikan pelindung selain Dia."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah takut atau harap saya kepada manusia melebihi kepada Allah?"
     },
     {
      "judul": "Amal",
-     "isi": "Mintalah langsung kepada Allah dalam satu hajat."
+     "isi": "• Baca Ayat Kursi dan renungkan bahwa tidak ada syafaat tanpa izin-Nya."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Satu ayat: sangkaan mengambil hamba sebagai penolong, lalu Jahannam sebagai tempat tinggal.",
+  "ringkasan": "Allah mengingkari sangkaan orang kafir bahwa mereka dapat mengambil hamba-hamba-Nya sebagai penolong selain Dia. Jahanam disediakan sebagai tempat mereka.",
   "muhasabah": [
-   "Kepada siapa hati saya paling berharap?"
+   "Kepada siapa hati saya bergantung saat sulit?",
+   "Apakah saya mengira kedekatan dengan orang saleh cukup tanpa ketaatan?"
   ],
   "amal": [
-   "Hafalkan dan resapi Al-Fatihah ayat 5."
+   "Berdoa langsung kepada Allah untuk satu kebutuhan hari ini.",
+   "Hafalkan ayat 102 dan sambungkan dengan ayat 101."
   ]
  }
 }
