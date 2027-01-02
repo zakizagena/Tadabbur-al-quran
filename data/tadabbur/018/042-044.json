@@ -2,22 +2,22 @@
  "surah": 18,
  "dari": 42,
  "sampai": 44,
- "inti_tema": "Kebun binasa, penyesalan datang, dan pertolongan hanya milik Allah ﷻ.",
+ "inti_tema": "Harta musnah, penyesalan datang, dan pertolongan hanya milik Allah Yang Maha Benar.",
  "ayat": [
   {
    "no": 42,
    "per_kata": [
     [
      1,
-     "dan dibinasakan"
+     "dan diliputi kebinasaan"
     ],
     [
      1,
-     "buah (harta)nya"
+     "buahnya"
     ],
     [
      1,
-     "maka jadilah ia"
+     "lalu jadilah dia"
     ],
     [
      1,
@@ -37,11 +37,11 @@
     ],
     [
      1,
-     "ia belanjakan"
+     "dia belanjakan"
     ],
     [
      1,
-     "untuknya"
+     "padanya"
     ],
     [
      1,
@@ -61,11 +61,11 @@
     ],
     [
      1,
-     "dan ia berkata"
+     "dan dia berkata"
     ],
     [
      1,
-     "aduhai seandainya aku"
+     "aduhai aku"
     ],
     [
      1,
@@ -73,11 +73,11 @@
     ],
     [
      1,
-     "mempersekutukan"
+     "aku mempersekutukan"
     ],
     [
      1,
-     "dengan Rabbku"
+     "dengan Tuhanku"
     ],
     [
      1,
@@ -88,26 +88,72 @@
     1,
     2
    ],
-   "cue_makna": "Binasa lalu menyesal",
+   "cue_makna": "Harta dibinasakan",
    "mufradat": [
     {
      "kata": [
       1,
-      1
+      2
      ],
-     "penjelasan": "Dikepung kehancuran sehingga tidak tersisa.",
+     "penjelasan": "Wa uhitha bitsamarihi berarti buahnya diliputi kebinasaan.",
      "rujukan": [
-      "muyassar",
-      "saddi",
-      "katsir"
+      "gharib",
+      "thabari",
+      "saddi"
      ]
     },
     {
      "kata": [
-      4,
+      3,
+      3
+     ],
+     "penjelasan": "Fa ashbaha yuqallibu kaffaihi berarti lalu ia membolak-balikkan kedua tangannya, tanda menyesal.",
+     "rujukan": [
+      "gharib",
+      "katsir",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      4
+     ],
+     "penjelasan": "'Ala ma anfaqa fiha berarti atas apa yang telah ia belanjakan untuknya.",
+     "rujukan": [
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      10,
+      4
+     ],
+     "penjelasan": "Wa hiya khawiyatun 'ala 'urusyiha berarti kebun itu runtuh di atas penyangga atau atapnya.",
+     "rujukan": [
+      "baghawi",
+      "gharib",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      14,
       2
      ],
-     "penjelasan": "Ungkapan penyesalan yang mendalam.",
+     "penjelasan": "Wa yaqulu ya laitani berarti dan ia berkata: aduhai, sekiranya aku.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      16,
+      4
+     ],
+     "penjelasan": "Lam usyrik birabbi ahada berarti tidak mempersekutukan seorang pun dengan Tuhanku.",
      "rujukan": [
       "muyassar",
       "saddi",
@@ -115,19 +161,27 @@
      ]
     }
    ],
-   "tadabbur": "Penyesalan paling berharga adalah yang datang sebelum terlambat.",
+   "tadabbur": "Yang dikira abadi hancur. Yang disesali akhirnya bukan hanya kebunnya, tetapi syiriknya.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Apa yang diperingatkan temannya terjadi."
+     "isi": "Peringatan itu menjadi kenyataan. Seluruh hasil kebun binasa, dan pemiliknya membolak-balikkan tangan menyesali biaya yang hilang.\n\nIbnu Katsir menyatakan terjadilah apa yang ia takuti, menimpa kebun yang telah memperdaya dan melalaikannya dari Allah.\n\nIa pun berharap tidak pernah syirik. Al-Muyassar menilai penyesalan itu datang ketika tidak berguna. As-Sa'di menyebut tidak mustahil ia kemudian bertaubat, sebab penyesalan atas syirik tampak darinya dan hukuman disegerakan di dunia."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah mampu menghentikan kesombongan dengan mencabut sebabnya. Hukuman dunia pun bisa menjadi jalan kembali."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "As-Sa'di: tidak mustahil ia kemudian bertaubat; bila Allah menghendaki kebaikan, hukuman disegerakan di dunia. Muyassar memandang penyesalannya saat itu tidak lagi bermanfaat."
+     "isi": "Kehilangan dapat menyadarkan hati. Lebih baik sadar sebelum kehilangan."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Pernahkah musibah mengembalikan saya kepada Allah?"
     },
     {
      "judul": "Amal",
-     "isi": "Bertaubatlah hari ini dari satu kelalaian."
+     "isi": "• Saat kehilangan sesuatu, periksa hubungan dengan Allah lebih dulu."
     }
    ]
   },
@@ -172,38 +226,85 @@
     ],
     [
      1,
-     "adalah ia"
+     "dia"
     ],
     [
      1,
-     "dapat membela diri"
+     "mampu membela diri"
     ]
    ],
-   "cue_arab": [1, 3],
-   "cue_makna": "Tak ada penolong",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Tiada golongan penolong",
    "mufradat": [
+    {
+     "kata": [
+      1,
+      3
+     ],
+     "penjelasan": "Wa lam takun lahu berarti dan tidak ada baginya.",
+     "rujukan": [
+      "thabari"
+     ]
+    },
     {
      "kata": [
       4,
       1
      ],
-     "penjelasan": "Kelompok: kerabat dan anak yang dahulu dibanggakan.",
+     "penjelasan": "Fi'ah berarti sekelompok orang. Ibnu Katsir: kerabat atau anak yang dahulu ia banggakan.",
      "rujukan": [
-      "muyassar",
+      "katsir",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      4
+     ],
+     "penjelasan": "Yanshurunahu min dunillah berarti yang menolongnya selain Allah.",
+     "rujukan": [
       "saddi",
       "katsir"
      ]
+    },
+    {
+     "kata": [
+      9,
+      3
+     ],
+     "penjelasan": "Wa ma kana muntashira berarti ia pun tidak mampu membela diri.",
+     "rujukan": [
+      "muyassar",
+      "saddi",
+      "thabari"
+     ]
     }
    ],
-   "tadabbur": "Yang dibanggakan tidak dapat menolak ketetapan Allah ﷻ.",
+   "tadabbur": "Pengikut yang dibanggakan tidak hadir saat paling dibutuhkan.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Pengikut yang disombongkan di ayat 34 tidak berguna."
+     "isi": "Pada ayat 34 ia membanggakan pengikut yang kuat. Saat azab turun, mereka tidak mampu menolak apa pun, dan dirinya sendiri juga tidak.\n\nAs-Sa'di menegaskan bahwa bila Allah telah menetapkan sesuatu, seluruh penduduk langit dan bumi tidak sanggup menghilangkannya."
     },
     {
-     "judul": "Sambungan",
-     "isi": "Hubungkan \"wa a'azzu nafara\" dengan tidak adanya golongan penolong."
+     "judul": "Ma'rifatullah",
+     "isi": "Ketetapan Allah tidak dapat dilawan siapa pun."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Bersandar kepada manusia berakhir kecewa."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah rasa aman saya bertumpu pada relasi dan kedudukan?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Mohon pertolongan Allah lebih dulu sebelum meminta bantuan orang."
     }
    ]
   },
@@ -216,7 +317,7 @@
     ],
     [
      1,
-     "pertolongan itu"
+     "pertolongan"
     ],
     [
      1,
@@ -244,55 +345,101 @@
     ],
     [
      1,
-     "pemberi kesudahan"
+     "kesudahan"
     ]
    ],
-   "cue_arab": [1, 3],
+   "cue_arab": [
+    1,
+    3
+   ],
    "cue_makna": "Pertolongan milik Allah",
    "mufradat": [
     {
      "kata": [
-      2,
+      1,
       1
      ],
-     "penjelasan": "Ada qiraat al-walayah (loyalitas, pertolongan) dan al-wilayah (kekuasaan, hukum).",
+     "penjelasan": "Hunalika berarti di sana, yaitu pada keadaan ketika azab berlaku.",
      "rujukan": [
+      "saddi",
       "katsir"
      ]
     },
     {
      "kata": [
-      9,
-      1
+      2,
+      3
      ],
-     "penjelasan": "Kesudahan.",
+     "penjelasan": "Al-walayatu lillahil-haqq berarti perwalian dan pertolongan milik Allah Yang Maha Benar.",
      "rujukan": [
       "muyassar",
       "saddi",
-      "katsir"
+      "katsir",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      3
+     ],
+     "penjelasan": "Huwa khairun tsawaba berarti Dia sebaik-baik pemberi pahala.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      2
+     ],
+     "penjelasan": "Wa khairun 'uqba berarti dan sebaik-baik kesudahan. Ibnu Qutaibah: 'uqba berarti akibat.",
+     "rujukan": [
+      "gharib",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Bergantunglah pada Yang kesudahan dari-Nya selalu baik.",
+   "tadabbur": "Saat debu reda, tampak siapa pelindung yang sebenarnya.",
    "mendalam": [
     {
+     "judul": "Pesan Utama",
+     "isi": "Kisah ditutup dengan kesimpulan: pada saat genting, perwalian dan pertolongan hanya milik Allah.\n\nAs-Sa'di menjelaskan bahwa yang beriman dan bertakwa menjadikan Allah walinya, dimuliakan, dan dihindarkan dari keburukan. Yang tidak, rugi dunia dan agamanya.\n\nAs-Sa'di memetik pelajaran dari kisah ini: nikmat yang melalaikan akan terputus, harta dan anak tidak berguna bila tidak membantu taat, dan hasil perwalian Allah jelas ketika balasan tiba."
+    },
+    {
      "judul": "Ma'rifatullah",
-     "isi": "Allah al-Haqq, sebaik-baik pemberi balasan bagi hamba yang beriman."
+     "isi": "Allah Al-Haqq, pelindung, pemberi pahala dan kesudahan terbaik."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Harapan pada balasan Allah membuat ketaatan terasa tidak sia-sia."
+    },
+    {
+     "judul": "Ibrah",
+     "isi": "• Menikmati sebentar dapat berujung kehilangan lama.\n• Orang beriman yang sedikit hartanya tidak kalah."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya sedang mencari kesudahan yang baik atau hasil cepat?"
     },
     {
      "judul": "Amal",
-     "isi": "Serahkan satu kekhawatiran kepada Allah dalam doa."
+     "isi": "• Pilih satu keputusan hari ini berdasarkan akibat akhiratnya."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: kebun dikepung bencana, penyesalan, tiada penolong, dan pertolongan hanya milik Allah.",
+  "ringkasan": "Kebun itu dibinasakan. Pemiliknya menyesal dan berharap dahulu tidak syirik. Tidak ada yang menolongnya. Pertolongan milik Allah, sebaik-baik pemberi balasan dan kesudahan.",
   "muhasabah": [
-   "Kepada siapa saya pertama kali bergantung saat kehilangan?"
+   "Penyesalan apa yang bisa saya cegah sekarang?",
+   "Siapa penolong yang saya siapkan?"
   ],
   "amal": [
-   "Baca ayat 39–44 dalam shalat sambil mengingat urutannya."
+   "Bertaubat dari satu dosa tanpa menunda.",
+   "Minta perwalian Allah dengan menjaga takwa.",
+   "Hafalkan ayat 42–44 dan sambungkan dengan ayat 39–41."
   ]
  }
 }

@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 39,
  "sampai": 41,
- "inti_tema": "Adab saat kagum pada nikmat: menyandarkannya kepada Allah ﷻ; nikmat yang diingkari dapat dicabut.",
+ "inti_tema": "Adab terhadap nikmat adalah menyandarkannya kepada Allah; nikmat yang melalaikan dapat dicabut.",
  "ayat": [
   {
    "no": 39,
@@ -25,7 +25,7 @@
     ],
     [
      1,
-     "engkau mengucapkan"
+     "engkau berkata"
     ],
     [
      1,
@@ -53,7 +53,7 @@
     ],
     [
      1,
-     "dengan (pertolongan) Allah"
+     "dengan Allah"
     ],
     [
      1,
@@ -73,30 +73,44 @@
     ],
     [
      1,
-     "darimu"
+     "daripadamu"
     ],
     [
      1,
-     "hartanya"
+     "harta"
     ],
     [
      1,
      "dan anak"
     ]
    ],
-   "cue_arab": [6, 3],
-   "cue_makna": "Masya Allah, la quwwata",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Mengapa tidak berkata",
    "mufradat": [
     {
      "kata": [
-      6,
-      3
+      1,
+      4
      ],
-     "penjelasan": "Inilah yang Allah kehendaki: pengakuan bahwa nikmat berasal dari-Nya.",
+     "penjelasan": "Wa laula idz dakhalta jannatak berarti mengapa ketika memasuki kebunmu engkau tidak. Ibnu Katsir: anjuran dan dorongan.",
+     "rujukan": [
+      "katsir",
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      4
+     ],
+     "penjelasan": "Qulta ma sya'allah berarti mengatakan: inilah yang dikehendaki Allah.",
      "rujukan": [
       "muyassar",
-      "saddi",
-      "katsir"
+      "thabari"
      ]
     },
     {
@@ -104,26 +118,56 @@
       9,
       4
      ],
-     "penjelasan": "Tidak ada daya untuk meraihnya kecuali dengan pertolongan Allah.",
+     "penjelasan": "La quwwata illa billah berarti tiada kekuatan kecuali dengan pertolongan Allah. Al-Muyassar: aku tidak mampu memperolehnya kecuali dengan Allah.",
      "rujukan": [
       "muyassar",
-      "katsir"
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      13,
+      5
+     ],
+     "penjelasan": "In tarani ana aqalla minka berarti jika engkau melihat aku lebih sedikit daripadamu.",
+     "rujukan": [
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      18,
+      2
+     ],
+     "penjelasan": "Malan wa walada berarti dalam harta dan anak.",
+     "rujukan": [
+      "saddi",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Saat kagum pada milik sendiri, segera kembalikan kepada Pemiliknya.",
+   "tadabbur": "Kagum boleh. Lupa siapa pemberinya yang berbahaya.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Ibnu Katsir menukil ucapan sebagian salaf: siapa kagum pada harta atau anaknya, hendaklah mengucapkan kalimat ini."
+     "isi": "Kawannya mengajarkan adab saat memandang nikmat: memuji Allah dan mengakui bahwa semua terjadi atas kehendak serta pertolongan-Nya.\n\nIbnu Katsir menukil perkataan sebagian salaf bahwa siapa yang kagum pada keadaan, harta, atau anaknya hendaklah mengucapkan kalimat ini. Ia juga menyebut hadis sahih dari Abu Musa bahwa la haula wa la quwwata illa billah termasuk perbendaharaan surga.\n\nAs-Sa'di menilai ucapan itu wujud syukur dan sebab nikmat bertahan.\n\nUcapannya tentang sedikit harta dan anak menunjukkan ia tidak merasa hina. As-Sa'di menjelaskan bahwa yang di sisi Allah lebih baik daripada seluruh dunia yang diperebutkan."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Kehendak dan kekuatan milik Allah. Hamba tidak meraih apa pun tanpa-Nya."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Dalam hadis shahih dari Abu Musa yang dibawakan Ibnu Katsir, \"la haula wa la quwwata illa billah\" disebut salah satu perbendaharaan surga."
+     "isi": "Menyandarkan nikmat kepada Allah menutup pintu ujub."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah keberhasilan saya ceritakan sebagai karunia atau kehebatan diri?"
     },
     {
      "judul": "Amal",
-     "isi": "Ucapkan \"ma sya Allah, la quwwata illa billah\" saat melihat nikmat."
+     "isi": "• Biasakan zikir ini saat melihat rumah, kendaraan, anak, atau hasil kerja."
     }
    ]
   },
@@ -136,7 +180,7 @@
     ],
     [
      1,
-     "Rabbku"
+     "Tuhanku"
     ],
     [
      1,
@@ -168,7 +212,7 @@
     ],
     [
      1,
-     "bencana"
+     "petir"
     ],
     [
      1,
@@ -188,45 +232,95 @@
     ],
     [
      1,
-     "yang licin"
+     "licin"
     ]
    ],
-   "cue_arab": [1, 2],
-   "cue_makna": "Berharap yang lebih baik",
+   "cue_arab": [
+    1,
+    2
+   ],
+   "cue_makna": "Harapan dan peringatan",
    "mufradat": [
     {
      "kata": [
-      10,
-      1
+      1,
+      4
      ],
-     "penjelasan": "Azab dari langit; Ibnu Katsir menilai yang tampak adalah hujan yang sangat lebat.",
+     "penjelasan": "Fa 'asa rabbi an yu'tiyani berarti mudah-mudahan Tuhanku memberiku.",
      "rujukan": [
+      "thabari",
       "muyassar",
-      "saddi",
-      "katsir"
+      "saddi"
      ]
     },
     {
      "kata": [
-      14,
+      5,
+      3
+     ],
+     "penjelasan": "Khairan min jannatik berarti yang lebih baik daripada kebunmu.",
+     "rujukan": [
+      "thabari",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      8,
       2
      ],
-     "penjelasan": "Tanah rata yang licin, tidak menumbuhkan apa pun.",
+     "penjelasan": "Wa yursila 'alaiha berarti dan Dia mengirimkan kepadanya.",
      "rujukan": [
-      "muyassar",
-      "katsir"
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      10,
+      3
+     ],
+     "penjelasan": "Husbanan minas-sama' berarti siksaan dari langit. Ibnu Qutaibah: lontaran-lontaran.",
+     "rujukan": [
+      "gharib",
+      "thabari",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      13,
+      3
+     ],
+     "penjelasan": "Fa tushbiha sha'idan zalaqa berarti lalu menjadi tanah licin tanpa tanaman, tempat kaki tergelincir.",
+     "rujukan": [
+      "gharib",
+      "thabari",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Apa yang di sisi Allah lebih baik daripada harta yang dibanggakan.",
+   "tadabbur": "Yang memberi kebun bisa memberi yang lebih baik, dan bisa pula mengambilnya.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: ia berdoa karena marah demi Rabbnya terhadap kebun yang membuat temannya melampaui batas, agar ia sadar."
+     "isi": "Orang beriman berharap kepada Allah, bukan kepada harta kawannya. Ia berharap diberi yang lebih baik.\n\nIa juga memperingatkan bahwa kebun yang dibanggakan bisa ditimpa siksaan dari langit, misalnya hujan besar menurut As-Sa'di, hingga pohon tercabut, buah rusak, dan manfaatnya hilang."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah berkuasa memberi dan mencabut dalam sekejap."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Merasa cukup dengan janji Allah menenangkan hati saat dunia tampak kurang."
+     "isi": "Harapan kepada Allah menggantikan rasa iri."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Saat melihat orang lebih kaya, apakah saya mengeluh atau berdoa?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Minta karunia yang baik dan berkah kepada Allah."
     }
    ]
   },
@@ -259,49 +353,89 @@
     ],
     [
      1,
-     "baginya"
+     "untuknya"
     ],
     [
      1,
-     "mencarinya"
+     "mencari"
     ]
    ],
-   "cue_arab": [1, 3],
+   "cue_arab": [
+    1,
+    3
+   ],
    "cue_makna": "Atau airnya surut",
    "mufradat": [
     {
      "kata": [
-      4,
-      1
+      1,
+      2
      ],
-     "penjelasan": "Meresap jauh ke dalam tanah sehingga tidak terjangkau.",
+     "penjelasan": "Au yushbiha berarti atau menjadi.",
      "rujukan": [
-      "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      2
+     ],
+     "penjelasan": "Ma'uha ghaura berarti airnya surut masuk ke dalam tanah. Al-Baghawi: tidak terjangkau tangan dan timba.",
+     "rujukan": [
+      "baghawi",
+      "gharib",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      4
+     ],
+     "penjelasan": "Fa lan tastathi'a lahu thalaba berarti engkau tidak akan mampu mencarinya.",
+     "rujukan": [
+      "baghawi",
       "saddi",
-      "katsir"
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Satu nikmat yang dicabut, seperti air, cukup melumpuhkan semuanya.",
+   "tadabbur": "Satu hal saja hilang, yaitu air, dan seluruh kebun tak berarti.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Nikmat bergantung sepenuhnya pada Allah."
+     "isi": "Peringatan kedua: air yang menghidupi kebun bisa lenyap tanpa dapat dicapai dengan alat apa pun.\n\nAs-Sa'di menjelaskan bahwa orang beriman itu mendoakan kebinasaan kebun karena marah demi Tuhannya, sebab kebun itu telah membuat pemiliknya melampaui batas, dengan harapan ia sadar dan kembali."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Sebab-sebab kehidupan ada dalam genggaman Allah."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Bergantung pada sebab tanpa ingat pemilik sebab membuat hati rapuh."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Sebab apa yang paling saya andalkan selain Allah?"
     },
     {
      "judul": "Amal",
-     "isi": "Hemat air hari ini sebagai bentuk syukur."
+     "isi": "• Syukuri air yang diminum dan jangan memboroskannya."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: seharusnya mengucapkan ma sya Allah, harapan akan yang lebih baik, lalu peringatan bencana atau air surut.",
+  "ringkasan": "Kawannya menganjurkan ucapan ma sya Allah, la quwwata illa billah, berharap karunia yang lebih baik dari Allah, dan memperingatkan bahwa kebun itu dapat hancur atau kehilangan air.",
   "muhasabah": [
-   "Apakah saya menisbatkan keberhasilan pada kemampuan sendiri?"
+   "Apa ucapan pertama saya saat kagum pada milik sendiri?",
+   "Apakah saya iri atau berharap kepada Allah?"
   ],
   "amal": [
-   "Hafalkan kalimat ayat 39 dan pakai saat kagum."
+   "Ucapkan ma sya Allah, la quwwata illa billah saat melihat nikmat.",
+   "Doakan kebaikan dari sisi Allah tanpa iri.",
+   "Hafalkan ayat 39–41 dan sambungkan dengan ayat 37–38."
   ]
  }
 }

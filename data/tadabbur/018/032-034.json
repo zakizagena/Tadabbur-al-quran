@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 32,
  "sampai": 34,
- "inti_tema": "Perumpamaan dua orang: yang diberi dua kebun subur lalu membanggakan harta dan pengikutnya.",
+ "inti_tema": "Dua kebun yang subur membuat pemiliknya lupa diri dan membanggakan harta serta pengikut.",
  "ayat": [
   {
    "no": 32,
@@ -13,7 +13,7 @@
     ],
     [
      1,
-     "untuk mereka"
+     "bagi mereka"
     ],
     [
      1,
@@ -41,7 +41,7 @@
     ],
     [
      1,
-     "pohon anggur"
+     "anggur"
     ],
     [
      1,
@@ -64,30 +64,101 @@
      "ladang"
     ]
    ],
-   "cue_arab": [1, 3],
-   "cue_makna": "Perumpamaan dua lelaki",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Perumpamaan dua laki-laki",
    "mufradat": [
     {
      "kata": [
-      10,
+      1,
+      3
+     ],
+     "penjelasan": "Wadhrib lahum matsalan berarti buatkanlah perumpamaan bagi mereka. Ath-Thabari: bagi orang musyrik yang meminta agar para sahabat yang lemah diusir.",
+     "rujukan": [
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      4,
       1
      ],
-     "penjelasan": "Kami kelilingi kedua kebun itu.",
+     "penjelasan": "Rajulaini berarti dua laki-laki. As-Sa'di: yang satu mensyukuri nikmat dan yang lain mengingkarinya; mengetahui siapa, kapan, dan di mana mereka tidak membawa faedah.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      2
+     ],
+     "penjelasan": "Ja'alna li ahadihima berarti Kami jadikan bagi salah satunya.",
      "rujukan": [
       "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      3
+     ],
+     "penjelasan": "Jannataini min a'nab berarti dua kebun anggur.",
+     "rujukan": [
+      "katsir",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      10,
+      2
+     ],
+     "penjelasan": "Wa hafafnahuma binakhl berarti Kami kelilingi keduanya dengan pohon kurma.",
+     "rujukan": [
+      "thabari",
       "katsir"
+     ]
+    },
+    {
+     "kata": [
+      12,
+      3
+     ],
+     "penjelasan": "Wa ja'alna bainahuma zar'a berarti Kami jadikan ladang di antara keduanya.",
+     "rujukan": [
+      "thabari",
+      "katsir",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Yang penting dari kisah ini adalah pelajarannya, bukan nama dan tempatnya.",
+   "tadabbur": "Kebun seindah apa pun adalah pemberian. Kata Kami jadikan menunjuk kepada Pemberinya.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: satu orang mensyukuri nikmat, satu mengingkarinya; mencari nama, waktu, atau tempat mereka tidak berfaedah."
+     "isi": "Setelah perintah bersabar bersama orang beriman, datang perumpamaan dua orang. Ibnu Katsir menghubungkannya dengan orang sombong yang enggan duduk bersama kaum lemah dan berbangga dengan harta serta keturunan.\n\nKebun itu lengkap: anggur di tengah, kurma mengelilingi, ladang di antaranya. As-Sa'di menjelaskan susunan ini indah sekaligus membuat buahnya matang sempurna.\n\nYang dipentingkan adalah pelajarannya. As-Sa'di menegaskan bahwa mencari identitas dua orang itu tidak menambah faedah."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah pemberi rezeki. Kesuburan, susunan, dan hasil kebun terjadi karena Dia yang menjadikannya."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Nikmat adalah ujian. Yang diuji bukan banyaknya, melainkan apakah hati ingat kepada pemberinya."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya menganggap yang saya miliki murni hasil usaha sendiri?"
     },
     {
      "judul": "Amal",
-     "isi": "Sebut tiga nikmat yang Anda miliki beserta Pemberinya."
+     "isi": "• Ucapkan alhamdulillah saat melihat satu hasil kerja."
     }
    ]
   },
@@ -96,7 +167,7 @@
    "per_kata": [
     [
      1,
-     "masing-masing"
+     "masing-masing dari"
     ],
     [
      1,
@@ -128,57 +199,93 @@
     ],
     [
      1,
-     "dan Kami alirkan"
+     "dan Kami pancarkan"
     ],
     [
      1,
-     "di celah-celah keduanya"
+     "di celah keduanya"
     ],
     [
      1,
      "sungai"
     ]
    ],
-   "cue_arab": [1, 2],
-   "cue_makna": "Kebun tanpa kekurangan",
+   "cue_arab": [
+    1,
+    2
+   ],
+   "cue_makna": "Kedua kebun berbuah",
    "mufradat": [
     {
      "kata": [
-      4,
-      1
+      1,
+      2
      ],
-     "penjelasan": "Hasil buahnya.",
+     "penjelasan": "Kiltal-jannataini berarti masing-masing dari dua kebun itu.",
      "rujukan": [
-      "muyassar",
-      "katsir"
+      "thabari",
+      "muyassar"
      ]
     },
     {
      "kata": [
-      6,
-      1
+      3,
+      2
      ],
-     "penjelasan": "Di sini bermakna berkurang.",
+     "penjelasan": "Atat ukulaha berarti menghasilkan buahnya. Al-Baghawi: secara sempurna.",
+     "rujukan": [
+      "baghawi",
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      4
+     ],
+     "penjelasan": "Wa lam tazhlim minhu syai'a berarti tidak berkurang darinya sedikit pun.",
+     "rujukan": [
+      "gharib",
+      "muyassar",
+      "baghawi",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      3
+     ],
+     "penjelasan": "Wa fajjarna khilalahuma nahara berarti Kami pancarkan sungai di celah keduanya, sehingga pengairannya mudah.",
      "rujukan": [
       "muyassar",
-      "saddi",
+      "baghawi",
       "katsir"
      ]
     }
    ],
-   "tadabbur": "Kelancaran nikmat adalah ujian, bukan bukti keridhaan.",
+   "tadabbur": "Tidak ada yang kurang dari kebunnya. Yang kurang ada pada hati pemiliknya.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Puncak kesempurnaan dunia: buah lengkap dan air berlimpah."
+     "isi": "Kedua kebun memberi hasil penuh tanpa berkurang, dan sungai mengalir di tengahnya. As-Sa'di menyebutnya puncak perhiasan dunia dalam hal pertanian.\n\nJustru dalam keadaan tanpa gangguan itu pemiliknya tertipu, membanggakan diri, dan melupakan akhirat, sebagaimana diterangkan As-Sa'di."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah mencukupkan sebab-sebab hasil, termasuk air yang mengalir."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Kelancaran yang panjang mudah membuat hati merasa aman dan lupa."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Saat semua lancar, apakah saya semakin bersyukur?"
+     "isi": "• Apakah saat semua lancar doa saya berkurang?"
     },
     {
      "judul": "Amal",
-     "isi": "Keluarkan sedekah dari rezeki yang lancar."
+     "isi": "• Perbanyak zikir justru ketika urusan sedang lancar."
     }
    ]
   },
@@ -187,7 +294,7 @@
    "per_kata": [
     [
      1,
-     "dan adalah"
+     "dan ada"
     ],
     [
      1,
@@ -199,15 +306,15 @@
     ],
     [
      1,
-     "maka ia berkata"
+     "maka dia berkata"
     ],
     [
      1,
-     "kepada temannya"
+     "kepada kawannya"
     ],
     [
      1,
-     "sedang ia"
+     "sedang dia"
     ],
     [
      1,
@@ -223,11 +330,11 @@
     ],
     [
      1,
-     "darimu"
+     "daripadamu"
     ],
     [
      1,
-     "hartanya"
+     "harta"
     ],
     [
      1,
@@ -235,60 +342,107 @@
     ],
     [
      1,
-     "pengikutnya"
+     "pengikut"
     ]
    ],
-   "cue_arab": [8, 3],
-   "cue_makna": "Bangga harta dan pengikut",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Dia punya kekayaan",
    "mufradat": [
     {
      "kata": [
-      3,
-      1
+      1,
+      3
      ],
-     "penjelasan": "Ada yang menafsirkan harta, ada yang menafsirkan buah-buahan; Ibnu Katsir menilai makna buah lebih tampak di sini.",
+     "penjelasan": "Wa kana lahu tsamar berarti ia memiliki buah atau harta. Ibnu Katsir: ada yang memaknai harta, dan makna buah lebih tampak di sini.",
      "rujukan": [
-      "muyassar",
-      "katsir"
+      "katsir",
+      "baghawi",
+      "saddi"
      ]
     },
     {
      "kata": [
-      13,
-      1
+      4,
+      2
      ],
-     "penjelasan": "Orang-orang yang membela: pelayan, kerabat, anak.",
+     "penjelasan": "Fa qala lishahibihi berarti lalu ia berkata kepada kawannya.",
      "rujukan": [
-      "muyassar",
       "saddi",
-      "katsir"
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      2
+     ],
+     "penjelasan": "Wa huwa yuhawiruhu berarti ketika bercakap-cakap dengannya.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      4
+     ],
+     "penjelasan": "Ana aktsaru minka mala berarti hartaku lebih banyak daripada hartamu.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      12,
+      2
+     ],
+     "penjelasan": "Wa a'azzu nafara berarti pengikutku lebih kuat: pelayan, kerabat, dan pendukung.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Membandingkan diri untuk merendahkan orang lain adalah tanda tertipu.",
+   "tadabbur": "Kalimat dimulai dengan aku lebih. Di situlah awal jatuhnya.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: berbangga dengan perkara luar yang bukan keutamaan diri adalah kebodohan."
+     "isi": "Dengan hartanya ia membandingkan diri: lebih banyak harta dan lebih kuat pengikut. Al-Muyassar menggambarkan bahwa ia berkata dengan penuh keterpedayaan.\n\nAs-Sa'di menilai ini kebodohan. Yang dibanggakan berada di luar dirinya, bukan keutamaan jiwa atau sifat baik, seperti anak kecil membanggakan angan-angan."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah yang memberi harta dan pendukung, sehingga keduanya bukan ukuran kemuliaan di sisi-Nya."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Ujub tumbuh ketika nikmat dilupakan asalnya."
+     "isi": "Sombong tumbuh dari membandingkan diri. Rendah hati tumbuh dari sadar bahwa semua titipan."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Pernahkah saya menyebut kelebihan untuk merendahkan orang?"
     },
     {
      "judul": "Amal",
-     "isi": "Tahan diri dari memamerkan sesuatu hari ini."
+     "isi": "• Hindari satu ucapan pamer hari ini, termasuk di media sosial."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: dua lelaki, dua kebun anggur berpagar kurma, hasil sempurna, lalu kesombongan.",
+  "ringkasan": "Allah memberi perumpamaan dua orang. Seorang diberi dua kebun anggur berpagar kurma, berladang, dan berair. Ia lalu membanggakan hartanya di hadapan kawannya yang beriman.",
   "muhasabah": [
-   "Nikmat apa yang paling mudah membuat saya bangga?"
+   "Nikmat mana yang membuat saya merasa lebih tinggi?",
+   "Apakah saya bersyukur atau berbangga?"
   ],
   "amal": [
-   "Ucapkan hamdalah setiap kali memuji diri dalam hati."
+   "Sebut tiga nikmat hari ini dan ucapkan syukur.",
+   "Tahan diri dari membandingkan harta dengan orang lain.",
+   "Hafalkan ayat 32–34 dan sambungkan dengan ayat 30–31."
   ]
  }
 }

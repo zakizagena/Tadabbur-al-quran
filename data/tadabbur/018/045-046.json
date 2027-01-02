@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 45,
  "sampai": 46,
- "inti_tema": "Dunia seperti tanaman yang cepat mengering; amal saleh yang kekal lebih baik.",
+ "inti_tema": "Dunia cepat layu; amal saleh yang kekal lebih baik balasan dan harapannya.",
  "ayat": [
   {
    "no": 45,
@@ -13,7 +13,7 @@
     ],
     [
      1,
-     "untuk mereka"
+     "bagi mereka"
     ],
     [
      1,
@@ -33,7 +33,7 @@
     ],
     [
      1,
-     "Kami menurunkannya"
+     "Kami turunkan ia"
     ],
     [
      1,
@@ -45,7 +45,7 @@
     ],
     [
      1,
-     "maka bercampur"
+     "lalu bercampur"
     ],
     [
      1,
@@ -61,7 +61,7 @@
     ],
     [
      1,
-     "lalu menjadi"
+     "kemudian menjadi"
     ],
     [
      1,
@@ -69,11 +69,11 @@
     ],
     [
      1,
-     "diterbangkannya"
+     "menerbangkannya"
     ],
     [
      1,
-     "oleh angin"
+     "angin"
     ],
     [
      1,
@@ -97,49 +97,122 @@
     ],
     [
      1,
-     "Mahakuasa"
+     "Maha Kuasa"
     ]
    ],
-   "cue_arab": [1, 3],
-   "cue_makna": "Dunia seperti tanaman",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Dunia ibarat air hujan",
    "mufradat": [
     {
      "kata": [
-      15,
-      1
+      1,
+      3
      ],
-     "penjelasan": "Kering dan patah-patah.",
+     "penjelasan": "Wadhrib lahum matsala berarti buatkanlah bagi mereka perumpamaan.",
      "rujukan": [
-      "muyassar",
-      "saddi",
-      "katsir"
+      "thabari",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      2
+     ],
+     "penjelasan": "Al-hayatid-dunya berarti kehidupan dunia.",
+     "rujukan": [
+      "katsir",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      4
+     ],
+     "penjelasan": "Kama'in anzalnahu minas-sama' berarti seperti air hujan yang Kami turunkan dari langit.",
+     "rujukan": [
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      10,
+      4
+     ],
+     "penjelasan": "Fakhtalatha bihi nabatul-ardh berarti tumbuhan bumi bercampur dengan air itu lalu tumbuh beraneka.",
+     "rujukan": [
+      "baghawi",
+      "thabari",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      14,
+      2
+     ],
+     "penjelasan": "Fa ashbaha hasyima berarti lalu menjadi kering dan remuk.",
+     "rujukan": [
+      "baghawi",
+      "thabari"
      ]
     },
     {
      "kata": [
       16,
-      1
+      2
      ],
-     "penjelasan": "Diceraiberaikan angin ke segala arah.",
+     "penjelasan": "Tadzruhur-riyah berarti diterbangkan dan dicerai-beraikan angin.",
+     "rujukan": [
+      "baghawi",
+      "gharib",
+      "thabari",
+      "katsir"
+     ]
+    },
+    {
+     "kata": [
+      18,
+      6
+     ],
+     "penjelasan": "Wa kanallahu 'ala kulli syai'in muqtadira berarti Allah Maha Kuasa atas segala sesuatu.",
      "rujukan": [
       "muyassar",
-      "katsir"
+      "katsir",
+      "baghawi"
      ]
     }
    ],
-   "tadabbur": "Keindahan dunia nyata, tetapi singkat.",
+   "tadabbur": "Hijau, lalu kering, lalu terbang. Begitulah dunia.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Air turun, tanaman subur, lalu kering dan diterbangkan angin."
+     "isi": "Perumpamaan dua kebun kini diluaskan menjadi perumpamaan seluruh dunia: hujan turun, tanaman subur, lalu kering dan diterbangkan angin.\n\nAs-Sa'di menggambarkan manusia yang kagum pada masa muda, harta, dan kesenangannya, menyangka akan terus begitu, lalu kematian atau kehancuran harta datang dan ia tinggal bersama amalnya.\n\nBeliau mengajak membayangkan diri sudah wafat lalu memilih: tertipu perhiasan, atau beramal untuk negeri yang kekal. Di situlah tampak untung dan rugi."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah Maha Kuasa menumbuhkan dan menghancurkan."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "As-Sa'di menganjurkan bertanya pada diri: bila kematian datang, keadaan mana yang ingin saya pilih?"
+     "isi": "Zuhud lahir dari memandang dunia sampai ujungnya, bukan hanya saat mekarnya."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Ayat 7–8 menyebut perhiasan bumi sebagai ujian yang akan menjadi tandus. Ayat ini menggambarkan prosesnya."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apa yang saya kejar yang akan segera layu?"
     },
     {
      "judul": "Amal",
-     "isi": "Kurangi satu kesibukan dunia yang tidak perlu."
+     "isi": "• Saat melihat tanaman atau daun kering, ingat akhir dunia."
     }
    ]
   },
@@ -168,7 +241,7 @@
     ],
     [
      1,
-     "dan amalan yang kekal"
+     "sedang amal yang kekal"
     ],
     [
      1,
@@ -184,7 +257,7 @@
     ],
     [
      1,
-     "Rabbmu"
+     "Tuhanmu"
     ],
     [
      1,
@@ -199,46 +272,108 @@
      "harapannya"
     ]
    ],
-   "cue_arab": [1, 2],
-   "cue_makna": "Amal yang kekal",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Harta, anak, perhiasan",
    "mufradat": [
+    {
+     "kata": [
+      1,
+      2
+     ],
+     "penjelasan": "Al-malu wal-banun berarti harta dan anak-anak.",
+     "rujukan": [
+      "muyassar",
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      3
+     ],
+     "penjelasan": "Zinatul-hayatid-dunya berarti perhiasan kehidupan dunia, bukan bekal akhirat dengan sendirinya.",
+     "rujukan": [
+      "thabari",
+      "saddi"
+     ]
+    },
     {
      "kata": [
       6,
       2
      ],
-     "penjelasan": "Tafsiran salaf beragam: shalat lima waktu; zikir subhanallah, alhamdulillah, la ilaha illallah, Allahu akbar (sebagian menambah la haula wa la quwwata illa billah); atau seluruh amal saleh, pilihan Ibnu Jarir. As-Sa'di dan Muyassar juga menyebut ketaatan dan zikir.",
+     "penjelasan": "Wal-baqiyatush-shalihat berarti amal saleh yang kekal. As-Sa'di: semua ketaatan wajib dan sunah; Al-Muyassar menonjolkan tasbih, tahmid, takbir, dan tahlil.",
      "rujukan": [
-      "muyassar",
       "saddi",
-      "katsir"
+      "muyassar",
+      "gharib",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      4
+     ],
+     "penjelasan": "Khairun 'inda rabbika tsawaba berarti lebih baik pahalanya di sisi Tuhanmu.",
+     "rujukan": [
+      "saddi",
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      12,
+      2
+     ],
+     "penjelasan": "Wa khairun amala berarti dan lebih baik untuk diharapkan.",
+     "rujukan": [
+      "gharib",
+      "thabari",
+      "saddi"
      ]
     }
    ],
-   "tadabbur": "Harta dan anak menjadi bekal bila dipakai untuk taat.",
+   "tadabbur": "Yang ikut sampai ke sisi Allah hanya amal.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Ibnu Katsir menyebut hadis shahih bahwa dunia itu manis dan hijau."
+     "isi": "Harta dan anak diakui sebagai perhiasan, tetapi perhiasan dunia. As-Sa'di menjelaskan bahwa keduanya dinikmati sebentar lalu hilang.\n\nAmal saleh yang kekal lebih baik. As-Sa'di memasukkan di dalamnya shalat, zakat, sedekah, haji, zikir, tilawah, menuntut ilmu, amar makruf nahi mungkar, silaturahim, berbakti kepada orang tua, dan berbuat baik kepada makhluk.\n\nPahalanya terus bertambah dan dapat diharapkan saat dibutuhkan. Inilah yang layak diperlombakan."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah menyimpan dan membalas amal, sehingga tidak ada ketaatan yang hilang."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Berharap pada amal yang diterima Allah lebih menenangkan daripada berharap pada harta."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Apa yang saya kumpulkan dan tetap bersama saya setelah mati?"
+     "isi": "• Apakah harta dan anak membantu saya taat atau melalaikan?"
     },
     {
      "judul": "Amal",
-     "isi": "Perbanyak subhanallah, alhamdulillah, la ilaha illallah, dan Allahu akbar."
+     "isi": "• Baca zikir selepas shalat dengan sadar.\n• Ajarkan satu kebaikan kepada anak atau adik."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: perumpamaan air dan tanaman, lalu perbandingan perhiasan dunia dengan amal yang kekal.",
+  "ringkasan": "Kehidupan dunia seperti tanaman yang subur oleh hujan lalu kering diterbangkan angin. Harta dan anak adalah perhiasan dunia; amal saleh yang kekal lebih baik di sisi Allah.",
   "muhasabah": [
-   "Berapa bagian hari saya untuk amal yang kekal?"
+   "Mana yang lebih banyak menyita waktu saya, perhiasan atau amal yang kekal?",
+   "Apa harapan terbesar saya?"
   ],
   "amal": [
-   "Tetapkan wirid harian yang ringan dan jaga."
+   "Rutinkan tasbih, tahmid, tahlil, dan takbir.",
+   "Kerjakan satu amal yang manfaatnya terus berjalan.",
+   "Hafalkan ayat 45–46 dan sambungkan dengan ayat 42–44."
   ]
  }
 }

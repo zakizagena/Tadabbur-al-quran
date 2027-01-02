@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 37,
  "sampai": 38,
- "inti_tema": "Sahabat yang beriman menasihati dengan mengingatkan asal penciptaan dan menegaskan tauhid.",
+ "inti_tema": "Kawan yang beriman mengingatkan asal penciptaan dan menegaskan tauhid.",
  "ayat": [
   {
    "no": 37,
@@ -17,11 +17,11 @@
     ],
     [
      1,
-     "temannya"
+     "kawannya"
     ],
     [
      1,
-     "sedang ia"
+     "sedang dia"
     ],
     [
      1,
@@ -33,7 +33,7 @@
     ],
     [
      1,
-     "kepada (Rabb) yang"
+     "kepada Dzat yang"
     ],
     [
      1,
@@ -69,50 +69,109 @@
     ],
     [
      1,
-     "menjadi seorang lelaki"
+     "sebagai laki-laki"
     ]
    ],
    "cue_arab": [
-    6,
+    1,
     3
    ],
-   "cue_makna": "Ingat asal penciptaan",
+   "cue_makna": "Nasihat sang kawan",
    "mufradat": [
     {
      "kata": [
-      13,
-      1
+      1,
+      3
      ],
-     "penjelasan": "Setetes air mani dari kedua orang tua.",
+     "penjelasan": "Qala lahu shahibuhu berarti kawannya berkata kepadanya. As-Sa'di: sebagai penasihat.",
      "rujukan": [
+      "saddi",
+      "katsir",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      2
+     ],
+     "penjelasan": "Wa huwa yuhawiruhu berarti ketika bercakap-cakap dengannya.",
+     "rujukan": [
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      3
+     ],
+     "penjelasan": "Akafarta billadzi khalaqaka berarti apakah engkau kufur kepada yang menciptakanmu. Ibnu Katsir: pertanyaan pengingkaran atas besarnya perkara itu.",
+     "rujukan": [
+      "katsir",
       "muyassar"
      ]
     },
     {
      "kata": [
-      15,
-      1
+      9,
+      2
      ],
-     "penjelasan": "Menjadikanmu sempurna bentuk dan anggota tubuh.",
+     "penjelasan": "Min turab berarti dari tanah, yaitu asal manusia, Adam.",
      "rujukan": [
-      "muyassar",
+      "thabari",
+      "baghawi",
+      "katsir"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      3
+     ],
+     "penjelasan": "Tsumma min nuthfah berarti kemudian dari setetes mani.",
+     "rujukan": [
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      14,
+      3
+     ],
+     "penjelasan": "Tsumma sawwaka rajula berarti lalu menyempurnakanmu menjadi laki-laki yang tegak sempurna.",
+     "rujukan": [
+      "baghawi",
+      "thabari",
       "saddi"
      ]
     }
    ],
-   "tadabbur": "Mengingat asal diri meruntuhkan kesombongan.",
+   "tadabbur": "Orang yang ingat asalnya sulit menyombongkan diri.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Yang mampu memulai penciptaan mampu mengulanginya."
+     "isi": "Kawannya tidak membalas dengan membanggakan diri, tetapi mengingatkan asal penciptaan: tanah, mani, lalu tubuh yang sempurna.\n\nAs-Sa'di menjelaskan bahwa Allah yang mengadakannya, memberinya bekal, dan memindahkannya dari satu tahap ke tahap lain. Dunianya tidak diperoleh dengan daya dan kekuatannya sendiri.\n\nAl-Muyassar menarik dalil: yang mampu memulai penciptaan mampu mengulanginya. Jawaban ini sekaligus membantah keraguan pada ayat 36."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah pencipta, pemberi nikmat, dan Maha Kuasa membangkitkan."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Mengingat ketiadaan diri sebelum diciptakan melunakkan kesombongan."
+    },
+    {
+     "judul": "Ibrah",
+     "isi": "• Tegurlah kesombongan dengan mengingatkan nikmat, bukan dengan adu kelebihan."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Apa yang saya miliki yang benar-benar berasal dari diri saya?"
+     "isi": "• Kapan terakhir saya merenungkan penciptaan diri sendiri?"
     },
     {
      "judul": "Amal",
-     "isi": "Nasihati teman dengan lembut dan berdasar."
+     "isi": "• Baca doa syukur atas kesehatan anggota badan."
     }
    ]
   },
@@ -125,7 +184,7 @@
     ],
     [
      1,
-     "Dia-lah"
+     "Dia"
     ],
     [
      1,
@@ -133,7 +192,7 @@
     ],
     [
      1,
-     "Rabbku"
+     "Tuhanku"
     ],
     [
      1,
@@ -141,11 +200,11 @@
     ],
     [
      1,
-     "aku persekutukan"
+     "aku mempersekutukan"
     ],
     [
      1,
-     "dengan Rabbku"
+     "dengan Tuhanku"
     ],
     [
      1,
@@ -153,43 +212,92 @@
     ]
    ],
    "cue_arab": [
-    2,
+    1,
     3
    ],
-   "cue_makna": "Dia Rabbku",
+   "cue_makna": "Dialah Allah, Tuhanku",
    "mufradat": [
     {
      "kata": [
-      6,
+      1,
       1
      ],
-     "penjelasan": "Aku mempersekutukan; dinafikan dalam ibadah.",
+     "penjelasan": "Lakinna berarti tetapi aku. Al-Baghawi: asalnya lakin ana, hamzahnya dibuang lalu kedua nun digabung.",
+     "rujukan": [
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      2,
+      3
+     ],
+     "penjelasan": "Huwallahu rabbi berarti Dialah Allah, Tuhanku.",
      "rujukan": [
       "muyassar",
-      "saddi"
+      "saddi",
+      "katsir"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      2
+     ],
+     "penjelasan": "Wa la usyriku berarti dan aku tidak mempersekutukan.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      2
+     ],
+     "penjelasan": "Birabbi ahada berarti seorang pun dengan Tuhanku.",
+     "rujukan": [
+      "saddi",
+      "katsir"
      ]
     }
    ],
-   "tadabbur": "Saat diuji syubhat, nyatakan tauhid dengan tenang.",
+   "tadabbur": "Di hadapan orang yang bangga harta, ia bangga dengan tauhid.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: ia menyatakan agamanya dengan syukur, dan nikmat iman lebih hakiki daripada harta."
+     "isi": "Kawannya menyatakan sikap: Allah Tuhannya dan tiada sekutu bagi-Nya. As-Sa'di menyebut ini sebagai syukur dan pernyataan agama ketika berhadapan dengan perdebatan dan syubhat.\n\nAs-Sa'di juga menjelaskan bahwa nikmat iman dan Islam, walau disertai harta sedikit, adalah nikmat yang sebenarnya. Selainnya bisa hilang."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah satu-satunya Rabb dan satu-satunya yang berhak diibadahi."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Iman memberi kemuliaan yang tidak bergantung pada kekayaan."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya merasa minder karena harta, padahal punya iman?"
     },
     {
      "judul": "Amal",
-     "isi": "Perbarui tauhid dengan membaca surah Al-Kafirun dan Al-Ikhlas."
+     "isi": "• Perbarui tauhid dengan zikir la ilaha illallah."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: teguran berupa pertanyaan tentang asal penciptaan, lalu ikrar tauhid.",
+  "ringkasan": "Kawannya menegur: apakah engkau kufur kepada Dzat yang menciptakanmu dari tanah lalu air mani? Adapun ia sendiri bersaksi Allah Tuhannya dan tidak menyekutukan-Nya.",
   "muhasabah": [
-   "Apakah saya berani menyatakan keyakinan dengan santun?"
+   "Apakah saya ingat asal diri saya?",
+   "Apakah saya berani menyatakan iman dengan santun?"
   ],
   "amal": [
-   "Syukuri nikmat iman dalam sujud."
+   "Renungkan asal penciptaan lalu ucapkan syukur.",
+   "Nasihati satu teman dengan lembut.",
+   "Hafalkan ayat 37–38 dan sambungkan dengan ayat 35–36."
   ]
  }
 }
