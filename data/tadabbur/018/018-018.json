@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 18,
  "sampai": 18,
- "inti_tema": "Selama tidur, para pemuda dijaga dengan dibolak-balikkan badannya dan diliputi wibawa sehingga tidak didekati.",
+ "inti_tema": "Selama tertidur, para pemuda dijaga Allah ﷻ: tubuh mereka dibolak-balikkan, anjing mereka di pintu, dan rasa takut menghalangi orang mendekat.",
  "ayat": [
   {
    "no": 18,
@@ -25,7 +25,7 @@
     ],
     [
      1,
-     "dan Kami bolak-balikkan mereka"
+     "dan Kami membolak-balikkan mereka"
     ],
     [
      1,
@@ -45,7 +45,7 @@
     ],
     [
      1,
-     "sedang anjing mereka"
+     "dan anjing mereka"
     ],
     [
      1,
@@ -61,11 +61,11 @@
     ],
     [
      1,
-     "sekiranya"
+     "seandainya"
     ],
     [
      1,
-     "engkau menyaksikan"
+     "engkau melihat"
     ],
     [
      1,
@@ -85,7 +85,7 @@
     ],
     [
      1,
-     "dan tentu engkau dipenuhi"
+     "dan pasti engkau dipenuhi"
     ],
     [
      1,
@@ -96,17 +96,94 @@
      "rasa takut"
     ]
    ],
-   "cue_arab": [1, 2],
-   "cue_makna": "Disangka terjaga, padahal tidur",
+   "cue_arab": [
+    1,
+    4
+   ],
+   "cue_makna": "Tampak terjaga, padahal tidur",
    "mufradat": [
     {
      "kata": [
-      4,
+      1,
       1
      ],
-     "penjelasan": "Dalam keadaan tidur.",
+     "penjelasan": "Wa tahsabuhum berarti dan engkau mengira mereka. Al-Muyassar menjelaskan sapaan ini kepada orang yang melihat mereka.",
      "rujukan": [
-      "muyassar"
+      "muyassar",
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      2,
+      1
+     ],
+     "penjelasan": "Ayqazhan berarti orang-orang yang terjaga. As-Sa'di dan Al-Baghawi: mata mereka terbuka, sehingga disangka bangun.",
+     "rujukan": [
+      "saddi",
+      "baghawi",
+      "katsir",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      2
+     ],
+     "penjelasan": "Wa hum ruqud berarti padahal mereka tidur. Ruqud adalah bentuk jamak dari raqid, orang yang tidur.",
+     "rujukan": [
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      1
+     ],
+     "penjelasan": "Wa nuqallibuhum berarti dan Kami membolak-balikkan mereka. Allah menisbahkan perbuatan itu kepada diri-Nya sebagai penjagaan atas tubuh mereka.",
+     "rujukan": [
+      "muyassar",
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      4
+     ],
+     "penjelasan": "Dzatal-yamini wa dzatasy-syimal berarti ke sisi kanan dan ke sisi kiri, sesekali ke rusuk kanan dan sesekali ke rusuk kiri.",
+     "rujukan": [
+      "muyassar",
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      10,
+      1
+     ],
+     "penjelasan": "Wa kalbuhum berarti dan anjing mereka. Menurut Al-Baghawi, kebanyakan ahli tafsir memaknainya anjing sebagaimana dikenal.",
+     "rujukan": [
+      "baghawi",
+      "katsir",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      2
+     ],
+     "penjelasan": "Basithun dzira'aihi berarti membentangkan kedua kaki depannya. Al-Muyassar: seakan-akan menjaga mereka.",
+     "rujukan": [
+      "muyassar",
+      "katsir",
+      "thabari"
      ]
     },
     {
@@ -114,41 +191,112 @@
       13,
       1
      ],
-     "penjelasan": "Halaman atau pintu gua.",
+     "penjelasan": "Bil-washid: di halaman gua di dekat pintu, atau di ambang pintunya. Ath-Thabari menguatkan makna pintu atau halaman pintu.",
      "rujukan": [
+      "thabari",
+      "katsir",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      14,
+      3
+     ],
+     "penjelasan": "Lawiththala'ta 'alaihim berarti seandainya engkau menyaksikan mereka. Lau menyatakan pengandaian.",
+     "rujukan": [
+      "muyassar",
+      "thabari",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      17,
+      2
+     ],
+     "penjelasan": "Lawallaita minhum berarti tentu engkau berpaling dari mereka, membelakangi dan menjauh.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      19,
+      1
+     ],
+     "penjelasan": "Firaran berarti dengan melarikan diri.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      20,
+      1
+     ],
+     "penjelasan": "Wa lamuli'ta berarti dan pasti engkau dipenuhi. Rasa takut itu memenuhi diri, bukan sekadar singgah. Ada bacaan dengan lam bertasydid yang maknanya berdekatan.",
+     "rujukan": [
+      "thabari",
+      "baghawi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      21,
+      2
+     ],
+     "penjelasan": "Minhum ru'ban berarti rasa takut terhadap mereka. Ibnu Katsir: Allah menyelubungi mereka dengan wibawa agar tidak ada yang mendekat.",
+     "rujukan": [
+      "katsir",
       "saddi",
-      "katsir"
+      "baghawi",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Allah ﷻ mampu menjaga tanpa sebab, tetapi Dia menjalankan penjagaan itu lewat sebab.",
+   "tadabbur": "Orang yang tidur tidak mampu menjaga dirinya, tetapi para pemuda itu dijaga dari segala sisi. Allah ﷻ menjaga tubuh mereka dari kerusakan dan dari gangguan manusia.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: pembolak-balikan menjaga badan dari dimakan tanah, dan Allah mengaitkan sebab dengan akibat sesuai hikmah-Nya."
+     "isi": "Ayat 17 menggambarkan penjagaan dari matahari. Ayat ini melanjutkannya dengan keadaan mereka selama tidur. Orang yang melihat akan menyangka mereka terjaga. Ibnu Katsir menukil penjelasan sebagian ulama bahwa mata mereka tidak terpejam agar tidak cepat rusak.\n\nTubuh mereka dibolak-balikkan ke kanan dan kiri. Ibnu 'Abbas menerangkan bahwa tanpa itu tanah akan memakan mereka. As-Sa'di menambahkan pelajaran penting: Allah mampu menjaga mereka tanpa dibalik, tetapi dengan hikmah-Nya Dia menjalankan sunnah-Nya dan mengaitkan akibat dengan sebab.\n\nAnjing mereka berbaring di dekat pintu seakan menjaga. Ibnu Katsir menyebut kebaikan pertemanan dengan orang saleh: anjing itu ikut tertidur bersama mereka dan namanya ikut disebut.\n\nDari manusia mereka dijaga dengan rasa takut yang menimpa siapa pun yang memandang. As-Sa'di menjelaskan bahwa karena itulah mereka tidak ditemukan dalam waktu selama itu, padahal tempat mereka sangat dekat dengan kota."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah Maha Menjaga. Dia memelihara hamba yang tidak sadar sama sekali, baik melalui sebab yang berjalan menurut sunnah-Nya maupun melalui wibawa yang Dia tanamkan."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Ibnu Katsir: berkah berteman dengan orang baik sampai mengenai anjing mereka, hingga ia ikut disebut."
+     "isi": "Orang yang menyadari bahwa ia dijaga bahkan saat tidur akan merasa tenang dan bersyukur. Ia juga tidak malu mengambil sebab, karena sebab pun berada dalam pengaturan Allah."
+    },
+    {
+     "judul": "Ibrah",
+     "isi": "• Ibnu Katsir mengingatkan bahwa berbagai pendapat tentang warna anjing itu tidak berdalil dan tidak dibutuhkan.\n• Tawakal tidak meniadakan sebab.\n• Memilih teman yang saleh membawa kebaikan."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Siapa teman yang paling memengaruhi agama saya?"
+     "isi": "• Siapa teman yang paling sering saya ikuti, dan ke mana ia membawa saya?\n• Apakah saya meninggalkan sebab dengan alasan tawakal?\n• Apakah saya sibuk dengan rincian yang tidak berdalil?"
     },
     {
      "judul": "Amal",
-     "isi": "Hubungi satu teman saleh dan jadwalkan belajar bersama."
+     "isi": "• Baca dzikir sebelum tidur dan serahkan penjagaan diri kepada Allah.\n• Rawat kesehatan sebagai sebab yang disyukuri.\n• Luangkan waktu bersama satu teman yang mengingatkan kepada Allah."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: tampak terjaga padahal tidur, dibolak-balikkan, anjing di pintu, dan siapa pun yang melihat akan takut.",
+  "ringkasan": "Mereka tampak terjaga padahal tidur, tubuhnya dibolak-balikkan, anjing mereka berjaga di pintu, dan siapa pun yang melihat akan lari ketakutan.",
   "muhasabah": [
-   "Apakah saya mengambil sebab sambil tetap bertawakal?"
+   "Apakah saya menyadari penjagaan Allah saat saya tidak berdaya?",
+   "Apakah saya memadukan tawakal dengan usaha?"
   ],
   "amal": [
-   "Lakukan satu ikhtiar menjaga kesehatan dengan niat menguatkan ibadah."
+   "Dzikir sebelum tidur.",
+   "Pilih teman yang mendekatkan kepada kebaikan.",
+   "Hafalkan ayat 18 dan sambungkan dengan ayat 17."
   ]
  }
 }
