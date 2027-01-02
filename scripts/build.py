@@ -117,6 +117,41 @@ def bagi_part(tema, s, batas):
     tepi = [0] + batas + [jumlah_ayat(s)]
     return [[t for t in tema if a < t["sampai"] <= b] for a, b in zip(tepi, tepi[1:])]
 
+def baca_rujukan():
+    """Daftar rujukan dari K7: bagian A-E untuk halaman, dan nama kitab per kode skrip."""
+    bagian, nama = [], {}
+    for blok in re.split(r"(?m)^## ", (ROOT / "knowledge/K7-sumber-rujukan.md").read_text(encoding="utf-8"))[1:]:
+        judul, isi = blok.split("\n", 1)
+        if not re.match(r"[A-E]\. ", judul):
+            continue
+        item, ket = [], ""
+        for baris in (x.strip() for x in isi.splitlines()):
+            if baris.startswith("|"):
+                sel = [c.strip() for c in baris.strip("|").split("|")]
+                if sel[-1] == "Akses" or set(sel[0]) <= {"-"}:
+                    continue
+                kitab, akses = sel[-2], sel[-1]
+                kode = re.fullmatch(r"Skrip \((\w+)\)", akses)
+                if kode:
+                    nama[kode[1]] = kitab
+                status = "tersedia untuk dibaca" if kode else "dipakai bila teksnya dilampirkan" if akses == "Lampiran" else akses.lower()
+                item.append(dict(nama=kitab, status=status))
+            elif baris.startswith("- ") and judul.startswith("E."):
+                url = re.search(r"https?://[^\s,)]+", baris)
+                teks = baris[2:].split(". Judul tema")[0]
+                if url:
+                    teks = teks[: teks.find("http")].rstrip(": ") or url[0]
+                    if url[0].startswith("https://tanzil"):
+                        teks = baris[2:].replace(f" ({url[0]})", "")
+                item.append(dict(nama=teks.rstrip("."), url=url[0] if url else ""))
+            elif baris and judul.startswith("D."):
+                ket = baris.replace(", diambil dari `data/quran/kemenag.json`", "")
+            elif baris and not ket:
+                ket = baris
+        bagian.append(dict(judul=judul[3:], ket=ket, item=item))
+    cek(len(bagian) == 5 and bool(nama), "K7: bagian A-E tidak terbaca")
+    return bagian, nama
+
 def main():
     lines = peta_depag.MD.read_text(encoding="utf-8").splitlines()
     items, nama_k5, galat = peta_depag.parse(lines)
@@ -146,7 +181,14 @@ def main():
 
     tpl = (ROOT / "template/halaman.html").read_text(encoding="utf-8")
     body = []
+    acuan, kitab = baca_rujukan()
     for s, nama, tema, parts in surah:
+        kode = {r for t in tema for x in t["sub"] for u in x["unit"] if u.get("isi")
+                for a in u["isi"]["ayat"] for m in a["mufradat"] for r in m["rujukan"]}
+        asing = sorted(kode - set(kitab))
+        if asing:
+            print(f"GAGAL VALIDASI: surah {s}: kode rujukan tidak ada di K7: {', '.join(asing)}"); sys.exit(1)
+        rujukan = dict(dibaca=[v for k, v in kitab.items() if k in kode], acuan=acuan)
         folder = f"{s:03d}-{slug(nama)}"
         out = ROOT / "docs" / folder; out.mkdir(parents=True, exist_ok=True)
         for lama in out.glob("*.html"):
@@ -158,7 +200,7 @@ def main():
         for i, (file, part) in enumerate(zip(files, parts)):
             judul = f"{nama}" + (f" · Part {i+1}" if len(parts) > 1 else "")
             data = dict(s=s, nama=nama, jumlah=jumlah_ayat(s), tema=part, part=i, parts=daftar,
-                        nomor_tema=tema.index(part[0]) + 1)
+                        nomor_tema=tema.index(part[0]) + 1, rujukan=rujukan)
             js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
             page = tpl.replace("{{TITLE}}", html.escape(judul)).replace("/*DATA*/null", js)
             (out / file).write_text(page, encoding="utf-8")
