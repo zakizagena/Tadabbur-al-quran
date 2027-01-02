@@ -2,14 +2,14 @@
  "surah": 18,
  "dari": 15,
  "sampai": 16,
- "inti_tema": "Para pemuda menolak kesyirikan kaumnya yang tanpa dalil, lalu menjauh ke gua dengan yakin akan rahmat Allah ﷻ.",
+ "inti_tema": "Para pemuda menolak kesyirikan kaumnya yang tanpa bukti, lalu berlindung ke gua dengan harapan akan rahmat Allah ﷻ.",
  "ayat": [
   {
    "no": 15,
    "per_kata": [
     [
      1,
-     "mereka ini"
+     "mereka itu"
     ],
     [
      1,
@@ -25,7 +25,7 @@
     ],
     [
      1,
-     "selain Dia"
+     "selain-Nya"
     ],
     [
      1,
@@ -41,11 +41,11 @@
     ],
     [
      1,
-     "untuk itu"
+     "atasnya"
     ],
     [
      1,
-     "alasan"
+     "dengan alasan"
     ],
     [
      1,
@@ -81,21 +81,78 @@
     ]
    ],
    "cue_arab": [
-    1,
-    3
+    7,
+    5
    ],
-   "cue_makna": "Kaum tanpa dalil",
+   "cue_makna": "Mana bukti bagi sesembahan?",
    "mufradat": [
+    {
+     "kata": [
+      1,
+      2
+     ],
+     "penjelasan": "Ha'ula'i qaumuna berarti mereka itu kaum kami. Al-Baghawi: penduduk negeri mereka sendiri. Kedekatan sebagai satu kaum tidak membuat mereka membenarkan kesyirikan.",
+     "rujukan": [
+      "baghawi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      1
+     ],
+     "penjelasan": "Ittakhadzu berarti mereka telah menjadikan. Sesembahan itu mereka ambil sendiri, dan As-Sa'di menyebutnya perbuatan yang tidak dibangun di atas keyakinan yang benar.",
+     "rujukan": [
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      3
+     ],
+     "penjelasan": "Min dunihi alihah berarti sesembahan-sesembahan selain Dia. Al-Baghawi: berhala-berhala yang mereka sembah.",
+     "rujukan": [
+      "baghawi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      1
+     ],
+     "penjelasan": "Lawla di sini berarti mengapa tidak. Bentuknya desakan sekaligus bantahan: seharusnya mereka membawa bukti, padahal tidak mampu.",
+     "rujukan": [
+      "baghawi",
+      "thabari",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      2
+     ],
+     "penjelasan": "Ya'tuna 'alaihim berarti mendatangkan (bukti) atasnya. Ath-Thabari dan Al-Baghawi menjelaskan maksudnya atas penyembahan mereka kepada sesembahan itu.",
+     "rujukan": [
+      "thabari",
+      "baghawi"
+     ]
+    },
     {
      "kata": [
       10,
       2
      ],
-     "penjelasan": "Sulthan bayyin berarti hujah yang jelas. As-Sa'di dan Al-Baghawi menjelaskan para pemuda menuntut bukti atas peribadatan kaumnya, dan bukti itu tidak mungkin mereka datangkan.",
+     "penjelasan": "Sulthanin bayyin berarti hujah yang jelas. As-Sa'di: hujah dan burhan. Qatadah, dalam riwayat Ath-Thabari: alasan yang jelas.",
      "rujukan": [
       "saddi",
+      "thabari",
       "baghawi",
-      "thabari"
+      "katsir"
      ]
     },
     {
@@ -103,7 +160,7 @@
       12,
       2
      ],
-     "penjelasan": "Fa man azhlamu berarti siapakah yang lebih zalim. Bentuknya pertanyaan, maksudnya tidak ada yang lebih zalim; Al-Muyassar menerangkannya demikian.",
+     "penjelasan": "Faman azhlamu berarti maka siapakah yang lebih zalim. Maksudnya, tidak ada yang lebih zalim.",
      "rujukan": [
       "muyassar",
       "saddi"
@@ -111,41 +168,49 @@
     },
     {
      "kata": [
-      15,
-      1
+      14,
+      2
      ],
-     "penjelasan": "Iftara berarti mengada-adakan dusta. Ath-Thabari menjelaskannya sebagai mereka-reka kebohongan atas Allah dengan menjadikan sekutu bagi-Nya.",
+     "penjelasan": "Mimman iftara berarti daripada orang yang mengada-adakan. Ath-Thabari: mereka-reka dengan dugaan lalu menyekutukan Allah.",
      "rujukan": [
       "thabari",
       "muyassar"
      ]
+    },
+    {
+     "kata": [
+      16,
+      3
+     ],
+     "penjelasan": "'Alallahi kadziba berarti kebohongan terhadap Allah, yaitu menisbahkan sekutu kepada-Nya dalam ibadah.",
+     "rujukan": [
+      "muyassar",
+      "saddi",
+      "baghawi"
+     ]
     }
    ],
-   "tadabbur": "Banyaknya orang yang melakukan sesuatu bukan dalil. Ibadah harus berdiri di atas bukti yang jelas.",
+   "tadabbur": "Para pemuda menimbang keyakinan dengan bukti, bukan dengan jumlah pengikut atau kebiasaan kaum. Ibadah kepada selain Allah ﷻ tidak memiliki hujah apa pun.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di menjelaskan bahwa setelah menyebut nikmat iman, para pemuda itu menoleh kepada keadaan kaumnya dan membenci kesyirikan mereka. Keyakinan tanpa hujah itu adalah kedustaan atas nama Allah dan kezaliman paling besar."
+     "isi": "Setelah menyatakan tauhid pada ayat 14, para pemuda menoleh kepada keadaan kaumnya. Al-Muyassar menyebut ucapan ini disampaikan sebagian mereka kepada sebagian yang lain. As-Sa'di menjelaskan bahwa setelah mensyukuri iman yang Allah berikan, mereka membenci kesyirikan itu dan menerangkan bahwa pelakunya berada dalam kebodohan dan kesesatan.\n\nBantahan mereka meminta satu hal: bukti yang jelas. As-Sa'di menegaskan bahwa kaum itu tidak mungkin sanggup mendatangkannya. Yang ada hanyalah kedustaan atas nama Allah.\n\nAyat ini lalu menutup dengan pertanyaan tentang siapa yang lebih zalim daripada pembuat kedustaan terhadap Allah. Jawabannya: tidak ada. As-Sa'di menyebutnya sebagai kezaliman yang paling besar."
     },
     {
      "judul": "Ma'rifatullah",
-     "isi": "Hanya Allah yang berhak diibadahi, dan tidak ada sekutu bagi-Nya. Menetapkan hak itu kepada selain-Nya berarti berdusta atas-Nya."
+     "isi": "Allah tidak mempunyai sekutu. Ibadah adalah hak-Nya, dan menetapkan sesuatu sebagai sesembahan tanpa hujah berarti berdusta atas nama-Nya."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Iman membuat hati berani menilai kebiasaan lingkungan dengan timbangan dalil, sekalipun itu kebiasaan kaum sendiri."
+     "isi": "Hati yang yakin tidak goyah hanya karena berbeda dari lingkungannya. Ia juga takut berbicara tentang Allah tanpa ilmu."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Adakah keyakinan atau kebiasaan ibadah yang saya ikuti hanya karena keluarga atau lingkungan melakukannya? Pernahkah saya berbicara tentang agama tanpa dasar?"
+     "isi": "• Keyakinan atau kebiasaan mana yang saya ikuti hanya karena orang banyak melakukannya?\n• Apakah saya pernah berbicara tentang agama tanpa dasar?\n• Apakah saya mencari dalil sebelum meyakini sesuatu?"
     },
     {
      "judul": "Amal",
-     "isi": "Periksa dalil satu kebiasaan ibadah Anda kepada sumber yang tepercaya. Sebelum menyampaikan hal agama, pastikan dulu dasarnya."
-    },
-    {
-     "judul": "Kaitan Ayat",
-     "isi": "Ayat 14 memuat ikrar tauhid, ayat 15 menolak lawannya karena tanpa dalil."
+     "isi": "• Periksa dasar satu kebiasaan keagamaan yang Anda lakukan.\n• Jika belum tahu, katakan belum tahu dan tanyakan kepada ahli ilmu.\n• Sampaikan kebenaran dengan hujah yang terang dan cara yang santun."
     }
    ]
   },
@@ -158,7 +223,7 @@
     ],
     [
      1,
-     "kamu meninggalkan mereka"
+     "kalian telah meninggalkan mereka"
     ],
     [
      1,
@@ -186,7 +251,7 @@
     ],
     [
      1,
-     "gua itu"
+     "gua"
     ],
     [
      1,
@@ -198,7 +263,7 @@
     ],
     [
      1,
-     "Rabb kalian"
+     "Tuhan kalian"
     ],
     [
      1,
@@ -233,29 +298,121 @@
     7,
     3
    ],
-   "cue_makna": "Ke gua, rahmat menanti",
+   "cue_makna": "Berlindung ke gua, rahmat dibentangkan",
    "mufradat": [
     {
      "kata": [
-      2,
-      1
+      1,
+      2
      ],
-     "penjelasan": "I'tazaltumuhum berarti kalian menjauhi mereka. As-Sa'di dan Ibnu Katsir menjelaskan perpisahan dalam agama disusul perpisahan secara badan.",
+     "penjelasan": "Wa idzi'tazaltumuhum berarti dan ketika kalian telah meninggalkan mereka. As-Sa'di: berpisah dari kaum, dengan badan dan agama.",
      "rujukan": [
       "saddi",
-      "katsir"
+      "katsir",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      2
+     ],
+     "penjelasan": "Wa ma ya'budun berarti dan apa yang mereka sembah. Yang ditinggalkan bukan hanya orangnya, tetapi juga sesembahan mereka.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      2
+     ],
+     "penjelasan": "Illallah berarti kecuali Allah. Al-Baghawi: kaum itu menyembah Allah bersama berhala, maka yang tidak ditinggalkan hanyalah ibadah kepada Allah.",
+     "rujukan": [
+      "baghawi",
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      1
+     ],
+     "penjelasan": "Fa'wu berarti maka berlindunglah. As-Sa'di: bergabunglah ke sana dan bersembunyilah.",
+     "rujukan": [
+      "saddi",
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      2
+     ],
+     "penjelasan": "Ilal-kahfi berarti ke gua, yaitu gua di gunung, sebagai tempat beribadah kepada Allah semata dengan aman.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
      ]
     },
     {
      "kata": [
       10,
-      5
+      1
      ],
-     "penjelasan": "Yansyur lakum rabbukum min rahmatihi berarti Rabb kalian membentangkan rahmat-Nya. Al-Muyassar dan Ibnu Katsir menerangkan rahmat itu melindungi mereka.",
+     "penjelasan": "Yansyur berarti membentangkan atau melimpahkan. Al-Baghawi dan Ath-Thabari: melapangkan.",
      "rujukan": [
-      "muyassar",
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      2
+     ],
+     "penjelasan": "Lakum rabbukum berarti kepada kalian, Tuhan kalian. Harapan mereka digantungkan kepada Rabb yang mereka imani.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      13,
+      2
+     ],
+     "penjelasan": "Min rahmatihi berarti sebagian rahmat-Nya. Ibnu Katsir: rahmat yang menutupi mereka dari kaumnya; Al-Muyassar: di dunia dan akhirat.",
+     "rujukan": [
       "katsir",
-      "baghawi"
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      15,
+      2
+     ],
+     "penjelasan": "Wa yuhayyi' lakum berarti dan menyediakan atau memudahkan bagi kalian.",
+     "rujukan": [
+      "baghawi",
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      17,
+      2
+     ],
+     "penjelasan": "Min amrikum berarti dalam urusan kalian, yaitu keadaan sulit dan takut yang sedang mereka hadapi.",
+     "rujukan": [
+      "thabari",
+      "katsir"
      ]
     },
     {
@@ -263,50 +420,58 @@
       19,
       1
      ],
-     "penjelasan": "Mirfaq berarti sesuatu yang dimanfaatkan dan memudahkan. Al-Muyassar menjelaskannya sebagai kemudahan urusan berupa sebab-sebab penghidupan.",
+     "penjelasan": "Mirfaqa berarti sesuatu yang dimanfaatkan dan meringankan. Ada dua bacaan, mirfaqan dan marfiqan, dengan satu makna.",
      "rujukan": [
-      "muyassar",
+      "gharib",
       "baghawi",
-      "gharib"
+      "thabari",
+      "katsir"
      ]
     }
    ],
-   "tadabbur": "Siapa meninggalkan sesuatu demi menjaga agamanya, hendaknya berharap penuh kepada Allah ﷻ. Gua yang sempit menjadi tempat turunnya rahmat dan kemudahan.",
+   "tadabbur": "Gua yang sempit menjadi tempat luasnya rahmat. Para pemuda meninggalkan lingkungan syirik dengan keyakinan bahwa Allah ﷻ akan mencukupi urusan mereka.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di menjelaskan mereka menggabungkan tiga hal: berlepas dari daya dan kekuatan sendiri, berdoa memohon kebaikan urusan, dan yakin Allah akan melakukannya. Allah pun menjaga agama dan badan mereka."
-    },
-    {
-     "judul": "Ma'rifatullah",
-     "isi": "Allah Maha Pemberi rahmat dan kemudahan. Dia menyiapkan sebab yang tidak disangka bagi hamba yang berlindung kepada-Nya."
-    },
-    {
-     "judul": "Dimensi Hati",
-     "isi": "Tawakal tidak meninggalkan ikhtiar: mereka tetap bergerak ke gua, lalu menggantungkan hasilnya kepada Allah."
-    },
-    {
-     "judul": "Muhasabah",
-     "isi": "Apa yang berat saya tinggalkan padahal merusak agama saya? Ketika mengambil keputusan demi taat, apakah saya lebih banyak cemas daripada berharap kepada Allah?"
-    },
-    {
-     "judul": "Amal",
-     "isi": "Jauhi satu sumber maksiat hari ini, misalnya satu akun atau tempat. Setelah itu berdoalah memohon rahmat dan kemudahan urusan."
+     "isi": "Keteguhan di ayat 14 dan bantahan di ayat 15 berujung pada tindakan. Sebagian mereka berkata kepada sebagian yang lain agar berlindung ke gua. Catatan Kemenag menyebut perkataan itu timbul karena ilham dari Allah.\n\nIbnu Katsir menjelaskan bahwa setelah berpisah dari kaum dalam agama, mereka pun berpisah dengan badan. As-Sa'di menerangkan alasannya: mereka tidak mampu memerangi kaumnya dan tidak mungkin tetap tinggal di tengah mereka, maka mereka menempuh sebab keselamatan.\n\nPerpisahan itu disertai harapan: Allah akan membentangkan rahmat-Nya dan memudahkan urusan mereka. As-Sa'di menyoroti bahwa mereka menggabungkan tiga hal, yaitu berlepas diri dari daya sendiri, berdoa memohon kebaikan urusan, dan percaya bahwa Allah akan mengabulkannya.\n\nMenurut As-Sa'di, Allah benar-benar memenuhinya. Agama dan tubuh mereka dijaga, mereka dijadikan tanda kekuasaan-Nya, dan nama mereka dikenang dengan pujian."
     },
     {
      "judul": "Kaitan Ayat",
-     "isi": "Doa pada ayat 10 dijawab dalam keyakinan pada ayat ini. Ibnu Katsir menegaskan menyendiri disyariatkan ketika agama terancam fitnah, bukan di luar itu, karena akan meninggalkan shalat jamaah dan Jum'at."
+     "isi": "Rahmat dan kemudahan pada ayat ini sejalan dengan doa pada ayat 10. As-Sa'di menghubungkan keduanya: yang mereka minta, mereka yakini akan diberikan."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah mampu menjadikan tempat yang serba terbatas sebagai tempat penjagaan. Rahmat-Nya tidak bergantung pada luasnya tempat atau banyaknya sarana."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Meninggalkan sesuatu karena Allah terasa berat, tetapi hati ditenangkan oleh prasangka baik kepada-Nya. Harapan itu tumbuh bersama usaha."
+    },
+    {
+     "judul": "Ibrah",
+     "isi": "• Ibnu Katsir menyatakan mengasingkan diri disyariatkan ketika fitnah mengancam agama, dan tidak di luar keadaan itu karena akan meninggalkan jamaah dan Jumat.\n• Menjauhi kesyirikan berarti meninggalkan perbuatannya, bukan sekadar membencinya.\n• Ambil sebab yang mampu dilakukan, lalu serahkan hasilnya kepada Allah."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apa yang perlu saya tinggalkan karena merusak iman?\n• Apakah saya yakin Allah akan mengganti yang saya tinggalkan karena-Nya?\n• Apakah saya menjauh karena menjaga agama, atau sekadar menghindari orang?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Tinggalkan satu kebiasaan yang merusak iman hari ini.\n• Cari lingkungan yang membantu taat, dan tetap hadiri jamaah serta Jumat.\n• Baca doa pada ayat 10 ketika memulai langkah yang berat."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: menilai keyakinan kaumnya tanpa dalil, lalu memutuskan menjauh ke gua sambil berharap rahmat.",
+  "ringkasan": "Alurnya: kaum mereka menyembah selain Allah tanpa hujah yang jelas, maka para pemuda meninggalkan mereka dan berlindung ke gua sambil mengharap rahmat serta kemudahan dari Allah.",
   "muhasabah": [
-   "Apa yang perlu saya tinggalkan demi menjaga agama saya?"
+   "Apakah keyakinan saya berdiri di atas dalil?",
+   "Apa yang siap saya tinggalkan demi menjaga iman?"
   ],
   "amal": [
-   "Pilih lingkungan atau teman yang menguatkan iman pekan ini."
+   "Periksa dasar satu kebiasaan yang Anda ikuti.",
+   "Tinggalkan satu hal yang merusak iman.",
+   "Hafalkan ayat 15–16 dan sambungkan dengan ayat 13–14."
   ]
  }
 }
