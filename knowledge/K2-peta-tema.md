@@ -13,7 +13,7 @@
 - Subtema (atau tema tanpa subtema) sepanjang ≤5 baris tidak dipecah.
 - Lebih dari 5 baris dipecah menjadi bagian maksimal 5 baris (idealnya 3–5), selalu pada batas ayat.
 - Potong pada pergantian topik, khithab, adegan kisah, atau alur argumen, dengan memperhatikan waqaf tamm/kafi.
-- Tanda waqaf di Mushaf Al-Madinah (lihat K1): م (waqaf lazim), قلى (boleh, waqaf lebih utama), ج (boleh, sama kuat), صلى (boleh, washal lebih utama), ∴ (berhenti di salah satu dari dua tempat). Tamm/kafi adalah kategori ilmu waqaf, bukan tanda di mushaf.
+- Tanda waqaf di Mushaf Al-Madinah (lihat K7): م (waqaf lazim), قلى (boleh, waqaf lebih utama), ج (boleh, sama kuat), صلى (boleh, washal lebih utama), ∴ (berhenti di salah satu dari dua tempat). Tamm/kafi adalah kategori ilmu waqaf, bukan tanda di mushaf.
 - Keutuhan makna didahulukan daripada batas 5 baris. Jangan memotong ayat, atau kalimat yang masih terkait lafazh atau makna.
 - Bagian yang terpaksa lebih dari 5 baris diberi alasan di "Perlu dicek".
 - Berlaku untuk peta baru. Rentang yang sudah ada di peta tidak diubah.

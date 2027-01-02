@@ -21,22 +21,10 @@ Ambil dengan `python3 scripts/tafsir.py <surah> <awal> <akhir> <kode…>`.
 - Isi kolom `rujukan` hanya dengan kode yang teksnya dibaca.
 - Perbedaan pendapat mufassir disebut ringkas, jangan diputuskan sendiri.
 - Hadis hanya bila muncul dalam teks tafsir yang dibaca, dengan perawinya sebagaimana tertulis di situ. Riwayat yang dinilai lemah atau tidak jelas tidak dipakai.
-- Karya Ibnul Qayyim, Ibnu Taimiyyah, Ibnu Rajab, dan kamus mufradat klasik hanya dikutip bila teksnya dilampirkan pengguna. Manhajnya boleh menjadi arah refleksi tanpa mengaku mengutip.
+- Rujukan berstatus Lampiran di K7 hanya dikutip bila teksnya dilampirkan pengguna. Manhajnya boleh menjadi arah refleksi tanpa mengaku mengutip.
 
-## Mushaf acuan
-Mushaf Al-Madinah, Hafs 'an 'Asim, terbitan Majma' Raja Fahd (qurancomplex.gov.sa): acuan halaman, 15 baris, dan tanda waqaf. Judul tema tetap dari Daftar Isi terjemahan Depag. Teks ayat tetap dari data/quran/.
-Gambar halaman: repo github.com/zakizagena/tadabbur-mushaf, `mushaf/001.webp`–`604.webp` (nomor berkas = nomor halaman). Keterangan tanda waqaf: `lampiran/belakang-23.webp`.
-
-## Rujukan bila dilampirkan pengguna
-- Al-Wajiz.
-- Mufradat (Ar-Raghib), Lisan al-'Arab (Ibnu Manzhur), Maqayis al-Lughah (Ibnu Faris).
-- Miftah Dar as-Sa'adah, Madarij as-Salikin, dan karya lain Ibnul Qayyim; karya Ibnu Taimiyyah dan Ibnu Rajab.
-
-## Atsar Salaf
-Tentang makna ayat dan cara berinteraksi dengan Al-Qur'an: hanya yang ada dalam teks tafsir yang dibaca.
-
-## Terjemahan
-Hanya Kemenag dari data/quran/kemenag.json.
+## Daftar rujukan
+Daftar lengkap kitab, mushaf, Atsar Salaf, dan terjemahan ada di K7 (`knowledge/K7-sumber-rujukan.md`). Tabel di atas hanya mengatur kapan kitab diambil lewat skrip.
 
 ## Tadabbur
 - Bertumpu pada makna tafsir. Tidak spekulatif, tidak memaksakan "rahasia angka" atau cocoklogi.
