@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 103,
  "sampai": 106,
- "inti_tema": "Orang paling rugi adalah yang amalnya sia-sia padahal menyangka telah berbuat baik.",
+ "inti_tema": "Orang paling rugi adalah yang beramal dalam kesesatan sambil mengira amalnya baik.",
  "ayat": [
   {
    "no": 103,
@@ -17,40 +17,80 @@
     ],
     [
      1,
-     "kami beri tahukan kepada kalian"
+     "Kami beritahukan kepada kalian"
     ],
     [
      1,
-     "tentang orang yang paling rugi"
+     "tentang orang paling rugi"
     ],
     [
      1,
      "amalnya"
     ]
    ],
-   "cue_arab": [2, 3],
-   "cue_makna": "Siapa paling rugi?",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Siapa paling rugi",
    "mufradat": [
+    {
+     "kata": [
+      1,
+      1
+     ],
+     "penjelasan": "Qul berarti katakanlah, wahai Muhammad.",
+     "rujukan": [
+      "saddi",
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      2,
+      2
+     ],
+     "penjelasan": "Hal nunabbi'ukum berarti maukah kalian Kami kabari. As-Sa'di: sebagai peringatan.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
     {
      "kata": [
       4,
       2
      ],
-     "penjelasan": "Paling merugi dalam hal perbuatan.",
+     "penjelasan": "Bil-akhsarina a'mala berarti orang yang paling rugi amalnya. Al-Baghawi: lelah beramal mengharap untung, tetapi mendapat binasa.",
      "rujukan": [
+      "baghawi",
+      "thabari",
       "muyassar"
      ]
     }
    ],
-   "tadabbur": "Pertanyaan ini mengajak setiap orang memeriksa dirinya.",
+   "tadabbur": "Pertanyaan ini mengajak setiap pendengar memeriksa dirinya.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Ibnu Katsir: ayat ini umum bagi setiap yang beribadah dengan cara yang tidak diridhai namun merasa benar."
+     "isi": "Allah memerintahkan Nabi ﷺ mengajukan pertanyaan yang menggugah: siapa yang paling rugi?\n\nAl-Baghawi mengumpamakannya seperti pedagang yang membeli barang mengharap laba, lalu justru rugi."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah memberi peringatan sebelum penyesalan."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Takut amal tertolak mendorong perbaikan, bukan putus asa."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Bagaimana jika saya termasuk yang salah sangka?"
+     "isi": "• Apakah saya pernah khawatir amal saya tidak diterima?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Berdoa agar amal diterima setelah beribadah."
     }
    ]
   },
@@ -83,7 +123,7 @@
     ],
     [
      1,
-     "sedang mereka"
+     "dan mereka"
     ],
     [
      1,
@@ -95,40 +135,91 @@
     ],
     [
      1,
-     "memperbagus"
+     "memperbaiki"
     ],
     [
      1,
      "perbuatan"
     ]
    ],
-   "cue_arab": [8, 3],
-   "cue_makna": "Mengira berbuat baik",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Merasa sudah baik",
    "mufradat": [
     {
      "kata": [
-      2,
+      1,
+      3
+     ],
+     "penjelasan": "Alladzina dhalla sa'yuhum berarti orang yang usaha mereka sesat dan batal.",
+     "rujukan": [
+      "saddi",
+      "baghawi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      3
+     ],
+     "penjelasan": "Fil-hayatid-dunya berarti dalam kehidupan dunia.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      7,
       2
      ],
-     "penjelasan": "Lenyap dan tidak bernilai apa yang mereka kerjakan.",
+     "penjelasan": "Wa hum yahsabuna berarti sedangkan mereka mengira.",
      "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      3
+     ],
+     "penjelasan": "Annahum yuhsinuna shun'a berarti bahwa mereka berbuat sebaik-baiknya.",
+     "rujukan": [
+      "baghawi",
+      "katsir",
       "saddi"
      ]
     }
    ],
-   "tadabbur": "Perasaan sudah baik bukan ukuran; ukurannya iman dan tuntunan.",
+   "tadabbur": "Bahayanya bukan hanya salah, tetapi merasa benar sehingga tidak memperbaiki.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Muyassar: mereka tidak berada di atas petunjuk dan kebenaran."
+     "isi": "Mereka bekerja keras, tetapi di jalan yang keliru. Keyakinan bahwa dirinya baik menutup pintu koreksi.\n\nPara ulama menyebut contoh yang berbeda-beda. Ibnu Katsir dan Ath-Thabari memandang ayat ini umum: setiap orang yang beribadah dengan cara yang tidak diridhai Allah sambil mengira dirinya benar.\n\nMaka ayat ini menjadi cermin bagi diri sendiri, bukan alat untuk mudah memvonis orang lain."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah menerima amal yang ikhlas dan sesuai syariat-Nya."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Takut amal tertolak menjaga dari ujub."
+     "isi": "Ujub membuat orang tidak melihat kekurangannya."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Ayat 7 menyebut ujian: siapa yang paling baik amalnya. Ayat ini menunjukkan kebalikannya."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Kapan terakhir saya mengubah kebiasaan karena tahu dalilnya berbeda?"
     },
     {
      "judul": "Amal",
-     "isi": "Periksa satu amalan: adakah tuntunannya?"
+     "isi": "• Pelajari tata cara satu ibadah dari sumber yang terpercaya."
     }
    ]
   },
@@ -137,7 +228,7 @@
    "per_kata": [
     [
      1,
-     "mereka itulah"
+     "mereka itu"
     ],
     [
      1,
@@ -153,7 +244,7 @@
     ],
     [
      1,
-     "Rabb mereka"
+     "Tuhan mereka"
     ],
     [
      1,
@@ -161,7 +252,7 @@
     ],
     [
      1,
-     "maka sia-sialah"
+     "maka gugurlah"
     ],
     [
      1,
@@ -189,34 +280,86 @@
     ],
     [
      1,
-     "timbangan (nilai)"
+     "timbangan"
     ]
    ],
-   "cue_arab": [9, 3],
-   "cue_makna": "Tanpa bobot timbangan",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Amal tanpa bobot",
    "mufradat": [
     {
      "kata": [
-      14,
-      1
+      1,
+      3
      ],
-     "penjelasan": "Tidak ada nilai atau bobot bagi mereka.",
+     "penjelasan": "Ula'ikal-ladzina kafaru berarti mereka itulah orang-orang yang kufur.",
      "rujukan": [
-      "muyassar",
       "saddi",
-      "katsir"
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      3
+     ],
+     "penjelasan": "Bi ayati rabbihim wa liqa'ih berarti kepada ayat-ayat Tuhan mereka dan pertemuan dengan-Nya.",
+     "rujukan": [
+      "saddi",
+      "katsir",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      2
+     ],
+     "penjelasan": "Fa habithat a'maluhum berarti amal mereka batal dan tidak berpahala.",
+     "rujukan": [
+      "thabari",
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      6
+     ],
+     "penjelasan": "Fa la nuqimu lahum yaumal-qiyamati wazna berarti tidak ada bobot bagi mereka di timbangan. Al-Muyassar: tidak diberi nilai.",
+     "rujukan": [
+      "katsir",
+      "thabari",
+      "muyassar",
+      "saddi"
      ]
     }
    ],
-   "tadabbur": "Besar di mata manusia belum tentu berbobot di sisi Allah.",
+   "tadabbur": "Ukuran di sisi Allah adalah iman dan amal, bukan besar tubuh atau kedudukan.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Ibnu Katsir membawakan hadis Bukhari dan Muslim: orang yang besar dan gemuk pada hari Kiamat tidak seberat sayap nyamuk di sisi Allah."
+     "isi": "Akar kerugian itu dijelaskan: kufur kepada ayat-ayat Allah dan pertemuan dengan-Nya.\n\nKarena itu amal mereka gugur. As-Sa'di menjelaskan bahwa amal tetap dihitung dan diperlihatkan, tetapi tidak ada kebaikan yang memberatkan timbangan karena syaratnya, iman, tidak ada.\n\nIbnu Katsir menukil hadis Abu Hurairah dalam Al-Bukhari dan Muslim: orang yang besar dan gemuk datang pada hari Kiamat, tetapi beratnya di sisi Allah tidak sebanding sayap nyamuk."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah Maha Adil dalam menimbang."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Yang perlu dikejar adalah nilai di sisi Allah, bukan kesan di mata manusia."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apa yang memberatkan timbangan saya?"
     },
     {
      "judul": "Amal",
-     "isi": "Kurangi perhatian pada penampilan, tambah perhatian pada amal."
+     "isi": "• Biasakan zikir yang ringan diucapkan dan berat di timbangan."
     }
    ]
   },
@@ -233,11 +376,11 @@
     ],
     [
      1,
-     "Jahannam"
+     "Jahanam"
     ],
     [
      1,
-     "karena"
+     "karena apa"
     ],
     [
      1,
@@ -257,44 +400,85 @@
     ],
     [
      1,
-     "sebagai olok-olok"
+     "olok-olokan"
     ]
    ],
-   "cue_arab": [6, 3],
-   "cue_makna": "Balasan mengolok ayat",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Balasan olok-olok",
    "mufradat": [
     {
      "kata": [
-      9,
-      1
+      1,
+      3
      ],
-     "penjelasan": "Ejekan dan cemoohan.",
+     "penjelasan": "Dzalika jaza'uhum jahannam berarti itulah balasan mereka, Jahanam.",
+     "rujukan": [
+      "baghawi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      2
+     ],
+     "penjelasan": "Bima kafaru berarti disebabkan kekufuran mereka.",
      "rujukan": [
       "muyassar",
-      "katsir"
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      4
+     ],
+     "penjelasan": "Wattakhadzu ayati wa rusuli huzuwa berarti menjadikan ayat dan rasul-Ku bahan ejekan.",
+     "rujukan": [
+      "baghawi",
+      "saddi",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Ayat dan Rasul wajib diimani dan diagungkan.",
+   "tadabbur": "Yang semestinya diagungkan justru ditertawakan.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: mereka membalik kewajiban pengagungan menjadi olok-olok, maka keadaan mereka pun dibalik."
+     "isi": "Balasan itu disebabkan dua hal: kekufuran dan olok-olok terhadap ayat serta rasul.\n\nAs-Sa'di menjelaskan bahwa kewajiban terhadap ayat dan rasul adalah beriman, mengagungkan, dan menjalankannya. Mereka membalik keadaan itu."
     },
     {
-     "judul": "Sambungan",
-     "isi": "Ayat 56 juga menyebut olok-olok terhadap ayat Allah."
+     "judul": "Ma'rifatullah",
+     "isi": "Allah menjaga kehormatan wahyu dan para utusan-Nya."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Pengagungan terhadap wahyu adalah tanda hati yang hidup."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya ikut tertawa saat agama dijadikan lelucon?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Tinggalkan atau luruskan dengan santun percakapan yang mengejek agama."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: pertanyaan, jawaban tentang amal sia-sia, sebabnya, lalu balasannya.",
+  "ringkasan": "Nabi ﷺ diperintahkan mengabarkan siapa yang paling rugi amalnya: usaha mereka sia-sia padahal merasa berbuat baik. Mereka kufur kepada ayat dan pertemuan dengan Allah, sehingga amal gugur dan balasannya Jahanam.",
   "muhasabah": [
-   "Apakah saya lebih sibuk merasa baik daripada memperbaiki diri?"
+   "Apakah amal saya sesuai tuntunan, atau hanya terasa baik?",
+   "Apakah ada ayat Allah yang saya jadikan bahan candaan?"
   ],
   "amal": [
-   "Berdoa agar ditunjuki kebenaran dan diterima amal."
+   "Periksa niat dan dalil satu amalan rutin.",
+   "Hentikan candaan yang merendahkan agama.",
+   "Hafalkan ayat 103–106 dan sambungkan dengan ayat 102."
   ]
  }
 }

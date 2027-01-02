@@ -2,14 +2,14 @@
  "surah": 18,
  "dari": 22,
  "sampai": 22,
- "inti_tema": "Jumlah pemuda diperselisihkan tanpa ilmu; Allah ﷻ mengajarkan mengembalikan ilmu kepada-Nya dan tidak berdebat pada hal yang kurang bermanfaat.",
+ "inti_tema": "Orang berselisih tentang jumlah para pemuda; Allah ﷻ mengajarkan untuk mengembalikan ilmu kepada-Nya dan menjauhi perdebatan yang tidak bermanfaat.",
  "ayat": [
   {
    "no": 22,
    "per_kata": [
     [
      1,
-     "mereka akan mengatakan"
+     "mereka akan berkata"
     ],
     [
      1,
@@ -17,7 +17,7 @@
     ],
     [
      1,
-     "yang keempat mereka"
+     "yang keempatnya"
     ],
     [
      1,
@@ -25,7 +25,7 @@
     ],
     [
      1,
-     "dan mereka mengatakan"
+     "dan mereka berkata"
     ],
     [
      1,
@@ -33,7 +33,7 @@
     ],
     [
      1,
-     "yang keenam mereka"
+     "yang keenamnya"
     ],
     [
      1,
@@ -41,7 +41,7 @@
     ],
     [
      1,
-     "terkaan"
+     "sebagai terkaan"
     ],
     [
      1,
@@ -49,7 +49,7 @@
     ],
     [
      1,
-     "dan mereka mengatakan"
+     "dan mereka berkata"
     ],
     [
      1,
@@ -57,7 +57,7 @@
     ],
     [
      1,
-     "dan yang kedelapan mereka"
+     "dan yang kedelapannya"
     ],
     [
      1,
@@ -69,7 +69,7 @@
     ],
     [
      1,
-     "Rabbku"
+     "Tuhanku"
     ],
     [
      1,
@@ -77,11 +77,11 @@
     ],
     [
      1,
-     "jumlah mereka"
+     "tentang jumlah mereka"
     ],
     [
      1,
-     "tidak ada yang"
+     "tidak"
     ],
     [
      1,
@@ -117,11 +117,11 @@
     ],
     [
      1,
-     "yang lahir saja"
+     "yang jelas"
     ],
     [
      1,
-     "dan jangan"
+     "dan janganlah"
     ],
     [
      1,
@@ -141,74 +141,220 @@
     ]
    ],
    "cue_arab": [
-    15,
-    3
+    1,
+    2
    ],
-   "cue_makna": "Perselisihan jumlah mereka",
+   "cue_makna": "Berapa jumlah mereka sebenarnya",
    "mufradat": [
+    {
+     "kata": [
+      1,
+      1
+     ],
+     "penjelasan": "Sayaquluna berarti mereka akan berkata. Al-Muyassar dan As-Sa'di: sebagian Ahli Kitab yang membicarakan perkara ini.",
+     "rujukan": [
+      "muyassar",
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      2,
+      3
+     ],
+     "penjelasan": "Tsalatsatun rabi'uhum kalbuhum berarti tiga orang, yang keempat anjing mereka. Ini pendapat pertama.",
+     "rujukan": [
+      "muyassar",
+      "saddi",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      1
+     ],
+     "penjelasan": "Wa yaquluna berarti dan mereka berkata, menandai pendapat berikutnya dari kelompok lain.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      3
+     ],
+     "penjelasan": "Khamsatun sadisuhum kalbuhum berarti lima orang, yang keenam anjing mereka. Ini pendapat kedua.",
+     "rujukan": [
+      "muyassar",
+      "saddi",
+      "baghawi"
+     ]
+    },
     {
      "kata": [
       9,
       2
      ],
-     "penjelasan": "Perkataan berdasarkan dugaan tanpa ilmu.",
+     "penjelasan": "Rajman bil-ghaib berarti terkaan terhadap yang gaib. Ibnu Katsir: ucapan tanpa ilmu, seperti melempar ke tempat yang tidak diketahui.",
      "rujukan": [
-      "muyassar",
-      "saddi",
-      "katsir"
+      "gharib",
+      "katsir",
+      "thabari",
+      "baghawi"
      ]
     },
     {
      "kata": [
-      27,
+      11,
       2
      ],
-     "penjelasan": "Perdebatan ringan di permukaan, sebatas yang diketahui dengan ilmu.",
+     "penjelasan": "Wa yaquluna sab'ah berarti dan mereka berkata tujuh orang. Pendapat ini tidak diiringi celaan.",
      "rujukan": [
-      "muyassar",
       "saddi",
-      "katsir"
+      "katsir",
+      "baghawi"
      ]
     },
     {
      "kata": [
-      30,
+      13,
+      2
+     ],
+     "penjelasan": "Wa tsaminuhum kalbuhum berarti dan yang kedelapan anjing mereka. As-Sa'di dan Ibnu Katsir memandang tujuh sebagai jumlah yang benar.",
+     "rujukan": [
+      "saddi",
+      "katsir",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      15,
       1
      ],
-     "penjelasan": "Meminta fatwa atau penjelasan.",
+     "penjelasan": "Qul berarti katakanlah, perintah kepada Nabi ﷺ.",
      "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      16,
+      3
+     ],
+     "penjelasan": "Rabbi a'lamu bi'iddatihim berarti Tuhanku lebih mengetahui jumlah mereka. Ibnu Katsir: ilmu dalam perkara seperti ini dikembalikan kepada Allah.",
+     "rujukan": [
+      "katsir",
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      19,
+      4
+     ],
+     "penjelasan": "Ma ya'lamuhum illa qalil berarti tidak mengetahui mereka kecuali sedikit orang. Ibnu 'Abbas menyatakan dirinya termasuk yang sedikit itu.",
+     "rujukan": [
+      "katsir",
+      "baghawi",
       "saddi"
+     ]
+    },
+    {
+     "kata": [
+      23,
+      3
+     ],
+     "penjelasan": "Fala tumari fihim berarti maka janganlah engkau berbantah tentang mereka, yaitu dengan Ahli Kitab tentang jumlah dan keadaan mereka.",
+     "rujukan": [
+      "thabari",
+      "muyassar",
+      "baghawi",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      26,
+      3
+     ],
+     "penjelasan": "Illa mira'an zhahira berarti kecuali bantahan yang jelas. Al-Muyassar: sekadar menyampaikan apa yang diwahyukan, tanpa memperdalam. Ibnu Katsir: ringan.",
+     "rujukan": [
+      "muyassar",
+      "katsir",
+      "saddi",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      29,
+      2
+     ],
+     "penjelasan": "Wa la tastafti berarti dan janganlah engkau meminta penjelasan atau fatwa.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      31,
+      3
+     ],
+     "penjelasan": "Fihim minhum ahada berarti tentang mereka kepada seorang pun dari mereka, yaitu Ahli Kitab, karena ucapan mereka hanya dugaan.",
+     "rujukan": [
+      "saddi",
+      "katsir",
+      "thabari",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Tidak semua perkara perlu diperdebatkan; cukupkan pada yang diberi ilmu.",
+   "tadabbur": "Tidak semua hal perlu diperdebatkan. Yang Allah ﷻ beritakan diterima, yang tidak bermanfaat tidak dikejar, dan yang tidak diketahui dikembalikan kepada-Nya.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di dan Ibnu Katsir: pendapat \"tujuh\" yang benar, karena dua pendapat pertama disebut terkaan dan yang ketiga tidak dibantah. Ibnu Katsir menukil Ibnu Abbas: mereka tujuh."
+     "isi": "Setelah kisah tersingkapnya para pemuda pada ayat 21, ayat ini mengabarkan bahwa orang akan berselisih tentang jumlah mereka. As-Sa'di dan Al-Muyassar menjelaskan bahwa yang berselisih adalah Ahli Kitab, dan pendapat mereka ada tiga: tiga, lima, atau tujuh orang, di luar anjingnya.\n\nDua pendapat pertama diiringi keterangan bahwa itu terkaan terhadap yang gaib, sedangkan pendapat ketiga tidak. As-Sa'di dan Ibnu Katsir menyimpulkan bahwa tujuh orang itulah yang benar. Al-Baghawi juga menguatkannya, dan Ibnu 'Abbas diriwayatkan menyatakan jumlah itu.\n\nNabi ﷺ diperintahkan mengembalikan ilmunya kepada Allah, tidak berbantah kecuali sebatas yang jelas, dan tidak bertanya kepada Ahli Kitab tentang kisah ini. Ibnu Katsir menegaskan bahwa wahyu yang datang kepada beliau adalah pemutus atas ucapan-ucapan sebelumnya.\n\nAs-Sa'di memberi pelajaran tentang perdebatan: yang boleh adalah yang dibangun di atas ilmu dan berfaedah. Perdebatan tanpa ilmu atau tanpa manfaat membuang waktu dan merusak kasih sayang hati."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah mengetahui yang gaib secara pasti. Manusia hanya mengetahui sebatas yang Dia ajarkan, dan sebagian kecil yang Dia beri tahu."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "As-Sa'di: perdebatan yang tidak berfaedah membuang waktu dan mengganggu kasih sayang hati."
+     "isi": "Hati yang tenang tidak perlu memenangkan setiap perdebatan. Ia cukup dengan ilmu yang pasti dan rendah hati terhadap yang belum diketahuinya."
+    },
+    {
+     "judul": "Ibrah",
+     "isi": "• As-Sa'di: jangan meminta fatwa kepada orang yang tidak layak, karena kurang ilmu atau tidak berhati-hati.\n• Seseorang bisa layak ditanya dalam satu hal dan tidak dalam hal lain.\n• Ibnu Katsir menilai nama-nama para pemuda dan anjingnya patut dipertanyakan kesahihannya."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Perdebatan mana yang saya ikuti tanpa manfaat?"
+     "isi": "• Perdebatan apa yang menghabiskan waktu saya tanpa manfaat?\n• Apakah saya bertanya tentang agama kepada orang yang memang berilmu?\n• Apakah saya berani berkata Allah lebih mengetahui?"
     },
     {
      "judul": "Amal",
-     "isi": "Tinggalkan satu perdebatan yang sia-sia, terutama di media sosial."
+     "isi": "• Hentikan satu perdebatan yang tidak berfaedah.\n• Periksa sumber rujukan agama yang Anda ikuti.\n• Gunakan waktu yang tersisa untuk mengamalkan pelajaran kisah ini."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: tiga, lima (terkaan), tujuh; serahkan ilmu kepada Allah, jangan berbantah panjang dan jangan bertanya kepada yang tidak berilmu.",
+  "ringkasan": "Ada yang menyebut tiga, lima, atau tujuh orang. Ilmunya dikembalikan kepada Allah, perdebatan dibatasi pada yang jelas, dan penjelasan tidak dicari dari yang hanya menduga.",
   "muhasabah": [
-   "Apakah saya bertanya tentang agama kepada orang yang layak ditanya?"
+   "Apakah saya berbicara berdasarkan ilmu atau dugaan?",
+   "Apakah perdebatan saya membawa manfaat?"
   ],
   "amal": [
-   "Sebelum berkomentar, pastikan Anda punya ilmunya."
+   "Tahan satu komentar yang hanya berdasar dugaan.",
+   "Rujuk kepada ahli ilmu yang tepercaya.",
+   "Hafalkan ayat 22 dan sambungkan dengan ayat 21."
   ]
  }
 }

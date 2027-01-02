@@ -2,14 +2,14 @@
  "surah": 18,
  "dari": 35,
  "sampai": 36,
- "inti_tema": "Pemilik kebun tertipu: mengira kebunnya abadi dan mengingkari hari Kiamat.",
+ "inti_tema": "Merasa dunianya abadi membuat pemilik kebun meragukan Kiamat dan merasa pasti mendapat yang lebih baik.",
  "ayat": [
   {
    "no": 35,
    "per_kata": [
     [
      1,
-     "dan ia memasuki"
+     "dan dia masuk"
     ],
     [
      1,
@@ -17,7 +17,7 @@
     ],
     [
      1,
-     "sedang ia"
+     "sedang dia"
     ],
     [
      1,
@@ -29,7 +29,7 @@
     ],
     [
      1,
-     "ia berkata"
+     "dia berkata"
     ],
     [
      1,
@@ -37,7 +37,7 @@
     ],
     [
      1,
-     "aku mengira"
+     "aku kira"
     ],
     [
      1,
@@ -49,7 +49,7 @@
     ],
     [
      1,
-     "(kebun) ini"
+     "ini"
     ],
     [
      1,
@@ -60,45 +60,87 @@
     1,
     2
    ],
-   "cue_makna": "Mengira kebun abadi",
+   "cue_makna": "Memasuki kebun dengan angkuh",
    "mufradat": [
     {
      "kata": [
-      4,
+      1,
       2
      ],
-     "penjelasan": "Menzalimi diri dengan kufur dan sombong.",
+     "penjelasan": "Wa dakhala jannatahu berarti dan dia memasuki kebunnya.",
      "rujukan": [
-      "muyassar",
-      "katsir"
+      "thabari",
+      "muyassar"
      ]
     },
     {
      "kata": [
-      10,
-      1
+      3,
+      3
      ],
-     "penjelasan": "Binasa atau lenyap.",
+     "penjelasan": "Wa huwa zhalimun linafsihi berarti dia menzalimi dirinya, yaitu dengan kufur kepada kebangkitan dan lupa akan tempat kembali.",
      "rujukan": [
+      "thabari",
       "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      3
+     ],
+     "penjelasan": "Qala ma azhunnu berarti ia berkata: aku tidak mengira.",
+     "rujukan": [
+      "thabari",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      2
+     ],
+     "penjelasan": "An tabida berarti bahwa ia akan binasa atau lenyap.",
+     "rujukan": [
       "saddi",
-      "katsir"
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      2
+     ],
+     "penjelasan": "Hadzihi abada berarti kebun ini, selamanya.",
+     "rujukan": [
+      "saddi",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Merasa nikmat tidak akan hilang adalah awal kelalaian.",
+   "tadabbur": "Ia melihat kebunnya lalu lupa bahwa semua yang dilihat akan hilang.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Ibnu Katsir: ia tertipu oleh apa yang dilihatnya karena lemahnya keyakinan."
+     "isi": "Ia masuk ke kebunnya sebagai orang yang menzalimi diri sendiri. Ath-Thabari menjelaskan kezaliman itu: kufur kepada kebangkitan, ragu akan Kiamat, dan lupa kembali kepada Allah.\n\nMelihat pohon, buah, ladang, dan sungai, ia menyatakan kebun itu tidak akan binasa. As-Sa'di menyebut ia telah merasa tenteram dan rela dengan dunia."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Hanya Allah yang kekal. Semua yang Dia beri bisa Dia ambil."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Terlalu percaya pada yang dimiliki melahirkan panjang angan-angan."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Adakah yang saya anggap pasti selamanya: sehat, harta, waktu?"
+     "isi": "• Apa yang saya anggap pasti akan selalu ada?"
     },
     {
      "judul": "Amal",
-     "isi": "Manfaatkan waktu luang hari ini untuk ketaatan."
+     "isi": "• Sedekahkan sebagian dari yang paling saya andalkan."
     }
    ]
   },
@@ -111,15 +153,15 @@
     ],
     [
      1,
-     "aku mengira"
+     "aku kira"
     ],
     [
      1,
-     "hari Kiamat"
+     "Kiamat"
     ],
     [
      1,
-     "akan terjadi"
+     "akan datang"
     ],
     [
      1,
@@ -135,11 +177,11 @@
     ],
     [
      1,
-     "Rabbku"
+     "Tuhanku"
     ],
     [
      1,
-     "pasti aku akan mendapati"
+     "pasti akan kudapati"
     ],
     [
      1,
@@ -147,52 +189,113 @@
     ],
     [
      1,
-     "darinya"
+     "daripadanya"
     ],
     [
      1,
-     "tempat kembali"
+     "sebagai tempat kembali"
     ]
    ],
-   "cue_arab": [1, 3],
-   "cue_makna": "Mengingkari Kiamat",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Kiamat pun diragukan",
    "mufradat": [
     {
      "kata": [
-      12,
-      1
+      1,
+      2
      ],
-     "penjelasan": "Tempat kembali.",
+     "penjelasan": "Wa ma azhunnu berarti dan aku tidak mengira.",
+     "rujukan": [
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      2
+     ],
+     "penjelasan": "As-sa'ata qa'imah berarti Kiamat akan terjadi.",
      "rujukan": [
       "muyassar",
-      "katsir"
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      2
+     ],
+     "penjelasan": "Wa la'in rudidtu berarti sekiranya aku dikembalikan. Ath-Thabari: ia sendiri tidak yakin akan kembali.",
+     "rujukan": [
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      2
+     ],
+     "penjelasan": "Ila rabbi berarti kepada Tuhanku.",
+     "rujukan": [
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      4
+     ],
+     "penjelasan": "La'ajidanna khairan minha munqalaba berarti pasti kudapati tempat kembali yang lebih baik. As-Sa'di: tidak ada hubungan antara diberi dunia dan diberi akhirat.",
+     "rujukan": [
+      "saddi",
+      "muyassar",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Diberi dunia bukan tanda pasti dimuliakan di akhirat.",
+   "tadabbur": "Diberi banyak di dunia bukan jaminan diberi di akhirat.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: tidak ada hubungan pasti antara pemberian dunia dan pemberian akhirat."
+     "isi": "Dari menyangka kebunnya abadi, ia lanjut meragukan Kiamat. Lalu ia berandai: kalaupun kembali kepada Tuhan, ia akan mendapat yang lebih baik, karena merasa mulia di sisi-Nya.\n\nAs-Sa'di menyebut dua kemungkinan: ia mengejek, sehingga kekufurannya bertambah, atau ia benar-benar menyangka demikian, yang merupakan kebodohan besar.\n\nAs-Sa'di menambahkan bahwa sering kali Allah menahan dunia dari wali-Nya dan melapangkannya bagi musuh-Nya. Kelapangan bukan tanda rida."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah memberi dunia kepada siapa saja, sedangkan kemuliaan akhirat diberikan dengan iman dan amal."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Berbaik sangka kepada Allah harus disertai iman dan amal."
+     "isi": "Berharap tanpa iman dan amal adalah tipuan diri."
     },
     {
-     "judul": "Sambungan",
-     "isi": "Ayat 35 mengingkari binasanya kebun, ayat 36 mengingkari Kiamat."
+     "judul": "Ibrah",
+     "isi": "• Keberhasilan dunia tidak boleh dibaca sebagai bukti diterima Allah."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah harapan saya kepada surga disertai usaha?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Perbaiki satu kewajiban yang selama ini dianggap aman ditinggalkan."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: masuk kebun dengan zalim, mengira abadi, lalu mengingkari Kiamat dan merasa pasti mendapat lebih baik.",
+  "ringkasan": "Ia masuk ke kebunnya dalam keadaan menzalimi diri, menyangka kebun itu tidak akan binasa, meragukan Kiamat, dan mengira akan mendapat yang lebih baik bila dikembalikan kepada Tuhan.",
   "muhasabah": [
-   "Apakah kenyamanan membuat saya lupa akhirat?"
+   "Apakah saya hidup seolah dunia ini tetap?",
+   "Apakah saya merasa aman dari hisab tanpa amal?"
   ],
   "amal": [
-   "Ingat kematian sejenak sebelum tidur."
+   "Ingat kematian sejenak sebelum tidur.",
+   "Siapkan satu amal untuk akhirat hari ini.",
+   "Hafalkan ayat 35–36 dan sambungkan dengan ayat 32–34."
   ]
  }
 }

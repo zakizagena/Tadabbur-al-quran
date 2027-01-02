@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 74,
  "sampai": 76,
- "inti_tema": "Peristiwa anak muda membuat Musa mengingkari lebih keras, lalu ia memberi batas bagi dirinya.",
+ "inti_tema": "Peristiwa anak yang dibunuh terasa jauh lebih berat, dan Musa membatasi sendiri kesempatannya.",
  "ayat": [
   {
    "no": 74,
@@ -13,7 +13,7 @@
     ],
     [
      1,
-     "sehingga"
+     "hingga"
     ],
     [
      1,
@@ -29,11 +29,11 @@
     ],
     [
      1,
-     "lalu ia membunuhnya"
+     "lalu dia membunuhnya"
     ],
     [
      1,
-     "ia berkata"
+     "dia berkata"
     ],
     [
      1,
@@ -49,11 +49,11 @@
     ],
     [
      1,
-     "tanpa"
+     "bukan karena"
     ],
     [
      1,
-     "(membunuh) jiwa"
+     "jiwa lain"
     ],
     [
      1,
@@ -73,46 +73,105 @@
     ]
    ],
    "cue_arab": [
-    4,
+    1,
     3
    ],
-   "cue_makna": "Anak muda dibunuh",
+   "cue_makna": "Anak itu dibunuh",
    "mufradat": [
     {
      "kata": [
-      10,
-      1
+      1,
+      4
      ],
-     "penjelasan": "Bersih; belum memikul dosa.",
+     "penjelasan": "Fanthalaqa hatta idza laqiya berarti keduanya berjalan hingga bertemu.",
      "rujukan": [
       "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      2
+     ],
+     "penjelasan": "Ghulaman fa qatalahu berarti seorang anak, lalu ia membunuhnya. Perincian caranya diriwayatkan berbeda.",
+     "rujukan": [
+      "saddi",
       "katsir"
      ]
     },
     {
      "kata": [
-      16,
-      1
+      7,
+      2
      ],
-     "penjelasan": "Kemungkaran yang nyata.",
+     "penjelasan": "Qala aqatalta berarti Musa berkata: apakah engkau membunuh.",
      "rujukan": [
-      "katsir"
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      2
+     ],
+     "penjelasan": "Nafsan zakiyyah berarti jiwa yang bersih, belum menanggung dosa.",
+     "rujukan": [
+      "katsir",
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      2
+     ],
+     "penjelasan": "Bi ghairi nafs berarti bukan sebagai balasan karena membunuh jiwa lain.",
+     "rujukan": [
+      "thabari",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      13,
+      4
+     ],
+     "penjelasan": "Laqad ji'ta syai'an nukra berarti sungguh engkau melakukan hal yang sangat mungkar.",
+     "rujukan": [
+      "gharib",
+      "katsir",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Musa tidak diam terhadap sesuatu yang secara lahir mungkar.",
+   "tadabbur": "Menurut ukuran lahir, Musa benar. Yang belum ia tahu adalah perintah khusus di baliknya.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Perbuatan Khidhr ini atas perintah Allah yang khusus (ayat 82). Hukum yang berlaku bagi manusia dinilai dari lahirnya, sehingga tidak boleh ditiru siapa pun."
+     "isi": "Ujian kedua lebih berat. Musa terdorong oleh kecemburuan agama, menurut As-Sa'di, sehingga mengingkarinya dengan keras.\n\nNadanya meningkat dari perkara besar menjadi perkara mungkar. Ibnu Katsir menyebut pengingkaran ini lebih kuat daripada yang pertama.\n\nPeristiwa ini bukan teladan untuk ditiru. Khidhr bertindak dengan ilmu khusus dari Allah, sebagaimana dijelaskan pada ayat 80–82. As-Sa'di menetapkan bahwa hukum dunia tentang harta dan nyawa berjalan menurut yang tampak."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah pemilik hidup dan mati. Keputusan-Nya didasari ilmu yang sempurna."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Pembelaan terhadap jiwa yang tak bersalah adalah tanda iman yang hidup."
+     "isi": "Hati yang hidup tidak rela pada kezaliman."
+    },
+    {
+     "judul": "Ibrah",
+     "isi": "• Tidak seorang pun boleh melanggar syariat dengan alasan ilham atau firasat."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya masih peka terhadap kemungkaran?"
     },
     {
      "judul": "Amal",
-     "isi": "Jaga lisan dan tangan dari menyakiti siapa pun."
+     "isi": "• Ingkari satu keburukan dengan cara yang benar sesuai kemampuan."
     }
    ]
   },
@@ -121,7 +180,7 @@
    "per_kata": [
     [
      1,
-     "ia berkata"
+     "dia berkata"
     ],
     [
      1,
@@ -129,7 +188,7 @@
     ],
     [
      1,
-     "sudah aku katakan"
+     "aku katakan"
     ],
     [
      1,
@@ -157,27 +216,76 @@
     ]
    ],
    "cue_arab": [
-    4,
-    1
+    1,
+    3
    ],
    "cue_makna": "Sudah kukatakan kepadamu",
    "mufradat": [
     {
      "kata": [
+      1,
+      3
+     ],
+     "penjelasan": "Qala alam aqul berarti ia berkata: bukankah sudah aku katakan.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
       4,
       1
      ],
-     "penjelasan": "Tambahan \"kepadamu\" yang tidak ada pada ayat 72; Ibnu Katsir menyebutnya penegasan pengingat.",
+     "penjelasan": "Laka berarti kepadamu. Al-Baghawi menukil pendapat bahwa tambahan ini karena janji dilanggar dua kali.",
      "rujukan": [
-      "katsir"
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      3
+     ],
+     "penjelasan": "Innaka lan tastathi'a berarti sesungguhnya engkau tidak akan sanggup.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      2
+     ],
+     "penjelasan": "Ma'iya shabra berarti bersabar bersamaku.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Teguran kedua lebih tegas daripada yang pertama.",
+   "tadabbur": "Satu kata tambahan membuat teguran kedua lebih terasa.",
    "mendalam": [
     {
-     "judul": "Sambungan",
-     "isi": "Hafalan: ayat 72 \"alam aqul\", ayat 75 bertambah \"laka\"."
+     "judul": "Pesan Utama",
+     "isi": "Teguran diulang dengan tambahan kepadamu. Al-Muyassar menyebutnya celaan sekaligus pengingat."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah mengetahui batas kemampuan setiap hamba."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Teguran yang bertahap memberi ruang untuk sadar."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Kesalahan apa yang saya ulangi setelah diingatkan?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Buat satu pengingat agar kesalahan itu tidak terulang."
     }
    ]
   },
@@ -186,7 +294,7 @@
    "per_kata": [
     [
      1,
-     "ia berkata"
+     "dia berkata"
     ],
     [
      1,
@@ -210,7 +318,7 @@
     ],
     [
      1,
-     "maka janganlah"
+     "maka jangan"
     ],
     [
      1,
@@ -222,7 +330,7 @@
     ],
     [
      1,
-     "engkau telah sampai"
+     "engkau telah mencapai"
     ],
     [
      1,
@@ -234,45 +342,96 @@
     ],
     [
      1,
-     "(pada) uzur"
+     "uzur"
     ]
    ],
-   "cue_arab": [11, 3],
-   "cue_makna": "Batas uzur",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Jika bertanya lagi",
    "mufradat": [
     {
      "kata": [
-      13,
-      1
+      1,
+      3
      ],
-     "penjelasan": "Alasan yang membolehkanmu berpisah.",
+     "penjelasan": "Qala in sa'altuka berarti Musa berkata: jika aku bertanya kepadamu.",
      "rujukan": [
       "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      3
+     ],
+     "penjelasan": "'An syai'in ba'daha berarti tentang sesuatu setelah kali ini.",
+     "rujukan": [
+      "thabari",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      2
+     ],
+     "penjelasan": "Fa la tushahibni berarti jangan lagi menyertaiku.",
+     "rujukan": [
+      "baghawi",
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      5
+     ],
+     "penjelasan": "Qad balaghta min ladunni 'udzra berarti engkau sudah punya alasan yang cukup terhadapku dan tidak lalai.",
+     "rujukan": [
       "saddi",
-      "katsir"
+      "muyassar",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Orang yang jujur berani menetapkan batas atas dirinya.",
+   "tadabbur": "Ia jujur mengakui bahwa gurunya sudah cukup sabar.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Ibnu Katsir membawakan riwayat Ibnu Jarir: Nabi ﷺ berharap Musa bertahan agar melihat lebih banyak keajaiban."
+     "isi": "Musa menetapkan batas bagi dirinya. Bila sekali lagi bertanya, Khidhr berhak berpisah.\n\nIa mengakui bahwa Khidhr telah memberi uzur yang cukup. As-Sa'di memaknainya: engkau tidak bersalah bila meninggalkanku."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah memberi kesempatan dan menegakkan alasan sebelum memutus."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Adil kepada orang lain berarti mengakui kesabarannya."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya menghargai orang yang sudah bersabar kepada saya?"
     },
     {
      "judul": "Amal",
-     "isi": "Akui bila Anda yang belum memenuhi kesepakatan."
+     "isi": "• Ucapkan terima kasih kepada guru atau orang tua atas kesabarannya."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: anak dibunuh, pengingkaran, teguran dengan \"laka\", lalu batas terakhir.",
+  "ringkasan": "Khidhr membunuh seorang anak dan Musa mengingkarinya dengan keras. Khidhr mengulang peringatannya. Musa berkata bila bertanya lagi, ia boleh ditinggalkan.",
   "muhasabah": [
-   "Apakah protes saya lahir dari membela kebenaran atau dari emosi?"
+   "Apakah saya berani menolak kemungkaran dengan adab?",
+   "Apakah saya memegang batas yang saya tetapkan sendiri?"
   ],
   "amal": [
-   "Tabayun sebelum menyalahkan."
+   "Tetapkan satu komitmen yang jelas batasnya dan jaga.",
+   "Hafalkan ayat 74–76 dan sambungkan dengan ayat 71–73."
   ]
  }
 }

@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 52,
  "sampai": 53,
- "inti_tema": "Di hari Kiamat sekutu tidak menjawab, dan para pendosa yakin akan masuk neraka tanpa jalan keluar.",
+ "inti_tema": "Sekutu yang diandalkan tidak menjawab, dan orang berdosa yakin akan jatuh ke neraka tanpa jalan berpaling.",
  "ayat": [
   {
    "no": 52,
@@ -33,7 +33,7 @@
     ],
     [
      1,
-     "lalu mereka memanggilnya"
+     "maka mereka memanggilnya"
     ],
     [
      1,
@@ -41,11 +41,11 @@
     ],
     [
      1,
-     "menyahut"
+     "menjawab"
     ],
     [
      1,
-     "kepada mereka"
+     "mereka"
     ],
     [
      1,
@@ -61,32 +61,93 @@
     ]
    ],
    "cue_arab": [
-    3,
-    2
+    1,
+    3
    ],
-   "cue_makna": "Panggil sekutu-sekutu itu",
+   "cue_makna": "Panggillah sekutu-sekutu itu",
    "mufradat": [
     {
      "kata": [
-      13,
+      1,
+      2
+     ],
+     "penjelasan": "Wa yauma yaqulu berarti pada hari ketika Allah berfirman.",
+     "rujukan": [
+      "baghawi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      4
+     ],
+     "penjelasan": "Nadu syuraka'iyal-ladzina za'amtum berarti panggillah sekutu-Ku menurut anggapan kalian. Ibnu Katsir: sebagai teguran dan celaan.",
+     "rujukan": [
+      "katsir",
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      7,
       1
      ],
-     "penjelasan": "Ibnu Abbas, Qatadah, dan lainnya: tempat binasa; ada yang memaknainya lembah di Jahannam; al-Hasan: permusuhan. Ibnu Katsir menguatkan makna tempat binasa.",
+     "penjelasan": "Fa da'auhum berarti lalu mereka memanggilnya, meminta pertolongan.",
      "rujukan": [
+      "baghawi",
       "muyassar",
-      "katsir"
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      3
+     ],
+     "penjelasan": "Fa lam yastajibu lahum berarti mereka tidak menjawab dan tidak menolong.",
+     "rujukan": [
+      "baghawi",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      3
+     ],
+     "penjelasan": "Wa ja'alna bainahum maubiqa berarti Kami jadikan di antara mereka tempat kebinasaan. Ath-Thabari menguatkan makna kebinasaan.",
+     "rujukan": [
+      "thabari",
+      "muyassar",
+      "saddi",
+      "gharib",
+      "baghawi"
      ]
     }
    ],
-   "tadabbur": "Sandaran selain Allah tidak menjawab saat paling dibutuhkan.",
+   "tadabbur": "Yang dipanggil diam. Hubungan itu berakhir dengan kebinasaan.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: penyebutan \"sekutu-Ku\" menurut anggapan mereka; pada hakikatnya Allah tidak bersekutu."
+     "isi": "Orang musyrik diminta memanggil sekutu yang dahulu mereka anggap. As-Sa'di menegaskan bahwa pada kenyataannya Allah tidak punya sekutu di langit maupun di bumi.\n\nPanggilan tidak dijawab, sebab kekuasaan hari itu milik Allah. Tidak ada yang memiliki manfaat sedikit pun.\n\nDi antara mereka dijadikan tempat binasa. As-Sa'di menjelaskan saat itu tampak permusuhan dan sikap saling berlepas diri."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah satu-satunya yang mendengar dan mampu menolong."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Ikatan yang dibangun di atas kemaksiatan berubah menjadi penyesalan."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Adakah hubungan saya yang mengajak kepada maksiat?"
     },
     {
      "judul": "Amal",
-     "isi": "Dahulukan doa kepada Allah sebelum mencari bantuan lain."
+     "isi": "• Perbaiki atau batasi satu pergaulan yang menjauhkan dari Allah."
     }
    ]
   },
@@ -107,7 +168,7 @@
     ],
     [
      1,
-     "lalu mereka yakin"
+     "maka mereka yakin"
     ],
     [
      1,
@@ -138,14 +199,14 @@
     1,
     3
    ],
-   "cue_makna": "Melihat neraka",
+   "cue_makna": "Neraka di depan mata",
    "mufradat": [
     {
      "kata": [
-      4,
-      1
+      1,
+      3
      ],
-     "penjelasan": "Zhann di sini bermakna yakin.",
+     "penjelasan": "Wa ra'al-mujrimunan-nar berarti orang berdosa melihat neraka.",
      "rujukan": [
       "muyassar",
       "saddi"
@@ -153,41 +214,64 @@
     },
     {
      "kata": [
-      10,
-      1
+      4,
+      3
      ],
-     "penjelasan": "Jalan untuk menghindar.",
+     "penjelasan": "Fa zhannu annahum muwaqi'uha berarti mereka yakin akan jatuh ke dalamnya; zhan di sini bermakna yakin.",
+     "rujukan": [
+      "saddi",
+      "gharib",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      4
+     ],
+     "penjelasan": "Wa lam yajidu 'anha mashrifa berarti tidak menemukan tempat berpaling darinya.",
      "rujukan": [
       "muyassar",
       "saddi",
-      "katsir"
+      "gharib"
      ]
     }
    ],
-   "tadabbur": "Menunggu azab yang pasti sudah merupakan siksaan tersendiri.",
+   "tadabbur": "Saat sudah terlihat, jalan keluar sudah tertutup.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Ibnu Katsir: melihatnya lebih dahulu menambah cemas dan sedih mereka."
+     "isi": "Mereka melihat Jahanam sebelum memasukinya, dan kegelisahan memuncak karena tahu pasti akan masuk.\n\nTidak ada jalan menghindar. As-Sa'di menambahkan tidak ada pemberi syafaat tanpa izin Allah, dan menyebut ayat ini menggetarkan hati."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Ketetapan Allah tidak dapat dielakkan."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Takut sekarang mendorong mencari jalan selamat selagi terbuka."
+     "isi": "Rasa takut yang hadir sekarang masih berguna karena pintu taubat terbuka."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apa yang saya tunda, seakan jalan keluar selalu ada?"
     },
     {
      "judul": "Amal",
-     "isi": "Mohon perlindungan dari neraka setelah shalat."
+     "isi": "• Bertaubat sekarang dari satu dosa yang berulang."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: panggil sekutu, tidak dijawab, pemisah yang membinasakan, lalu neraka terlihat.",
+  "ringkasan": "Pada hari Kiamat orang musyrik diminta memanggil sekutu mereka, tetapi tidak dijawab. Mereka melihat neraka, yakin akan memasukinya, dan tidak menemukan jalan menghindar.",
   "muhasabah": [
-   "Kepada apa saya bergantung selain Allah?"
+   "Apa yang saya andalkan selain Allah?",
+   "Apakah ancaman akhirat memengaruhi pilihan saya?"
   ],
   "amal": [
-   "Perbarui tawakal dalam satu urusan."
+   "Murnikan doa hanya kepada Allah.",
+   "Mohon perlindungan dari neraka setelah shalat.",
+   "Hafalkan ayat 52–53 dan sambungkan dengan ayat 50–51."
   ]
  }
 }

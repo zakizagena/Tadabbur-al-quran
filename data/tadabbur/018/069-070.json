@@ -2,14 +2,14 @@
  "surah": 18,
  "dari": 69,
  "sampai": 70,
- "inti_tema": "Musa berjanji sabar dengan insya Allah, dan Khidhr menetapkan syarat tidak bertanya lebih dulu.",
+ "inti_tema": "Murid berjanji sabar dan taat, guru menetapkan syarat tidak bertanya sebelum dijelaskan.",
  "ayat": [
   {
    "no": 69,
    "per_kata": [
     [
      1,
-     "ia berkata"
+     "dia berkata"
     ],
     [
      1,
@@ -37,40 +37,94 @@
     ],
     [
      1,
-     "aku mendurhakai"
+     "aku menentang"
     ],
     [
      1,
-     "engkau"
+     "kepadamu"
     ],
     [
      1,
-     "dalam suatu urusan pun"
+     "dalam urusan apa pun"
     ]
    ],
-   "cue_arab": [3, 3],
-   "cue_makna": "Insya Allah sabar",
+   "cue_arab": [
+    1,
+    2
+   ],
+   "cue_makna": "Insya Allah aku sabar",
    "mufradat": [
+    {
+     "kata": [
+      1,
+      2
+     ],
+     "penjelasan": "Qala satajiduni berarti ia berkata: engkau akan mendapatiku.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
+     ]
+    },
     {
      "kata": [
       3,
       3
      ],
-     "penjelasan": "Menyandarkan janji kepada kehendak Allah.",
+     "penjelasan": "In sya'allahu berarti jika Allah menghendaki.",
      "rujukan": [
-      "saddi"
+      "saddi",
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      1
+     ],
+     "penjelasan": "Shabira berarti orang yang sabar atas apa yang kulihat darimu.",
+     "rujukan": [
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      4
+     ],
+     "penjelasan": "Wa la a'shi laka amra berarti aku tidak akan menentang perintahmu, sekalipun tidak sesuai keinginanku.",
+     "rujukan": [
+      "thabari",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Niat sabar perlu disertai pengakuan butuh kepada Allah.",
+   "tadabbur": "Ia bertekad kuat, tetapi menggantungkannya pada kehendak Allah.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: tekad berbeda dengan terwujudnya kesabaran."
+     "isi": "Musa menyanggupi dua hal: sabar dan taat. Ia mendahulukan kehendak Allah atas kesanggupannya.\n\nAs-Sa'di memberi catatan penting: ini tekad sebelum ujian datang. Tekad adalah satu hal, kesabaran saat kejadian adalah hal lain."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Kesabaran terjadi dengan kehendak Allah."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Bertekad sambil merasa butuh pertolongan lebih selamat daripada percaya diri semata."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Ayat 23–24 memerintahkan menyebut kehendak Allah pada rencana. Musa melakukannya di sini."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah kesabaran saya hanya kuat sebelum diuji?"
     },
     {
      "judul": "Amal",
-     "isi": "Ucapkan insya Allah setiap menyebut rencana."
+     "isi": "• Minta kesabaran kepada Allah sebelum memasuki urusan berat."
     }
    ]
   },
@@ -79,7 +133,7 @@
    "per_kata": [
     [
      1,
-     "ia berkata"
+     "dia berkata"
     ],
     [
      1,
@@ -91,11 +145,11 @@
     ],
     [
      1,
-     "maka janganlah"
+     "maka jangan"
     ],
     [
      1,
-     "engkau bertanya kepadaku"
+     "engkau menanyaiku"
     ],
     [
      1,
@@ -126,42 +180,82 @@
      "penjelasan"
     ]
    ],
-   "cue_arab": [4, 2],
-   "cue_makna": "Jangan bertanya dulu",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Jangan bertanya dahulu",
    "mufradat": [
     {
      "kata": [
-      9,
+      1,
+      3
+     ],
+     "penjelasan": "Qala fa inittaba'tani berarti ia berkata: jika engkau mengikutiku.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      4,
       4
      ],
-     "penjelasan": "Sampai aku sendiri yang menerangkannya.",
+     "penjelasan": "Fa la tas'alni 'an syai'in berarti jangan tanyakan sesuatu pun, yaitu memulai pertanyaan atau pengingkaran.",
      "rujukan": [
-      "muyassar",
       "saddi",
-      "katsir"
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      5
+     ],
+     "penjelasan": "Hatta uhditsa laka minhu dzikra berarti sampai aku sendiri menerangkannya kepadamu pada waktu yang tepat.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Dalam belajar ada waktu untuk bertanya dan waktu untuk menunggu.",
+   "tadabbur": "Ada ilmu yang hanya sampai kepada orang yang mau menunggu.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: Khidhr melarang mendahului bertanya dan berjanji akan menjelaskan hakikatnya."
+     "isi": "Guru menetapkan syarat: tidak memulai pertanyaan atau pengingkaran.\n\nAs-Sa'di menjelaskan bahwa larangan itu disertai janji: hakikat perkara akan diberitahukan pada waktunya."
     },
     {
-     "judul": "Sambungan",
-     "isi": "Syarat ini menjadi kunci tiga peristiwa berikutnya."
+     "judul": "Ma'rifatullah",
+     "isi": "Allah pun menampakkan hikmah pada waktu yang Dia kehendaki."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Menahan rasa ingin segera tahu melatih kerendahan hati."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya sering menyimpulkan sebelum penjelasan selesai?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Sepakati aturan belajar dengan guru dan patuhi."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: janji Musa dengan insya Allah, lalu syarat Khidhr.",
+  "ringkasan": "Musa berjanji akan sabar dengan kehendak Allah dan tidak menentang. Khidhr mensyaratkan agar Musa tidak bertanya sampai ia sendiri menerangkannya.",
   "muhasabah": [
-   "Janji apa yang perlu saya tepati?"
+   "Apakah saya menepati janji belajar saya?",
+   "Sudahkah saya menyandarkan tekad kepada Allah?"
   ],
   "amal": [
-   "Tepati satu janji yang tertunda."
+   "Ucapkan insya Allah pada satu janji dan tepati.",
+   "Dengarkan sampai selesai sebelum menyela.",
+   "Hafalkan ayat 69–70 dan sambungkan dengan ayat 65–68."
   ]
  }
 }

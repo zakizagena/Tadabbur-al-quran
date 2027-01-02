@@ -2,14 +2,14 @@
  "surah": 18,
  "dari": 50,
  "sampai": 51,
- "inti_tema": "Iblis durhaka dan menjadi musuh; tidak pantas ia dan keturunannya dijadikan pelindung selain Allah ﷻ.",
+ "inti_tema": "Iblis durhaka dan menjadi musuh manusia; ia tidak ikut mencipta apa pun sehingga tidak layak dijadikan pelindung.",
  "ayat": [
   {
    "no": 50,
    "per_kata": [
     [
      1,
-     "dan (ingatlah) ketika"
+     "dan ketika"
     ],
     [
      1,
@@ -21,7 +21,7 @@
     ],
     [
      1,
-     "sujudlah"
+     "sujudlah kalian"
     ],
     [
      1,
@@ -41,7 +41,7 @@
     ],
     [
      1,
-     "ia adalah"
+     "dia adalah"
     ],
     [
      1,
@@ -53,11 +53,11 @@
     ],
     [
      1,
-     "lalu ia durhaka"
+     "lalu dia durhaka"
     ],
     [
      1,
-     "dari"
+     "terhadap"
     ],
     [
      1,
@@ -65,11 +65,11 @@
     ],
     [
      1,
-     "Rabbnya"
+     "Tuhannya"
     ],
     [
      1,
-     "apakah kalian akan menjadikannya"
+     "apakah kalian menjadikannya"
     ],
     [
      1,
@@ -109,49 +109,142 @@
     ],
     [
      1,
-     "pengganti"
+     "sebagai pengganti"
     ]
    ],
-   "cue_arab": [12, 3],
-   "cue_makna": "Iblis durhaka",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Perintah sujud kepada Adam",
    "mufradat": [
+    {
+     "kata": [
+      1,
+      3
+     ],
+     "penjelasan": "Wa idz qulna lil-mala'ikah berarti ingatlah ketika Kami berfirman kepada para malaikat.",
+     "rujukan": [
+      "baghawi",
+      "thabari",
+      "muyassar"
+     ]
+    },
     {
      "kata": [
       4,
       2
      ],
-     "penjelasan": "Sujud penghormatan, bukan ibadah.",
+     "penjelasan": "Usjudu li Adam berarti sujudlah kepada Adam: penghormatan, bukan ibadah.",
      "rujukan": [
       "muyassar",
-      "saddi",
-      "katsir"
+      "katsir",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      3
+     ],
+     "penjelasan": "Fa sajadu illa Iblis berarti mereka sujud kecuali Iblis, yang menolak karena sombong dan dengki.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      3
+     ],
+     "penjelasan": "Kana minal-jinn berarti ia dari golongan jin. Al-Hasan: ia bukan malaikat; ada riwayat Ibnu Abbas yang berbeda.",
+     "rujukan": [
+      "baghawi"
      ]
     },
     {
      "kata": [
       12,
-      1
+      4
      ],
-     "penjelasan": "Fisq artinya keluar; di sini keluar dari ketaatan.",
+     "penjelasan": "Fa fasaqa 'an amri rabbih berarti keluar dari ketaatan kepada Tuhannya.",
+     "rujukan": [
+      "gharib",
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      16,
+      3
+     ],
+     "penjelasan": "A fa tattakhidzunahu wa dzurriyyatahu auliya' berarti apakah kalian menjadikan dia dan keturunannya pelindung.",
      "rujukan": [
       "muyassar",
-      "katsir"
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      19,
+      2
+     ],
+     "penjelasan": "Min duni berarti selain Aku.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      21,
+      3
+     ],
+     "penjelasan": "Wa hum lakum 'aduww berarti padahal mereka musuh kalian.",
+     "rujukan": [
+      "baghawi",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      24,
+      3
+     ],
+     "penjelasan": "Bi'sa lizh-zhalimina badala berarti amat buruk pengganti bagi orang zalim: setan sebagai ganti Ar-Rahman.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Menaati setan berarti memihak musuh sendiri.",
+   "tadabbur": "Mengikuti Iblis berarti memilih musuh sebagai pelindung.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Ibnu Katsir membawakan hadis dari Shahih Muslim (Aisyah): malaikat diciptakan dari cahaya, Iblis dari nyala api. Beliau juga mengingatkan bahwa banyak riwayat rinci tentang Iblis berasal dari Israiliyat."
+     "isi": "Allah mengingatkan permusuhan lama. Malaikat taat bersujud sebagai penghormatan kepada Adam, sedangkan Iblis menolak.\n\nIa dari golongan jin. Ibnu Katsir menjelaskan asal penciptaannya berbeda dari malaikat dan menyebut hadis Aisyah dalam Shahih Muslim bahwa malaikat dari cahaya, sedangkan Iblis dari nyala api.\n\nLalu datang teguran: mengapa musuh dijadikan pelindung? As-Sa'di menilai ayat ini mendorong manusia menganggap setan musuh dan menjelaskan sebabnya.\n\nSetan hanya menyuruh kepada keburukan, sedangkan seluruh kebahagiaan ada pada perwalian Allah."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah pelindung yang sebenarnya dan berhak ditaati."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Sombong dan hasad adalah pintu kedurhakaan."
+     "isi": "Sombong dan dengki adalah pintu kedurhakaan Iblis, sehingga keduanya perlu diwaspadai."
+    },
+    {
+     "judul": "Ibrah",
+     "isi": "• Satu perintah yang ditolak karena merasa lebih baik dapat menjatuhkan."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah ada perintah yang saya tolak karena gengsi?"
     },
     {
      "judul": "Amal",
-     "isi": "Baca ta'awudz saat muncul dorongan bermaksiat."
+     "isi": "• Lakukan satu ketaatan yang terasa merendahkan ego."
     }
    ]
   },
@@ -208,47 +301,108 @@
     ],
     [
      1,
-     "sebagai penolong"
+     "sebagai pembantu"
     ]
    ],
    "cue_arab": [
-    11,
+    1,
     3
    ],
-   "cue_makna": "Tak ikut mencipta",
+   "cue_makna": "Tidak menyaksikan penciptaan",
    "mufradat": [
     {
      "kata": [
-      13,
-      1
+      1,
+      2
      ],
-     "penjelasan": "Pembantu atau penolong.",
+     "penjelasan": "Ma asyhadtuhum berarti Aku tidak menghadirkan mereka.",
      "rujukan": [
-      "muyassar",
+      "baghawi",
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      3
+     ],
+     "penjelasan": "Khalqas-samawati wal-ardh berarti ketika menciptakan langit dan bumi.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      3
+     ],
+     "penjelasan": "Wa la khalqa anfusihim berarti tidak pula saat menciptakan diri mereka sendiri.",
+     "rujukan": [
+      "thabari",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      3
+     ],
+     "penjelasan": "Wa ma kuntu muttakhidza berarti Aku tidak menjadikan.",
+     "rujukan": [
+      "saddi",
       "katsir"
+     ]
+    },
+    {
+     "kata": [
+      12,
+      2
+     ],
+     "penjelasan": "Al-mudhillina 'adhuda berarti para penyesat sebagai pembantu. Malik: penolong.",
+     "rujukan": [
+      "katsir",
+      "baghawi",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Yang tidak ikut mencipta tidak berhak ditaati seperti Pencipta.",
+   "tadabbur": "Yang tidak mencipta apa pun tidak layak ditaati seperti Pencipta.",
    "mendalam": [
     {
-     "judul": "Ma'rifatullah",
-     "isi": "Allah sendirian mencipta dan mengatur, tanpa sekutu dan pembantu."
+     "judul": "Pesan Utama",
+     "isi": "Alasan larangan pada ayat 50 dijelaskan: setan tidak hadir saat langit, bumi, dan diri mereka diciptakan, apalagi membantu.\n\nIbnu Katsir menegaskan Allah sendiri yang mencipta dan mengatur, tanpa sekutu, menteri, atau penasihat. Mereka hanyalah hamba yang tidak memiliki apa pun.\n\nAs-Sa'di menambahkan bahwa para penyesat tidak patut diberi bagian dalam pengaturan, sebab mereka berusaha menyesatkan makhluk."
     },
     {
-     "judul": "Sambungan",
-     "isi": "Sambungan ayat 50: alasan mengapa Iblis tidak pantas dijadikan pelindung."
+     "judul": "Ma'rifatullah",
+     "isi": "Allah Esa dalam mencipta dan mengatur."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Tauhid membebaskan hati dari tunduk kepada yang tidak berkuasa."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Siapa yang saya ikuti padahal tidak membawa kepada Allah?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Saring satu sumber pengaruh yang menjauhkan dari taat."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: perintah sujud, Iblis durhaka, larangan menjadikannya pelindung, lalu alasannya.",
+  "ringkasan": "Malaikat sujud kepada Adam, Iblis dari golongan jin mendurhakai perintah. Allah menegur mereka yang menjadikan musuhnya sebagai pelindung, padahal ia tidak menyaksikan penciptaan apa pun.",
   "muhasabah": [
-   "Kebiasaan apa yang sebenarnya mengikuti ajakan setan?"
+   "Kepada siapa saya patuh saat perintah Allah terasa berat?",
+   "Apakah saya memperlakukan setan sebagai musuh?"
   ],
   "amal": [
-   "Putuskan satu pintu godaan hari ini."
+   "Baca ta'awudz saat muncul dorongan maksiat.",
+   "Tolak satu bisikan dengan segera berbuat taat.",
+   "Hafalkan ayat 50–51 dan sambungkan dengan ayat 49."
   ]
  }
 }

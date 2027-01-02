@@ -2,14 +2,14 @@
  "surah": 18,
  "dari": 86,
  "sampai": 88,
- "inti_tema": "Di arah barat, Dzulqarnain memutuskan dengan adil: hukuman bagi yang zalim, kemudahan bagi yang beriman.",
+ "inti_tema": "Kekuasaan dijalankan dengan adil: yang zalim dihukum, yang beriman dibalas baik dan dimudahkan.",
  "ayat": [
   {
    "no": 86,
    "per_kata": [
     [
      1,
-     "sehingga"
+     "hingga"
     ],
     [
      1,
@@ -73,7 +73,7 @@
     ],
     [
      1,
-     "boleh"
+     "boleh jadi"
     ],
     [
      1,
@@ -85,7 +85,7 @@
     ],
     [
      1,
-     "dan boleh"
+     "atau"
     ],
     [
      1,
@@ -93,11 +93,11 @@
     ],
     [
      1,
-     "engkau mengambil"
+     "engkau berlaku"
     ],
     [
      1,
-     "terhadap mereka"
+     "kepada mereka"
     ],
     [
      1,
@@ -105,36 +105,112 @@
     ]
    ],
    "cue_arab": [
-    3,
+    1,
     3
    ],
-   "cue_makna": "Sampai ke arah barat",
+   "cue_makna": "Sampai di ufuk barat",
    "mufradat": [
     {
      "kata": [
-      10,
-      1
+      1,
+      5
      ],
-     "penjelasan": "Berlumpur hitam; ada pula qiraat \"hamiyah\" (panas). Ibnu Katsir: keduanya tidak bertentangan.",
+     "penjelasan": "Hatta idza balagha maghribasy-syams berarti hingga sampai di ujung barat tempat matahari terbenam. Ibnu Katsir: ujung bumi yang bisa dilalui, bukan tempat matahari di langit.",
+     "rujukan": [
+      "katsir",
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      2
+     ],
+     "penjelasan": "Wajadaha taghrubu berarti ia mendapatinya terbenam menurut pandangan mata.",
      "rujukan": [
       "muyassar",
-      "katsir"
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      3
+     ],
+     "penjelasan": "Fi 'ainin hami'ah berarti di mata air berlumpur hitam. Ada bacaan hamiyah, artinya panas; Ath-Thabari membenarkan keduanya.",
+     "rujukan": [
+      "gharib",
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      3
+     ],
+     "penjelasan": "Wa wajada 'indaha qauma berarti ia menjumpai suatu kaum di sana.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      14,
+      3
+     ],
+     "penjelasan": "Qulna ya dzal-qarnain berarti Kami berfirman: wahai Dzulqarnain.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      17,
+      3
+     ],
+     "penjelasan": "Imma an tu'adzdziba berarti engkau boleh menghukum, dengan bunuh, tawan, atau lainnya bila mereka menolak tauhid.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      20,
+      5
+     ],
+     "penjelasan": "Wa imma an tattakhidza fihim husna berarti atau berbuat baik, dengan mengajari petunjuk.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
      ]
     }
    ],
-   "tadabbur": "Dalam pandangan mata, matahari tampak tenggelam di air, sebagaimana dilihat orang di tepi laut.",
+   "tadabbur": "Kekuatan diuji saat ada pilihan untuk berbuat sesuka hati.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Ibnu Katsir: ia sampai ke ujung bumi arah barat, bukan ke tempat matahari di langit."
+     "isi": "Perjalanan pertama sampai ke ujung barat. As-Sa'di menjelaskan bahwa orang yang di depannya terbentang air akan melihat matahari seakan tenggelam ke dalamnya. Itu gambaran penglihatan, bukan berarti matahari masuk ke bumi.\n\nDi sana ada suatu kaum, dan Dzulqarnain diberi dua pilihan: menghukum atau berbuat baik.\n\nAs-Sa'di memahami bahwa mereka kafir atau fasik, dan bahwa pilihan ini menuntut kebijakan yang sesuai syariat."
     },
     {
-     "judul": "Pesan Utama",
-     "isi": "As-Sa'di: rincian sarananya tidak dijelaskan wahyu, sehingga kita tidak menambahinya dengan cerita Israiliyat."
+     "judul": "Ma'rifatullah",
+     "isi": "Allah menguji penguasa dengan wewenang yang Dia berikan."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Pemegang kuasa perlu takut berbuat zalim."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Saat berkuasa atas seseorang, ke arah mana saya condong?"
     },
     {
      "judul": "Amal",
-     "isi": "Jangan menyebarkan cerita tambahan yang tidak jelas sumbernya."
+     "isi": "• Sebelum memutuskan sesuatu yang menyangkut orang lain, timbang adilnya lebih dahulu."
     }
    ]
   },
@@ -179,7 +255,7 @@
     ],
     [
      1,
-     "Rabbnya"
+     "Tuhannya"
     ],
     [
      1,
@@ -195,33 +271,85 @@
     ]
    ],
    "cue_arab": [
-    2,
+    1,
     3
    ],
-   "cue_makna": "Adapun yang zalim",
+   "cue_makna": "Hukuman bagi yang zalim",
    "mufradat": [
     {
      "kata": [
-      4,
-      1
+      1,
+      4
      ],
-     "penjelasan": "Zalim di sini: tetap dalam kufur dan syirik.",
+     "penjelasan": "Qala amma man zhalama berarti adapun yang zalim, yaitu kafir.",
      "rujukan": [
+      "baghawi",
       "muyassar",
       "saddi",
-      "katsir"
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      2
+     ],
+     "penjelasan": "Fa saufa nu'adzdzibuhu berarti kami akan menghukumnya di dunia.",
+     "rujukan": [
+      "baghawi",
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      4
+     ],
+     "penjelasan": "Tsumma yuraddu ila rabbih berarti kemudian ia dikembalikan kepada Tuhannya di akhirat.",
+     "rujukan": [
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      3
+     ],
+     "penjelasan": "Fa yu'adzdzibuhu 'adzaban nukra berarti Allah mengazabnya dengan azab yang dahsyat di Jahanam.",
+     "rujukan": [
+      "baghawi",
+      "muyassar",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Hukuman dunia tidak menghapus pertanggungjawaban di akhirat.",
+   "tadabbur": "Ia tahu bahwa hukumannya bukan yang terakhir.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Keadilan pemimpin: tegas kepada pelaku kezaliman."
+     "isi": "Dzulqarnain menetapkan sikap yang jelas terhadap yang zalim. Ia menghukumnya di dunia.\n\nIa juga mengingat bahwa orang itu akan kembali kepada Tuhannya. As-Sa'di menyebutnya dua hukuman: dunia dan akhirat."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah hakim terakhir yang tidak luput dari-Nya satu kezaliman."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Ingat akhirat membuat hukuman tidak lahir dari dendam."
+    },
+    {
+     "judul": "Ibrah",
+     "isi": "• Syirik dan kekafiran adalah kezaliman paling besar."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Kezaliman apa yang masih saya anggap ringan?"
     },
     {
      "judul": "Amal",
-     "isi": "Tinggalkan satu perbuatan yang merugikan orang lain."
+     "isi": "• Kembalikan satu hak orang yang masih tertahan."
     }
    ]
   },
@@ -254,7 +382,7 @@
     ],
     [
      1,
-     "balasan"
+     "sebagai balasan"
     ],
     [
      1,
@@ -281,45 +409,83 @@
      "yang mudah"
     ]
    ],
-   "cue_arab": [1, 3],
-   "cue_makna": "Adapun yang beriman",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Balasan bagi yang beriman",
    "mufradat": [
     {
      "kata": [
-      13,
-      1
+      1,
+      5
      ],
-     "penjelasan": "Kemudahan: perkataan lembut dan perlakuan yang baik.",
+     "penjelasan": "Wa amma man amana wa 'amila shaliha berarti adapun yang beriman, mentauhidkan Allah, dan taat.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      3
+     ],
+     "penjelasan": "Fa lahu jaza'anil-husna berarti baginya balasan terbaik, yaitu surga.",
+     "rujukan": [
+      "baghawi",
+      "muyassar",
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      5
+     ],
+     "penjelasan": "Wa sanaqulu lahu min amrina yusra berarti kami akan bertutur lembut dan memudahkan urusannya.",
      "rujukan": [
       "muyassar",
       "saddi"
      ]
     }
    ],
-   "tadabbur": "Orang baik didukung dengan kemudahan dan tutur yang baik.",
+   "tadabbur": "Orang baik tidak hanya aman dari hukuman; ia diperlakukan dengan lembut.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: menunjukkan ia raja yang saleh dan adil, memperlakukan tiap orang sesuai keadaannya."
+     "isi": "Bagi yang beriman dan beramal saleh ada balasan terbaik di sisi Allah.\n\nDzulqarnain menambahkan perlakuannya sendiri: ucapan yang baik dan urusan yang dimudahkan.\n\nAs-Sa'di memandang sikap ini sebagai tanda bahwa ia raja yang saleh, adil, dan berilmu."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah membalas iman dan amal dengan kebaikan yang lebih besar."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Kebaikan orang perlu disambut dengan kelembutan."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Apakah saya adil kepada orang di bawah tanggung jawab saya?"
+     "isi": "• Apakah saya lebih cepat menegur daripada menghargai?"
     },
     {
      "judul": "Amal",
-     "isi": "Puji dan permudah orang yang berbuat baik."
+     "isi": "• Mudahkan satu urusan orang yang jujur dan baik."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: sampai di barat, diberi pilihan, sikap kepada yang zalim, lalu kepada yang beriman.",
+  "ringkasan": "Di ujung barat Dzulqarnain menjumpai suatu kaum. Ia diberi pilihan menghukum atau berbuat baik, lalu menetapkan hukuman bagi yang zalim dan kebaikan bagi yang beriman.",
   "muhasabah": [
-   "Apakah saya membalas kebaikan dengan kemudahan?"
+   "Apakah saya adil kepada orang yang berada di bawah saya?",
+   "Apakah ucapan saya memudahkan orang yang berbuat baik?"
   ],
   "amal": [
-   "Ucapkan satu perkataan yang memudahkan orang lain."
+   "Beri penghargaan yang nyata kepada seseorang yang berbuat baik.",
+   "Tegur kesalahan secara adil, tanpa berlebihan.",
+   "Hafalkan ayat 86–88 dan sambungkan dengan ayat 83–85."
   ]
  }
 }

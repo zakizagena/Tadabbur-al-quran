@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 47,
  "sampai": 48,
- "inti_tema": "Pada hari Kiamat bumi diratakan dan seluruh manusia dihadapkan kepada Allah ﷻ tanpa membawa apa pun selain amal.",
+ "inti_tema": "Gunung diperjalankan, seluruh manusia dikumpulkan dan dihadapkan kepada Allah tanpa membawa apa pun.",
  "ayat": [
   {
    "no": 47,
@@ -13,7 +13,7 @@
     ],
     [
      1,
-     "Kami jalankan"
+     "Kami perjalankan"
     ],
     [
      1,
@@ -29,7 +29,7 @@
     ],
     [
      1,
-     "rata (tampak jelas)"
+     "tampak rata"
     ],
     [
      1,
@@ -52,46 +52,94 @@
      "seorang pun"
     ]
    ],
-   "cue_arab": [1, 3],
-   "cue_makna": "Gunung dijalankan",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Hari gunung diperjalankan",
    "mufradat": [
     {
      "kata": [
-      2,
+      1,
       2
      ],
-     "penjelasan": "Gunung-gunung disingkirkan dari tempatnya.",
+     "penjelasan": "Wa yauma nusayyiru berarti pada hari Kami memperjalankan. Al-Muyassar dan As-Sa'di: menghilangkannya dari tempatnya.",
      "rujukan": [
       "muyassar",
+      "saddi",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      1
+     ],
+     "penjelasan": "Al-jibal berarti gunung-gunung. As-Sa'di: menjadi tumpukan, lalu seperti bulu, lalu lenyap.",
+     "rujukan": [
       "saddi",
       "katsir"
      ]
     },
     {
      "kata": [
-      6,
+      4,
+      3
+     ],
+     "penjelasan": "Wa taral-ardha barizah berarti engkau melihat bumi tampak terbuka, tanpa gunung, pohon, atau tempat berlindung.",
+     "rujukan": [
+      "baghawi",
+      "katsir",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      7,
       1
      ],
-     "penjelasan": "Tampak terbuka; tidak ada bangunan, pohon, atau tempat berlindung.",
+     "penjelasan": "Wa hasyarnahum berarti Kami kumpulkan mereka ke tempat hisab, yang awal dan yang akhir.",
      "rujukan": [
       "muyassar",
-      "katsir"
+      "saddi",
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      4
+     ],
+     "penjelasan": "Fa lam nughadir minhum ahada berarti tidak Kami tinggalkan seorang pun dari mereka.",
+     "rujukan": [
+      "gharib",
+      "thabari",
+      "baghawi"
      ]
     }
    ],
-   "tadabbur": "Yang hari ini tampak paling kokoh pun akan disingkirkan.",
+   "tadabbur": "Tidak ada tempat bersembunyi dan tidak ada yang terlewat.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Setelah perumpamaan dunia yang fana, disebut hari ketika dunia benar-benar berakhir."
+     "isi": "Dari layunya dunia, pembicaraan berpindah ke akhirnya. Gunung yang tampak kokoh diperjalankan dan hilang.\n\nBumi menjadi terbuka. Ibnu Katsir menerangkan bahwa tidak ada lagi tanda atau tempat yang menyembunyikan seseorang, semua makhluk tampak di hadapan Tuhannya.\n\nSemua dikumpulkan. As-Sa'di menyebut Allah menghimpun mereka dari padang dan dasar laut setelah tercerai-berai, lalu menciptakan mereka kembali."
     },
     {
      "judul": "Ma'rifatullah",
-     "isi": "Allah Mahakuasa mengumpulkan yang awal dan yang akhir tanpa terlewat seorang pun."
+     "isi": "Allah Maha Kuasa dan ilmu-Nya meliputi. Tidak ada satu pun yang luput."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Kesadaran bahwa tidak ada tempat bersembunyi menumbuhkan kejujuran saat sendirian."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apa yang saya sembunyikan dan akan tampak pada hari itu?"
     },
     {
      "judul": "Amal",
-     "isi": "Saat melihat gunung, ingatlah hari ini dan berzikirlah."
+     "isi": "• Tinggalkan satu kebiasaan yang hanya dilakukan diam-diam."
     }
    ]
   },
@@ -108,11 +156,11 @@
     ],
     [
      1,
-     "Rabbmu"
+     "Tuhanmu"
     ],
     [
      1,
-     "berbaris"
+     "dengan berbaris"
     ],
     [
      1,
@@ -144,7 +192,7 @@
     ],
     [
      1,
-     "kalian mengira"
+     "kalian menyangka"
     ],
     [
      1,
@@ -152,7 +200,7 @@
     ],
     [
      1,
-     "Kami tetapkan"
+     "Kami jadikan"
     ],
     [
      1,
@@ -163,55 +211,121 @@
      "waktu yang dijanjikan"
     ]
    ],
-   "cue_arab": [6, 3],
-   "cue_makna": "Datang seperti awal diciptakan",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Dihadapkan dengan berbaris",
    "mufradat": [
+    {
+     "kata": [
+      1,
+      3
+     ],
+     "penjelasan": "Wa 'uridhu 'ala rabbika berarti mereka dihadapkan kepada Tuhanmu.",
+     "rujukan": [
+      "muyassar",
+      "saddi",
+      "thabari"
+     ]
+    },
     {
      "kata": [
       4,
       1
      ],
-     "penjelasan": "Berbaris; Ibnu Katsir: bisa satu saf atau beberapa saf.",
+     "penjelasan": "Shaffa berarti berbaris. Al-Baghawi: bershaf-shaf, berkelompok-kelompok.",
      "rujukan": [
-      "katsir"
+      "baghawi",
+      "muyassar"
      ]
     },
     {
      "kata": [
-      16,
-      1
+      5,
+      2
      ],
-     "penjelasan": "Waktu yang dijanjikan untuk dibangkitkan dan dibalas.",
+     "penjelasan": "Laqad ji'tumuna berarti sungguh kalian telah datang kepada Kami.",
+     "rujukan": [
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      4
+     ],
+     "penjelasan": "Kama khalaqnakum awwala marrah berarti seperti Kami ciptakan pertama kali: tanpa harta, keluarga, dan kerabat; hanya amal.",
+     "rujukan": [
+      "saddi",
+      "muyassar",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      2
+     ],
+     "penjelasan": "Bal za'amtum berarti bahkan kalian dahulu menyangka. Ditujukan kepada pengingkar kebangkitan.",
+     "rujukan": [
+      "baghawi",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      13,
+      4
+     ],
+     "penjelasan": "Allan naj'ala lakum mau'ida berarti Kami tidak menetapkan bagi kalian waktu yang dijanjikan.",
      "rujukan": [
       "muyassar",
-      "saddi"
+      "saddi",
+      "baghawi"
      ]
     }
    ],
-   "tadabbur": "Semua yang dibanggakan di dunia ditinggalkan; yang dibawa hanya amal.",
+   "tadabbur": "Datang sendirian, seperti lahir. Yang ikut hanya amal.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: datang tanpa harta, keluarga, dan kabilah."
+     "isi": "Manusia dihadapkan kepada Allah dalam barisan. As-Sa'di menjelaskan bahwa amal mereka diperiksa dan diputuskan dengan hukum yang adil.\n\nMereka datang seperti pertama diciptakan. Harta, anak, dan pengikut yang dibanggakan pemilik kebun tidak dibawa.\n\nLalu ditegur orang yang dahulu menyangka tidak ada hari perjanjian. As-Sa'di menyebut kini mereka menyaksikan dan merasakannya sendiri."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah hakim yang adil dan menepati janji."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Bayangan berdiri di hadapan Allah melembutkan hati yang keras."
+     "isi": "Yakin kepada pertemuan dengan Allah membuat gelar dan harta tampak kecil."
     },
     {
-     "judul": "Sambungan",
-     "isi": "Bandingkan dengan pemilik kebun yang membanggakan harta dan pengikut di ayat 34."
+     "judul": "Kaitan Ayat",
+     "isi": "Ayat 46 menyebut harta dan anak sebagai perhiasan dunia. Ayat ini menunjukkan manusia datang tanpanya."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Bila datang sendirian hari ini, apa yang saya punya?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Tunaikan satu kewajiban yang tertunda kepada Allah atau manusia."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: gunung, bumi, dikumpulkan, dihadapkan berbaris, teguran bagi pengingkar.",
+  "ringkasan": "Pada hari itu gunung-gunung diperjalankan, bumi tampak rata, dan tidak seorang pun tertinggal. Mereka berbaris menghadap Allah sebagaimana saat pertama diciptakan.",
   "muhasabah": [
-   "Apa bekal yang benar-benar akan saya bawa?"
+   "Apa yang akan saya bawa saat dikumpulkan?",
+   "Apakah saya hidup seperti orang yang yakin akan dihadapkan?"
   ],
   "amal": [
-   "Tambahkan satu amal yang hanya diketahui Allah."
+   "Siapkan satu amal yang bisa dibawa.",
+   "Baca ayat-ayat tentang Kiamat dengan pelan.",
+   "Hafalkan ayat 47–48 dan sambungkan dengan ayat 45–46."
   ]
  }
 }

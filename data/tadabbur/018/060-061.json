@@ -2,14 +2,14 @@
  "surah": 18,
  "dari": 60,
  "sampai": 61,
- "inti_tema": "Nabi Musa a.s. bertekad menempuh perjalanan jauh untuk menuntut ilmu.",
+ "inti_tema": "Tekad kuat menuntut ilmu membawa Nabi Musa berjalan jauh sampai tanda yang dijanjikan terjadi.",
  "ayat": [
   {
    "no": 60,
    "per_kata": [
     [
      1,
-     "dan (ingatlah) ketika"
+     "dan ketika"
     ],
     [
      1,
@@ -21,7 +21,7 @@
     ],
     [
      1,
-     "kepada pemuda pembantunya"
+     "kepada pembantunya"
     ],
     [
      1,
@@ -37,11 +37,11 @@
     ],
     [
      1,
-     "aku tiba"
+     "aku mencapai"
     ],
     [
      1,
-     "di pertemuan"
+     "pertemuan"
     ],
     [
      1,
@@ -60,15 +60,53 @@
      "bertahun-tahun"
     ]
    ],
-   "cue_arab": [5, 3],
-   "cue_makna": "Tekad mencari ilmu",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Tekad Musa berjalan",
    "mufradat": [
     {
      "kata": [
-      9,
+      1,
+      3
+     ],
+     "penjelasan": "Wa idz qala Musa berarti ingatlah ketika Musa berkata.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      1
+     ],
+     "penjelasan": "Lifatahu berarti kepada pembantunya, yaitu Yusya' bin Nun.",
+     "rujukan": [
+      "saddi",
+      "katsir",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      5,
       2
      ],
-     "penjelasan": "Tempat yang diberitahukan kepada Musa bahwa di sana ada hamba yang memiliki ilmu yang tidak ia miliki.",
+     "penjelasan": "La abrahu berarti aku tidak akan berhenti berjalan.",
+     "rujukan": [
+      "muyassar",
+      "katsir",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      2
+     ],
+     "penjelasan": "Hatta ablugha berarti sampai aku mencapai.",
      "rujukan": [
       "muyassar",
       "saddi"
@@ -76,29 +114,50 @@
     },
     {
      "kata": [
-      13,
-      1
+      9,
+      2
      ],
-     "penjelasan": "Waktu yang sangat panjang; ada riwayat salaf yang berbeda tentang ukurannya.",
+     "penjelasan": "Majma'al-bahrain berarti pertemuan dua laut. As-Sa'di: tempat yang diwahyukan untuk bertemu hamba yang berilmu. Letak pastinya diperselisihkan.",
+     "rujukan": [
+      "saddi",
+      "katsir"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      3
+     ],
+     "penjelasan": "Au amdhiya huquba berarti atau aku terus berjalan dalam waktu yang lama. Ada yang memaknai huqub delapan puluh tahun.",
      "rujukan": [
       "muyassar",
-      "katsir"
+      "gharib",
+      "katsir",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Ilmu dicari dengan tekad, bukan menunggu datang.",
+   "tadabbur": "Seorang nabi besar rela berjalan sejauh apa pun untuk satu ilmu yang belum ia punya.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Ibnu Katsir membawakan hadis Bukhari dari Ubay bin Ka'b: Musa ditanya siapa yang paling berilmu, lalu ditegur karena tidak mengembalikan ilmu kepada Allah."
+     "isi": "Kisah ini berawal dari teguran ilmu. Dalam hadis Ubay bin Ka'ab yang diriwayatkan Al-Bukhari dan dinukil Ibnu Katsir, Musa ditanya siapa manusia paling berilmu, lalu menjawab dirinya. Allah menegurnya karena tidak mengembalikan ilmu kepada-Nya, dan mewahyukan bahwa ada hamba-Nya yang memiliki ilmu yang tidak ia miliki.\n\nMaka Musa berangkat bersama pembantunya dengan tekad tidak berhenti sebelum sampai. As-Sa'di menyebut kerinduan pada kebaikan yang mendorong ucapan itu, dan tekadnya benar-benar dijalankan.\n\nLetak pertemuan dua laut disebut berbeda-beda oleh para mufasir. Pelajarannya tidak bergantung pada kepastian tempat itu."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah pemilik seluruh ilmu dan membagikannya kepada siapa yang Dia kehendaki."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Kerinduan kepada ilmu membuat jarak terasa ringan."
+     "isi": "Rendah hati adalah pintu ilmu. Merasa paling tahu menutupnya."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Kapan terakhir saya berkata Allahu a'lam dengan jujur?\n• Apakah saya malu belajar dari orang yang kurang dikenal?"
     },
     {
      "judul": "Amal",
-     "isi": "Tetapkan satu target belajar dan jangan berhenti sebelum tercapai."
+     "isi": "• Hadiri atau simak satu majelis ilmu pekan ini."
     }
    ]
   },
@@ -115,7 +174,7 @@
     ],
     [
      1,
-     "di pertemuan"
+     "pertemuan"
     ],
     [
      1,
@@ -147,48 +206,96 @@
     ],
     [
      1,
-     "dengan menerobos"
+     "seperti lorong"
     ]
    ],
    "cue_arab": [
-    5,
-    2
+    1,
+    3
    ],
    "cue_makna": "Ikan yang terlupa",
    "mufradat": [
     {
      "kata": [
-      11,
-      1
+      1,
+      4
      ],
-     "penjelasan": "Seperti lorong; ikan itu masuk ke laut dan hidup dengan izin Allah.",
+     "penjelasan": "Fa lamma balagha majma'a bainihima berarti ketika keduanya sampai di pertemuan dua laut.",
      "rujukan": [
-      "muyassar",
       "saddi",
-      "katsir"
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      2
+     ],
+     "penjelasan": "Nasiya hutahuma berarti keduanya lupa pada ikan mereka. Al-Baghawi dan Ath-Thabari: pembawanya satu orang, tetapi bekal itu milik berdua.",
+     "rujukan": [
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      2
+     ],
+     "penjelasan": "Fattakhadza sabilahu berarti ikan itu mengambil jalannya.",
+     "rujukan": [
+      "gharib",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      3
+     ],
+     "penjelasan": "Fil-bahri saraba berarti di laut sebagai jalan terusan. As-Sa'di: ini termasuk tanda kekuasaan Allah.",
+     "rujukan": [
+      "gharib",
+      "saddi",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Hal yang tampak seperti kelalaian bisa menjadi tanda yang Allah tunjukkan.",
+   "tadabbur": "Tanda yang ditunggu datang, tetapi terlewat karena lupa.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Hilangnya ikan adalah tanda tempat hamba yang dicari."
+     "isi": "Ikan yang dibawa sebagai bekal menjadi tanda. Dalam hadis Al-Bukhari, Musa diberi tahu bahwa di tempat ikan itu hilang, di sanalah hamba yang dicari.\n\nDi dekat batu ikan itu bergerak hidup kembali dengan izin Allah lalu masuk ke laut, meninggalkan jalan seperti lorong."
     },
     {
-     "judul": "Sambungan",
-     "isi": "Ayat 60 tekad sampai ke pertemuan dua laut, ayat 61 sampai lalu lupa ikan."
+     "judul": "Ma'rifatullah",
+     "isi": "Allah mampu menghidupkan yang mati dan mengatur petunjuk lewat hal yang sederhana."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Lupa adalah sifat manusia. Pengingat dan bantuan Allah selalu diperlukan."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah ada tanda atau nasihat yang sering saya lewatkan?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Catat pelajaran penting segera agar tidak terlupa."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: tekad Musa, sampai di pertemuan dua laut, ikan terlupa dan masuk ke laut.",
+  "ringkasan": "Nabi Musa bertekad tidak berhenti sebelum sampai di pertemuan dua laut. Di sana keduanya lupa pada ikan mereka, dan ikan itu mengambil jalan ke laut.",
   "muhasabah": [
-   "Seberapa jauh saya mau berusaha demi ilmu?"
+   "Sejauh apa saya mau berjuang demi ilmu?",
+   "Apakah saya merasa sudah cukup tahu?"
   ],
   "amal": [
-   "Jadwalkan satu majelis ilmu pekan ini."
+   "Tetapkan satu ilmu yang akan dipelajari dan jadwalnya.",
+   "Hafalkan ayat 60–61 dan sambungkan dengan ayat 58–59."
   ]
  }
 }

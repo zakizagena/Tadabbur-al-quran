@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 25,
  "sampai": 26,
- "inti_tema": "Lama tinggal di gua dikabarkan Allah ﷻ, yang ilmu, penglihatan, pendengaran, dan hukum-Nya sempurna tanpa sekutu.",
+ "inti_tema": "Para pemuda tinggal tiga ratus tahun ditambah sembilan; ilmu gaib, perlindungan, dan keputusan hanya milik Allah ﷻ.",
  "ayat": [
   {
    "no": 25,
@@ -41,35 +41,101 @@
     ]
    ],
    "cue_arab": [
-    4,
-    3
+    1,
+    2
    ],
-   "cue_makna": "Tiga ratus tambah sembilan",
+   "cue_makna": "Tiga ratus tahun lebih",
    "mufradat": [
     {
      "kata": [
-      7,
+      1,
+      1
+     ],
+     "penjelasan": "Wa labitsu berarti dan mereka tinggal. Al-Muyassar: mereka berdiam di gua dalam keadaan tidur.",
+     "rujukan": [
+      "muyassar",
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      2,
       2
      ],
-     "penjelasan": "Tambahan sembilan. Ibnu Katsir: 309 tahun hijriah (qamariah) setara 300 tahun syamsiah.",
+     "penjelasan": "Fi kahfihim berarti di dalam gua mereka. Ibnu Katsir: sejak ditidurkan sampai dibangunkan dan diperlihatkan kepada manusia.",
      "rujukan": [
+      "katsir",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      2
+     ],
+     "penjelasan": "Tsalatsa mi'atin berarti tiga ratus.",
+     "rujukan": [
+      "muyassar",
       "katsir"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      1
+     ],
+     "penjelasan": "Sinina berarti tahun-tahun. Al-Baghawi dan Ibnu Qutaibah: penyebutan ini menerangkan bahwa hitungannya tahun, bukan hari atau bulan.",
+     "rujukan": [
+      "baghawi",
+      "gharib"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      1
+     ],
+     "penjelasan": "Wazdadu berarti dan mereka menambah, yaitu ada kelebihan atas tiga ratus itu.",
+     "rujukan": [
+      "katsir",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      1
+     ],
+     "penjelasan": "Tis'a berarti sembilan, yaitu sembilan tahun. Ibnu Katsir: tiga ratus tahun syamsiyah setara tiga ratus sembilan tahun qamariyah.",
+     "rujukan": [
+      "katsir",
+      "baghawi",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Rentang yang sangat panjang terasa sehari bagi mereka; umur berlalu lebih cepat daripada yang disangka.",
+   "tadabbur": "Waktu yang bagi mereka terasa sehari ternyata berabad-abad. Hitungan yang pasti datang dari Allah ﷻ.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Muyassar dan As-Sa'di: mereka tinggal 309 tahun. Qatadah memandangnya ucapan Ahli Kitab, tetapi Ibnu Katsir dan Ibnu Jarir menguatkan bahwa ini kabar dari Allah."
+     "isi": "Pertanyaan tentang lamanya tinggal, yang pada ayat 19 dijawab para pemuda dengan dugaan, di sini mendapat angka yang jelas: tiga ratus tahun ditambah sembilan. As-Sa'di menjelaskan bahwa Allah memberitahukannya setelah melarang bertanya kepada Ahli Kitab.\n\nQatadah memandang angka ini sebagai ucapan Ahli Kitab, karena ayat sesudahnya menyerahkan ilmu kepada Allah. Ath-Thabari, Ibnu Katsir, dan Al-Baghawi menguatkan bahwa ini berita dari Allah sendiri. Itulah yang tampak dari susunan ayat.\n\nTentang tambahan sembilan, Ibnu Katsir menjelaskan bahwa selisih antara kalender matahari dan bulan sekitar tiga tahun setiap seratus tahun."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah menguasai waktu. Yang tersembunyi dari para pemuda itu sendiri diketahui-Nya dengan pasti."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Waktu dapat berlalu jauh lebih cepat daripada yang disadari. Hati yang ingat hal ini menghargai umur."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Untuk apa tahun-tahun saya berlalu?"
+     "isi": "• Apa yang sudah saya isi dalam tahun-tahun yang berlalu?\n• Apakah saya menunda kebaikan seolah waktu masih panjang?"
     },
     {
      "judul": "Amal",
-     "isi": "Tentukan target hafalan pekan ini dan jalankan hari ini."
+     "isi": "• Tetapkan satu kebaikan yang dikerjakan rutin mulai hari ini.\n• Syukuri umur dengan satu amal yang sempat dilakukan sekarang."
     }
    ]
   },
@@ -90,11 +156,11 @@
     ],
     [
      1,
-     "berapa lama"
+     "tentang"
     ],
     [
      1,
-     "mereka tinggal"
+     "lamanya mereka tinggal"
     ],
     [
      1,
@@ -102,11 +168,11 @@
     ],
     [
      1,
-     "yang gaib"
+     "perkara gaib"
     ],
     [
      1,
-     "di langit"
+     "langit"
     ],
     [
      1,
@@ -118,7 +184,7 @@
     ],
     [
      1,
-     "(milik)-Nya"
+     "-Nya"
     ],
     [
      1,
@@ -142,7 +208,7 @@
     ],
     [
      1,
-     "satu pun"
+     "seorang pun"
     ],
     [
      1,
@@ -154,7 +220,7 @@
     ],
     [
      1,
-     "Dia menyekutukan"
+     "Dia mengambil sekutu"
     ],
     [
      1,
@@ -162,7 +228,7 @@
     ],
     [
      1,
-     "hukum-Nya"
+     "keputusan-Nya"
     ],
     [
      1,
@@ -173,70 +239,124 @@
     1,
     3
    ],
-   "cue_makna": "Allah lebih tahu",
+   "cue_makna": "Tiada sekutu dalam keputusan-Nya",
    "mufradat": [
     {
      "kata": [
-      10,
+      1,
       3
      ],
-     "penjelasan": "Ungkapan takjub atas sempurnanya penglihatan dan pendengaran Allah.",
+     "penjelasan": "Qulillahu a'lamu berarti katakanlah: Allah lebih mengetahui. Ibnu Katsir: bila ditanya tentang hal yang tidak ada ilmu dan wahyunya, jangan mendahului.",
      "rujukan": [
+      "katsir",
       "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      2
+     ],
+     "penjelasan": "Bima labitsu berarti tentang lamanya mereka tinggal. Al-Baghawi: bila mereka membantahmu tentangnya, Allah lebih tahu daripada mereka.",
+     "rujukan": [
+      "baghawi",
+      "gharib",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      4
+     ],
+     "penjelasan": "Lahu ghaibus-samawati wal-ardh berarti milik-Nya perkara gaib di langit dan bumi. Tidak ada yang tersembunyi dari pengetahuan-Nya.",
+     "rujukan": [
+      "baghawi",
+      "thabari",
       "saddi",
       "katsir"
      ]
     },
     {
      "kata": [
-      18,
-      1
+      10,
+      3
      ],
-     "penjelasan": "Pelindung yang mengurus.",
+     "penjelasan": "Abshir bihi wa asmi' berarti alangkah terang penglihatan-Nya dan alangkah tajam pendengaran-Nya. Bentuk takjub sebagai pujian yang sangat tinggi.",
      "rujukan": [
+      "thabari",
       "muyassar",
-      "saddi"
+      "saddi",
+      "baghawi",
+      "gharib"
      ]
     },
     {
      "kata": [
-      22,
-      1
+      13,
+      6
      ],
-     "penjelasan": "Hukum-Nya. As-Sa'di: mencakup ketetapan takdir dan syariat.",
+     "penjelasan": "Ma lahum min dunihi min waliyy berarti tidak ada bagi mereka pelindung selain Dia. As-Sa'di: Dia yang mengurus Ashhabul Kahfi dengan kelembutan-Nya.",
      "rujukan": [
-      "saddi"
+      "saddi",
+      "thabari",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      19,
+      5
+     ],
+     "penjelasan": "Wa la yusyriku fi hukmihi ahada berarti dan Dia tidak mengambil seorang pun sebagai sekutu dalam keputusan-Nya. As-Sa'di: mencakup ketetapan takdir dan hukum syariat.",
+     "rujukan": [
+      "saddi",
+      "katsir",
+      "muyassar",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Dia yang melihat dan mendengar segalanya, maka cukuplah Dia sebagai pelindung.",
+   "tadabbur": "Ilmu, penglihatan, pendengaran, perlindungan, dan hukum semuanya milik Allah ﷻ semata. Kepada-Nya perkara gaib diserahkan.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Perkara gaib hanya diketahui lewat wahyu."
+     "isi": "Setelah menyebut lamanya tinggal, ayat ini memerintahkan mengembalikan ilmunya kepada Allah. Ath-Thabari menjelaskan bahwa angka pada ayat 25 adalah masa sampai mereka dibangunkan dan ditemukan, sedangkan masa setelah mereka wafat hanya Allah dan yang Dia beri tahu yang mengetahuinya.\n\nAlasannya disebut langsung: milik Allah perkara gaib langit dan bumi. As-Sa'di menjelaskan bahwa yang Dia kabarkan lewat para rasul adalah kebenaran yang pasti, dan yang tidak Dia kabarkan tidak diketahui seorang makhluk pun.\n\nLalu penglihatan dan pendengaran Allah dipuji dengan ungkapan takjub. Tidak ada yang luput dari-Nya. Qatadah menyatakan tidak ada yang lebih melihat dan lebih mendengar daripada Allah.\n\nPenutupnya menegaskan tauhid: tidak ada pelindung selain Dia, dan tidak ada sekutu dalam keputusan-Nya. Ibnu Katsir menerangkan bahwa milik-Nya penciptaan dan perintah, tanpa pembantu, sekutu, atau penasihat."
     },
     {
      "judul": "Ma'rifatullah",
-     "isi": "Ilmu, penglihatan, dan pendengaran-Nya meliputi segala sesuatu; tidak ada sekutu dalam hukum-Nya."
+     "isi": "Allah Maha Mengetahui yang gaib, Maha Melihat, Maha Mendengar, Pelindung, dan satu-satunya pemilik keputusan."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Rasa diawasi menumbuhkan keikhlasan saat sendirian."
+     "isi": "Yakin bahwa Allah melihat dan mendengar menumbuhkan rasa diawasi sekaligus rasa aman. Menerima hukum-Nya tanpa menyekutukan adalah wujud tunduk."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Pada ayat 14 para pemuda menolak menyeru selain Allah. Ayat ini menegaskan bahwa memang tidak ada pelindung dan sekutu bagi-Nya."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah sikap saya berubah saat sadar Allah melihat dan mendengar?\n• Hukum Allah mana yang masih berat saya terima?\n• Kepada siapa saya pertama kali bersandar?"
     },
     {
      "judul": "Amal",
-     "isi": "Jaga satu amal tersembunyi yang hanya Allah yang tahu."
+     "isi": "• Jaga satu ucapan dan satu perbuatan saat sendirian.\n• Taati satu ketentuan Allah yang selama ini ditunda.\n• Adukan satu urusan hanya kepada Allah dalam doa."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: lama tinggal disebutkan, lalu ilmunya dikembalikan kepada Allah yang Maha Melihat, Maha Mendengar, Pelindung, dan tanpa sekutu dalam hukum.",
+  "ringkasan": "Lamanya mereka di gua adalah tiga ratus sembilan tahun. Allah lebih mengetahui, milik-Nya yang gaib, Dia Maha Melihat dan Mendengar, dan tidak bersekutu dalam keputusan-Nya.",
   "muhasabah": [
-   "Apakah saya menerima hukum Allah, juga saat tidak sesuai keinginan?"
+   "Apakah saya menghargai waktu yang Allah beri?",
+   "Apakah saya bersandar dan tunduk hanya kepada-Nya?"
   ],
   "amal": [
-   "Ulangi hafalan ayat 9–26 secara utuh dalam satu duduk atau dalam shalat."
+   "Mulai satu kebaikan rutin.",
+   "Hadirkan kesadaran bahwa Allah melihat dan mendengar.",
+   "Hafalkan ayat 25–26 dan sambungkan dengan ayat 23–24."
   ]
  }
 }

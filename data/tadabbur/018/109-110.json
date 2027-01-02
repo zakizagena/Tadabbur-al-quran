@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 109,
  "sampai": 110,
- "inti_tema": "Kalimat Allah ﷻ tidak akan habis; penutup surah: tauhid, amal saleh, dan ikhlas.",
+ "inti_tema": "Kalimat Allah tidak terbatas, dan jalan menuju perjumpaan dengan-Nya adalah tauhid serta amal saleh.",
  "ayat": [
   {
    "no": 109,
@@ -13,7 +13,7 @@
     ],
     [
      1,
-     "sekiranya"
+     "seandainya"
     ],
     [
      1,
@@ -25,19 +25,19 @@
     ],
     [
      1,
-     "menjadi tinta"
+     "tinta"
     ],
     [
      1,
-     "untuk (menulis) kalimat-kalimat"
+     "untuk kalimat-kalimat"
     ],
     [
      1,
-     "Rabbku"
+     "Tuhanku"
     ],
     [
      1,
-     "pasti habis"
+     "niscaya habislah"
     ],
     [
      1,
@@ -61,7 +61,7 @@
     ],
     [
      1,
-     "Rabbku"
+     "Tuhanku"
     ],
     [
      1,
@@ -80,43 +80,108 @@
      "sebagai tambahan"
     ]
    ],
-   "cue_arab": [4, 2],
-   "cue_makna": "Laut menjadi tinta",
+   "cue_arab": [
+    1,
+    2
+   ],
+   "cue_makna": "Seandainya laut jadi tinta",
    "mufradat": [
     {
      "kata": [
-      5,
-      1
+      1,
+      3
      ],
-     "penjelasan": "Tinta.",
+     "penjelasan": "Qul lau kana berarti katakanlah: seandainya.",
      "rujukan": [
-      "muyassar"
+      "muyassar",
+      "katsir",
+      "thabari"
      ]
     },
     {
      "kata": [
-      18,
-      1
+      4,
+      2
      ],
-     "penjelasan": "Tambahan.",
+     "penjelasan": "Al-bahru midada berarti laut menjadi tinta bagi pena yang menulis.",
      "rujukan": [
+      "muyassar",
+      "katsir",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      2
+     ],
+     "penjelasan": "Likalimati rabbi berarti untuk kalimat-kalimat Tuhanku: ilmu, hikmah, dan wahyu-Nya.",
+     "rujukan": [
+      "muyassar",
+      "katsir",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      2
+     ],
+     "penjelasan": "Lanafidal-bahr berarti niscaya laut itu habis.",
+     "rujukan": [
+      "katsir",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      10,
+      5
+     ],
+     "penjelasan": "Qabla an tanfada kalimatu rabbi berarti sebelum kalimat Tuhanku habis.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      15,
+      4
+     ],
+     "penjelasan": "Wa lau ji'na bimitslihi madada berarti sekalipun didatangkan laut lain sebagai tambahan.",
+     "rujukan": [
+      "katsir",
+      "thabari",
       "muyassar"
      ]
     }
    ],
-   "tadabbur": "Ilmu manusia sangat sedikit di hadapan ilmu Allah.",
+   "tadabbur": "Yang habis adalah alat tulisnya, bukan yang hendak ditulis.",
    "mendalam": [
     {
+     "judul": "Pesan Utama",
+     "isi": "Surah ini memuat kisah-kisah yang mengagumkan, lalu ditutup dengan pernyataan bahwa kalimat Allah jauh lebih luas.\n\nIbnu Katsir menjelaskan: laut demi laut ditambahkan pun tidak akan mencukupi, sebagaimana disebut juga dalam surah Luqman ayat 27.\n\nAs-Sa'di menerangkan bahwa perumpamaan itu mendekatkan makna. Laut adalah makhluk yang berakhir, sedangkan kalam Allah adalah sifat-Nya yang bukan makhluk dan tidak berbatas.\n\nBeliau juga mengumpamakan seluruh ilmu makhluk dibanding ilmu Allah lebih kecil daripada apa yang diambil paruh seekor burung dari laut."
+    },
+    {
      "judul": "Ma'rifatullah",
-     "isi": "Muyassar: ayat ini menetapkan sifat Kalam bagi Allah, hakiki sesuai keagungan-Nya."
+     "isi": "Al-Muyassar menegaskan ayat ini menetapkan sifat kalam bagi Allah secara hakiki, sesuai keagungan-Nya. Ilmu dan hikmah-Nya tidak terjangkau."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Mengagungkan Allah melahirkan rendah hati dalam berilmu."
+     "isi": "Semakin mengenal keluasan ilmu Allah, semakin kecil rasa bangga atas ilmu sendiri."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Musa menempuh perjalanan untuk ilmu yang belum ia punya (ayat 60–82). Ayat ini menegaskan bahwa ilmu Allah melampaui semuanya."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya masih mau belajar?\n• Apakah saya berani berkata tidak tahu?"
     },
     {
      "judul": "Amal",
-     "isi": "Pelajari satu ayat baru hari ini."
+     "isi": "• Baca satu ayat beserta tafsirnya dan catat hal baru yang dipelajari."
     }
    ]
   },
@@ -137,7 +202,7 @@
     ],
     [
      1,
-     "manusia"
+     "seorang manusia"
     ],
     [
      1,
@@ -169,11 +234,11 @@
     ],
     [
      1,
-     "maka siapa"
+     "maka siapa yang"
     ],
     [
      1,
-     "yang"
+     "adalah"
     ],
     [
      1,
@@ -185,11 +250,11 @@
     ],
     [
      1,
-     "dengan Rabbnya"
+     "dengan Tuhannya"
     ],
     [
      1,
-     "hendaklah ia mengerjakan"
+     "maka hendaklah ia beramal"
     ],
     [
      1,
@@ -201,11 +266,11 @@
     ],
     [
      1,
-     "dan janganlah"
+     "dan jangan"
     ],
     [
      1,
-     "ia mempersekutukan"
+     "ia menyekutukan"
     ],
     [
      1,
@@ -213,26 +278,77 @@
     ],
     [
      1,
-     "kepada Rabbnya"
+     "kepada Tuhannya"
     ],
     [
      1,
      "seorang pun"
     ]
    ],
-   "cue_arab": [17, 3],
-   "cue_makna": "Amal saleh tanpa syirik",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Manusia penerima wahyu",
    "mufradat": [
     {
      "kata": [
-      18,
+      1,
+      5
+     ],
+     "penjelasan": "Qul innama ana basyarun mitslukum berarti katakanlah: aku hanya manusia seperti kalian. As-Sa'di: bukan tuhan dan tidak mengetahui yang gaib.",
+     "rujukan": [
+      "saddi",
+      "thabari",
+      "katsir"
+     ]
+    },
+    {
+     "kata": [
+      6,
       2
      ],
-     "penjelasan": "Amal yang sesuai syariat.",
+     "penjelasan": "Yuha ilayya berarti diwahyukan kepadaku; itulah keutamaan beliau.",
      "rujukan": [
-      "muyassar",
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      4
+     ],
+     "penjelasan": "Annama ilahukum ilahun wahid berarti bahwa sembahan kalian hanya satu.",
+     "rujukan": [
+      "thabari",
       "saddi",
       "katsir"
+     ]
+    },
+    {
+     "kata": [
+      12,
+      5
+     ],
+     "penjelasan": "Fa man kana yarju liqa'a rabbih berarti siapa mengharap berjumpa Tuhannya. Yarju juga dimaknai takut.",
+     "rujukan": [
+      "gharib",
+      "muyassar",
+      "thabari",
+      "katsir"
+     ]
+    },
+    {
+     "kata": [
+      17,
+      3
+     ],
+     "penjelasan": "Fal ya'mal 'amalan shaliha berarti hendaklah beramal sesuai syariat Allah.",
+     "rujukan": [
+      "saddi",
+      "katsir",
+      "muyassar"
      ]
     },
     {
@@ -240,41 +356,57 @@
       20,
       5
      ],
-     "penjelasan": "Tidak memperlihatkan amal demi dipuji; ikhlas untuk Wajah Allah.",
+     "penjelasan": "Wa la yusyrik bi'ibadati rabbihi ahada berarti jangan menyekutukan siapa pun dalam ibadah, termasuk riya'.",
      "rujukan": [
       "saddi",
-      "katsir"
+      "katsir",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Dua syarat diterimanya amal: ikhlas dan sesuai tuntunan.",
+   "tadabbur": "Dua syarat menutup surah: amal yang benar dan hati yang ikhlas.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Rasul ﷺ manusia hamba Allah; kelebihannya adalah wahyu."
+     "isi": "Nabi ﷺ diperintahkan menegaskan bahwa beliau manusia. Kelebihan beliau adalah wahyu.\n\nIbnu Katsir menjelaskan bahwa berita tentang Ashhabul Kahfi dan Dzulqarnain yang beliau sampaikan hanya diketahui karena Allah memberitahukannya.\n\nInti wahyu itu satu: sembahan yang berhak diibadahi hanya Allah.\n\nBagi yang mengharap perjumpaan dengan-Nya ada dua syarat. Amal itu saleh, yakni sesuai syariat, dan bebas dari syirik, yakni ikhlas. Ibnu Katsir menyebut keduanya rukun amal yang diterima.\n\nAs-Sa'di dan Ath-Thabari memasukkan riya' ke dalam larangan menyekutukan ini."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah Maha Esa, satu-satunya yang berhak diibadahi, dan akan ditemui hamba-Nya."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Riya' disebut sebagai syirik kecil dalam hadis Mahmud bin Labid yang dibawakan Ibnu Katsir dari Musnad Ahmad."
+     "isi": "Ikhlas diuji oleh keinginan dipuji. Rasa takut dan harap berjalan bersama."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Ayat 103–104 memperingatkan amal yang sia-sia. Ayat ini memberi jalan keluarnya: sesuai tuntunan dan ikhlas."
+    },
+    {
+     "judul": "Ibrah",
+     "isi": "• Nabi ﷺ dimuliakan sebagai hamba dan rasul, tidak diangkat melebihi kedudukan itu."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Apakah amal saya tetap sama jika tidak ada yang melihat?"
+     "isi": "• Untuk siapa sebenarnya saya beramal?\n• Apakah amal saya ada tuntunannya?"
     },
     {
      "judul": "Amal",
-     "isi": "Rahasiakan satu amal saleh hari ini."
+     "isi": "• Perbarui niat sebelum beramal.\n• Berdoa agar dijauhkan dari riya'."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: luasnya kalimat Allah, lalu kemanusiaan Rasul, tauhid, harapan bertemu Rabb, amal saleh, dan ikhlas.",
+  "ringkasan": "Seandainya laut menjadi tinta, ia habis sebelum kalimat Allah habis. Nabi ﷺ adalah manusia yang menerima wahyu tentang keesaan Allah. Siapa mengharap berjumpa dengan-Nya hendaknya beramal saleh dan tidak menyekutukan-Nya.",
   "muhasabah": [
-   "Untuk siapa sebenarnya saya beramal?"
+   "Apakah saya merasa sudah tahu banyak tentang agama ini?",
+   "Adakah amal yang saya kerjakan agar dilihat orang?"
   ],
   "amal": [
-   "Perbarui niat sebelum setiap amal."
+   "Sembunyikan satu amal saleh yang hanya diketahui Allah.",
+   "Baca surah Al-Kahfi dan renungkan satu kisahnya setiap pekan.",
+   "Hafalkan ayat 109–110 dan sambungkan dengan ayat 107–108."
   ]
  }
 }

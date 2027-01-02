@@ -2,14 +2,14 @@
  "surah": 18,
  "dari": 78,
  "sampai": 79,
- "inti_tema": "Saat berpisah, hikmah mulai dijelaskan: lubang kecil menyelamatkan perahu orang miskin.",
+ "inti_tema": "Saat berpisah, hikmah pertama dibuka: perahu dicacatkan agar tidak dirampas raja zalim.",
  "ayat": [
   {
    "no": 78,
    "per_kata": [
     [
      1,
-     "ia berkata"
+     "dia berkata"
     ],
     [
      1,
@@ -25,7 +25,7 @@
     ],
     [
      1,
-     "dan engkau"
+     "dan antaramu"
     ],
     [
      1,
@@ -45,42 +45,101 @@
     ],
     [
      1,
-     "engkau sanggup"
+     "engkau mampu"
     ],
     [
      1,
-     "atasnya"
+     "terhadapnya"
     ],
     [
      1,
      "bersabar"
     ]
    ],
-   "cue_arab": [2, 2],
-   "cue_makna": "Inilah perpisahan",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Inilah waktu berpisah",
    "mufradat": [
+    {
+     "kata": [
+      1,
+      2
+     ],
+     "penjelasan": "Qala hadza berarti ia berkata: inilah.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      3
+     ],
+     "penjelasan": "Firaqu baini wa bainik berarti saat perpisahan antara aku dan engkau.",
+     "rujukan": [
+      "muyassar",
+      "saddi",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      1
+     ],
+     "penjelasan": "Sa'unabbi'uka berarti akan aku kabarkan kepadamu.",
+     "rujukan": [
+      "baghawi",
+      "thabari"
+     ]
+    },
     {
      "kata": [
       7,
       1
      ],
-     "penjelasan": "Penjelasan hakikat dan akibat suatu perkara.",
+     "penjelasan": "Bita'wil berarti tentang hakikat dan akibat akhir perkara itu.",
+     "rujukan": [
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      5
+     ],
+     "penjelasan": "Ma lam tastathi' 'alaihi shabra berarti apa yang engkau tidak mampu bersabar atasnya.",
      "rujukan": [
       "muyassar",
-      "saddi",
-      "katsir"
+      "saddi"
      ]
     }
    ],
-   "tadabbur": "Perpisahan yang baik disertai penjelasan.",
+   "tadabbur": "Perpisahan itu tidak menggantung. Penjelasannya diberikan.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Hadis Bukhari yang dibawakan Ibnu Katsir: Nabi ﷺ berharap Musa bersabar agar kisah keduanya lebih banyak diceritakan."
+     "isi": "Khidhr memisahkan diri sesuai syarat yang ditetapkan Musa sendiri. As-Sa'di menyebut tidak ada lagi uzur.\n\nNamun ia tidak pergi membiarkan salah paham. Setiap tindakan dijelaskan maksud dan akibatnya."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah yang mengajarkan hakikat perkara kepada siapa yang Dia kehendaki."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Berpisah dengan baik disertai penjelasan menjaga hati."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya meninggalkan urusan dengan penjelasan yang cukup?"
     },
     {
      "judul": "Amal",
-     "isi": "Jelaskan alasan keputusan Anda dengan baik."
+     "isi": "• Selesaikan satu salah paham dengan menjelaskan baik-baik."
     }
    ]
   },
@@ -129,11 +188,11 @@
     ],
     [
      1,
-     "dan ada"
+     "dan adalah"
     ],
     [
      1,
-     "di hadapan mereka"
+     "di depan mereka"
     ],
     [
      1,
@@ -157,17 +216,17 @@
     ]
    ],
    "cue_arab": [
-    8,
-    3
+    1,
+    2
    ],
-   "cue_makna": "Perahu orang miskin",
+   "cue_makna": "Adapun perahu itu",
    "mufradat": [
     {
      "kata": [
-      10,
-      1
+      1,
+      2
      ],
-     "penjelasan": "Membuatnya cacat.",
+     "penjelasan": "Ammas-safinah berarti adapun perahu itu.",
      "rujukan": [
       "muyassar",
       "saddi",
@@ -176,40 +235,104 @@
     },
     {
      "kata": [
-      12,
-      1
+      3,
+      2
      ],
-     "penjelasan": "Di sini bermakna di hadapan mereka.",
+     "penjelasan": "Fa kanat limasakin berarti milik orang-orang miskin. Al-Baghawi: memiliki harta yang tidak mencukupi tetap disebut miskin.",
+     "rujukan": [
+      "baghawi",
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      3
+     ],
+     "penjelasan": "Ya'maluna fil-bahr berarti bekerja di laut mencari nafkah.",
      "rujukan": [
       "muyassar",
-      "katsir"
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      3
+     ],
+     "penjelasan": "Fa aradtu an a'ibaha berarti aku ingin menjadikannya cacat.",
+     "rujukan": [
+      "saddi",
+      "katsir",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      3
+     ],
+     "penjelasan": "Wa kana wara'ahum malik berarti di depan mereka ada seorang raja. Wara' di sini bermakna di depan.",
+     "rujukan": [
+      "baghawi",
+      "gharib",
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      14,
+      4
+     ],
+     "penjelasan": "Ya'khudzu kulla safinatin ghashba berarti merampas setiap perahu yang baik secara zalim.",
+     "rujukan": [
+      "saddi",
+      "katsir",
+      "baghawi"
      ]
     }
    ],
-   "tadabbur": "Kerugian kecil bisa menjaga nikmat yang lebih besar.",
+   "tadabbur": "Yang dikira menenggelamkan ternyata menyelamatkan.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: pemilik perahu tetap disebut miskin; tindakan itu untuk menyelamatkan harta mereka."
+     "isi": "Lubang itu melindungi. Perahu yang cacat tidak akan dirampas raja yang hanya mengambil perahu baik.\n\nIbnu Katsir menjelaskan bahwa orang-orang miskin itu tidak punya sumber manfaat lain selain perahu tersebut.\n\nAs-Sa'di memetik kaidah bahwa keburukan besar ditolak dengan menanggung keburukan yang lebih ringan."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah Maha Lembut; penjagaan-Nya kadang berbentuk sesuatu yang tidak disukai."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Berbaik sangka kepada takdir saat kehilangan sebagian."
+     "isi": "Berbaik sangka kepada Allah meredakan kesedihan atas kehilangan kecil."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Ayat 71 memuat keberatan Musa; ayat ini menjawabnya: tujuannya bukan menenggelamkan."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Kerugian apa yang masih saya sesali tanpa melihat kemungkinan kebaikannya?"
     },
     {
      "judul": "Amal",
-     "isi": "Syukuri satu \"cacat\" dalam hidup yang mungkin melindungi Anda."
+     "isi": "• Ucapkan alhamdulillah atas segala keadaan pada satu kejadian tidak enak."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: perpisahan dan janji penjelasan, lalu hikmah pertama tentang perahu.",
+  "ringkasan": "Khidhr menyatakan waktunya berpisah dan akan menjelaskan. Perahu itu milik orang miskin; ia membuatnya cacat karena di depan ada raja yang merampas setiap perahu yang baik.",
   "muhasabah": [
-   "Pernahkah yang saya keluhkan ternyata menolong?"
+   "Pernahkah kerugian kecil menyelamatkan saya dari yang besar?",
+   "Apakah saya peduli pada orang kecil?"
   ],
   "amal": [
-   "Bersabar atas satu kerugian kecil."
+   "Bantu orang yang mencari nafkah dengan jujur.",
+   "Syukuri satu kegagalan yang ternyata melindungi.",
+   "Hafalkan ayat 78–79 dan sambungkan dengan ayat 77."
   ]
  }
 }

@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 17,
  "sampai": 17,
- "inti_tema": "Allah ﷻ menjaga tubuh para pemuda dari terik matahari; petunjuk sepenuhnya di tangan-Nya.",
+ "inti_tema": "Allah ﷻ menjaga para pemuda di dalam gua dari sengatan matahari, sebagai tanda kekuasaan-Nya dan bukti bahwa petunjuk ada di tangan-Nya.",
  "ayat": [
   {
    "no": 17,
@@ -17,11 +17,11 @@
     ],
     [
      1,
-     "ketika"
+     "apabila"
     ],
     [
      1,
-     "ia terbit"
+     "terbit"
     ],
     [
      1,
@@ -45,15 +45,15 @@
     ],
     [
      1,
-     "dan ketika"
+     "dan apabila"
     ],
     [
      1,
-     "ia terbenam"
+     "terbenam"
     ],
     [
      1,
-     "meninggalkan mereka"
+     "menjauhi mereka"
     ],
     [
      1,
@@ -69,7 +69,7 @@
     ],
     [
      1,
-     "di"
+     "berada di"
     ],
     [
      1,
@@ -97,7 +97,7 @@
     ],
     [
      1,
-     "siapa"
+     "siapa yang"
     ],
     [
      1,
@@ -105,7 +105,7 @@
     ],
     [
      1,
-     "oleh Allah"
+     "(oleh) Allah"
     ],
     [
      1,
@@ -117,7 +117,7 @@
     ],
     [
      1,
-     "dan siapa"
+     "dan siapa yang"
     ],
     [
      1,
@@ -129,7 +129,7 @@
     ],
     [
      1,
-     "engkau dapati"
+     "engkau mendapati"
     ],
     [
      1,
@@ -148,14 +148,48 @@
     1,
     2
    ],
-   "cue_makna": "Matahari condong dari gua",
+   "cue_makna": "Matahari condong, mereka terjaga",
    "mufradat": [
     {
      "kata": [
-      5,
+      1,
       1
      ],
-     "penjelasan": "Tazawaru berarti condong dan miring menjauh. Ath-Thabari menjelaskan asalnya dari kata yang bermakna bengkok atau berpaling, sehingga sinar matahari terbit tidak menimpa para pemuda.",
+     "penjelasan": "Wa tara berarti dan engkau akan melihat. Al-Muyassar menjelaskan sapaan ini kepada siapa pun yang menyaksikan mereka; Ath-Thabari memaknainya kepada Nabi ﷺ.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      2,
+      1
+     ],
+     "penjelasan": "Asy-Syams berarti matahari. Panasnya dapat merusak tubuh dan pakaian, maka arahnya diatur agar tidak mengenai mereka.",
+     "rujukan": [
+      "saddi",
+      "thabari",
+      "katsir"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      2
+     ],
+     "penjelasan": "Idza thala'at berarti apabila terbit, yaitu pada awal hari.",
+     "rujukan": [
+      "muyassar",
+      "katsir"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      3
+     ],
+     "penjelasan": "Tazawaru 'an kahfihim berarti condong menjauh dari gua mereka. Sa'id bin Jubair dan Qatadah: condong. Asalnya dari kata yang bermakna miring.",
      "rujukan": [
       "thabari",
       "katsir",
@@ -164,26 +198,118 @@
     },
     {
      "kata": [
-      12,
-      1
+      8,
+      2
      ],
-     "penjelasan": "Taqridhuhum berarti meninggalkan dan melewati mereka. Asal kata al-qardh adalah memotong; matahari terbenam pun tidak mengenai mereka.",
+     "penjelasan": "Dzatal-yamin berarti ke arah kanan.",
      "rujukan": [
       "baghawi",
-      "thabari",
-      "gharib"
+      "thabari"
      ]
     },
     {
      "kata": [
-      17,
+      10,
+      2
+     ],
+     "penjelasan": "Wa idza gharabat berarti dan apabila terbenam, yaitu pada akhir hari. Dengan demikian penjagaan itu meliputi pagi dan petang.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      12,
       1
      ],
-     "penjelasan": "Fajwah berarti tempat yang lapang. As-Sa'di menjelaskan udara dan angin segar dapat sampai kepada mereka, sehingga tidak tersiksa oleh sempit dan pengapnya gua.",
+     "penjelasan": "Taqridhuhum berarti meninggalkan dan melewati mereka. Asal qardh adalah memotong. Ibnu 'Abbas dan Mujahid: meninggalkan mereka.",
+     "rujukan": [
+      "gharib",
+      "baghawi",
+      "thabari",
+      "katsir"
+     ]
+    },
+    {
+     "kata": [
+      13,
+      2
+     ],
+     "penjelasan": "Dzatasy-syimal berarti ke arah kiri.",
+     "rujukan": [
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      15,
+      4
+     ],
+     "penjelasan": "Wa hum fi fajwatin minhu berarti sedang mereka berada di bagian yang luas dari gua. As-Sa'di: agar udara dan angin sepoi sampai kepada mereka.",
      "rujukan": [
       "saddi",
       "gharib",
+      "thabari",
       "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      19,
+      4
+     ],
+     "penjelasan": "Dzalika min ayatillah berarti itu sebagian dari tanda-tanda Allah, yaitu bukti kekuasaan dan rahmat-Nya.",
+     "rujukan": [
+      "saddi",
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      23,
+      3
+     ],
+     "penjelasan": "Man yahdillahu berarti siapa yang diberi petunjuk oleh Allah. Ath-Thabari: diberi taufik untuk mengambil petunjuk dari tanda-tanda-Nya menuju kebenaran.",
+     "rujukan": [
+      "thabari",
+      "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      26,
+      2
+     ],
+     "penjelasan": "Fahuwal-muhtad berarti maka dialah yang mendapat petunjuk, yang benar-benar menemukan jalan kebenaran.",
+     "rujukan": [
+      "thabari",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      28,
+      2
+     ],
+     "penjelasan": "Wa man yudhlil berarti dan siapa yang Dia sesatkan. Al-Muyassar menjelaskan bahwa taufik dan dibiarkan tersesat berada di tangan Allah semata.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      30,
+      3
+     ],
+     "penjelasan": "Falan tajida lahu berarti maka engkau sekali-kali tidak akan mendapati baginya. Penafian ini tegas: tidak ada yang mampu menolak ketetapan Allah.",
+     "rujukan": [
+      "saddi",
+      "thabari"
      ]
     },
     {
@@ -191,50 +317,53 @@
       33,
       2
      ],
-     "penjelasan": "Waliyyan mursyidan berarti penolong yang membimbing. Maksudnya, orang yang disesatkan Allah tidak mendapat siapa pun yang mengurusnya menuju kebaikan.",
+     "penjelasan": "Waliyyan mursyida berarti penolong yang memberi petunjuk, yang mengurus kebaikannya dan membimbingnya kepada kebenaran.",
      "rujukan": [
       "saddi",
-      "muyassar",
+      "baghawi",
       "thabari"
      ]
     }
    ],
-   "tadabbur": "Allah ﷻ menjaga hamba yang berlindung kepada-Nya sampai pada perkara yang rinci. Penjagaan badan dan hidayah hati sama-sama dari-Nya.",
+   "tadabbur": "Penjagaan Allah ﷻ sampai pada hal sehalus arah sinar matahari dan lapangnya tempat berbaring. Yang menjaga tubuh mereka juga yang memberi petunjuk kepada hati mereka.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di menjelaskan Allah memudahkan bagi mereka gua yang tidak membuat panas matahari merusak badan, serta lapang sehingga udara masuk. Ayat ini ditutup dengan penegasan bahwa hidayah hanya diperoleh dari Allah."
+     "isi": "Ayat 16 menyebut harapan bahwa Allah akan membentangkan rahmat-Nya. Ayat ini memperlihatkan salah satu wujudnya. Al-Muyassar menjelaskan bahwa setelah mereka berlindung, Allah menidurkan dan menjaga mereka.\n\nSaat terbit matahari condong ke kanan, dan saat terbenam melewati mereka ke kiri, sehingga panasnya tidak merusak tubuh. Mereka juga berada di bagian gua yang lapang. As-Sa'di menerangkan bahwa udara dapat sampai kepada mereka dan mereka terhindar dari pengapnya tempat sempit selama tinggal sekian lama.\n\nTentang caranya ada dua penjelasan. Ibnu Katsir menyimpulkan pintu gua menghadap ke utara. Al-Baghawi menukil pendapat Ibnu Qutaibah yang searah dengan itu, juga pendapat lain bahwa Allah memalingkan matahari dengan kekuasaan-Nya. Keduanya terjadi dengan pengaturan Allah.\n\nIbnu Katsir mengingatkan bahwa Allah menerangkan sifat gua itu untuk dipahami dan direnungkan, tetapi tidak menyebut tempatnya karena tidak ada faedah agama di dalamnya.\n\nAyat ditutup dengan kaidah hidayah. As-Sa'di menjelaskan bahwa petunjuk hanya diperoleh dari Allah. Menurut Ibnu Katsir, Dialah yang membimbing para pemuda itu dari tengah kaumnya. Ath-Thabari menambahkan hiburan bagi Nabi ﷺ agar tidak bersedih atas orang yang berpaling."
     },
     {
      "judul": "Ma'rifatullah",
-     "isi": "Allah Mahakuasa dan Maha Penyayang: arah terbit dan terbenam matahari pun menjadi sarana penjagaan-Nya. Ath-Thabari menerangkan ini termasuk bukti bahwa tidak ada yang melemahkan kehendak-Nya."
+     "isi": "Allah Mahakuasa dan Maha Penyayang. Peredaran matahari, bentuk tempat, dan aliran udara berada dalam pengaturan-Nya. Dia pula pemberi petunjuk, dan tidak ada yang dapat membimbing orang yang Dia sesatkan."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Hati tidak bersandar pada kecerdasannya sendiri, sebab taufik ada di tangan Allah. Ibnu Katsir juga mengingatkan bahwa Allah mengabarkan sifat gua, bukan tempatnya, karena mengetahui lokasinya tidak membawa manfaat agama."
-    },
-    {
-     "judul": "Muhasabah",
-     "isi": "Penjagaan Allah mana yang saya nikmati setiap hari tanpa saya sadari? Apakah saya merasa aman dengan petunjuk yang saya miliki sehingga jarang memintanya?"
-    },
-    {
-     "judul": "Amal",
-     "isi": "Dalam shalat hari ini, baca permintaan petunjuk pada Al-Fatihah dengan sadar dan sungguh-sungguh. Sebutkan satu penjagaan Allah hari ini lalu ucapkan syukur."
+     "isi": "Melihat detail penjagaan itu menumbuhkan rasa aman kepada Allah. Kesadaran bahwa hidayah adalah karunia menumbuhkan syukur, takut kehilangannya, dan menjauhkan hati dari merasa lebih baik daripada orang lain."
     },
     {
      "judul": "Kaitan Ayat",
-     "isi": "Ayat 16 menyebut harapan akan rahmat dan kemudahan, ayat 17 memperlihatkan wujudnya."
+     "isi": "As-Sa'di memandang penjagaan ini sebagai pengabulan doa mereka pada ayat 10, sampai pada urusan sekecil ini."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Nikmat penjagaan apa yang selama ini tidak saya sadari?\n• Apakah saya merasa hidayah yang saya miliki hasil usaha sendiri?\n• Apakah saya sibuk dengan rincian yang tidak bermanfaat dan melewatkan pelajarannya?"
+    },
+    {
+     "judul": "Amal",
+     "isi": "• Mintalah hidayah dan keteguhan dengan sungguh-sungguh.\n• Sebutkan tiga bentuk penjagaan Allah hari ini, lalu syukuri.\n• Doakan orang yang belum menerima kebenaran tanpa meremehkannya."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: matahari condong saat terbit, menjauh saat terbenam, mereka di ruang lapang; itu tanda Allah, dan hidayah milik-Nya.",
+  "ringkasan": "Matahari condong dan melewati mereka sehingga tubuh mereka terjaga di tempat yang lapang. Itu tanda kekuasaan Allah, dan hanya orang yang Dia beri petunjuk yang benar-benar mengambilnya.",
   "muhasabah": [
-   "Penjagaan Allah mana yang sering luput saya syukuri?"
+   "Apakah saya mengenali penjagaan Allah dalam hal-hal kecil?",
+   "Apakah saya bersyukur atas hidayah dan takut kehilangannya?"
   ],
   "amal": [
-   "Tulis tiga penjagaan Allah yang Anda rasakan hari ini."
+   "Mintalah petunjuk kepada Allah.",
+   "Syukuri satu bentuk penjagaan hari ini.",
+   "Hafalkan ayat 17 dan sambungkan dengan ayat 15–16."
   ]
  }
 }

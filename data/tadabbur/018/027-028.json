@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 27,
  "sampai": 28,
- "inti_tema": "Berpegang pada Al-Qur'an yang tak berubah, dan bersabar membersamai orang-orang yang beribadah dengan ikhlas.",
+ "inti_tema": "Berpegang pada wahyu dan bertahan bersama orang yang ikhlas tanpa silau oleh dunia.",
  "ayat": [
   {
    "no": 27,
@@ -29,11 +29,11 @@
     ],
     [
      1,
-     "kitab"
+     "Kitab"
     ],
     [
      1,
-     "Rabbmu"
+     "Tuhanmu"
     ],
     [
      1,
@@ -68,16 +68,78 @@
      "tempat berlindung"
     ]
    ],
-   "cue_arab": [1, 3],
-   "cue_makna": "Bacakan wahyu",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Bacakan wahyu Tuhanmu",
    "mufradat": [
     {
      "kata": [
       1,
       1
      ],
-     "penjelasan": "Tilawah menurut As-Sa'di adalah mengikuti: memahami maknanya, membenarkan beritanya, dan menjalankan perintah serta larangannya.",
+     "penjelasan": "Wa utlu berarti dan bacakanlah. As-Sa'di: tilawah bermakna mengikuti, yaitu memahami maknanya, membenarkan beritanya, dan menjalankan perintah serta larangannya.",
      "rujukan": [
+      "saddi",
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      2,
+      3
+     ],
+     "penjelasan": "Ma uhiya ilaika berarti apa yang diwahyukan kepadamu.",
+     "rujukan": [
+      "baghawi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      3
+     ],
+     "penjelasan": "Min kitabi rabbika berarti dari Kitab Tuhanmu, yaitu Al-Qur'an.",
+     "rujukan": [
+      "baghawi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      3
+     ],
+     "penjelasan": "La mubaddila likalimatihi berarti tidak ada yang mengubah kalimat-kalimat-Nya. As-Sa'di: karena benar dan adil secara sempurna.",
+     "rujukan": [
+      "saddi",
+      "muyassar",
+      "katsir",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      2
+     ],
+     "penjelasan": "Wa lan tajida berarti dan engkau sekali-kali tidak akan mendapati.",
+     "rujukan": [
+      "muyassar",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      13,
+      2
+     ],
+     "penjelasan": "Min dunihi berarti selain Dia.",
+     "rujukan": [
+      "muyassar",
       "saddi"
      ]
     },
@@ -86,27 +148,35 @@
       15,
       1
      ],
-     "penjelasan": "Tempat berlindung.",
+     "penjelasan": "Multahada berarti tempat berlindung. Mujahid: tempat bernaung; Ibnu Qutaibah: tempat berpaling.",
      "rujukan": [
-      "muyassar",
-      "saddi",
-      "katsir"
+      "katsir",
+      "baghawi",
+      "gharib"
      ]
     }
    ],
-   "tadabbur": "Membaca Al-Qur'an belum sempurna tanpa mengikutinya.",
+   "tadabbur": "Wahyu yang tidak bisa diubah adalah pegangan. Meninggalkannya berarti kehilangan tempat berlindung.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Kalimat Allah tidak berubah karena sempurna dalam kejujuran dan keadilannya."
+     "isi": "Setelah kisah Ashhabul Kahfi, Rasulullah ﷺ diperintah membaca wahyu yang diterimanya. Ath-Thabari menjelaskan perintah itu mencakup mengikuti isinya: perintah, larangan, halal, dan haram. As-Sa'di menambahkan memahami maknanya dan membenarkan beritanya.\n\nAlasannya, kalimat Allah tidak dapat diubah. As-Sa'di menerangkan bahwa kalimat-Nya sempurna dalam kebenaran dan keadilan, sehingga mustahil perlu diganti. Ath-Thabari memaknai juga bahwa ancaman-Nya kepada pelaku maksiat tidak dapat diubah.\n\nPenutupnya: tidak ada tempat berlindung selain Allah. Ibnu Katsir menukil Ibnu Jarir: bila Kitab itu tidak dibaca dan disampaikan, tidak ada tempat lari dari Allah."
     },
     {
      "judul": "Ma'rifatullah",
-     "isi": "Hanya Allah tempat berlindung dalam senang dan susah."
+     "isi": "Allah berfirman dengan kalimat yang benar dan adil, tidak ada yang mampu mengubahnya. Dialah satu-satunya tempat berlindung."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Hati yang mengakui hanya Allah tempat berlindung akan berharap kepada-Nya dalam lapang dan sempit. As-Sa'di menarik makna ini dari penutup ayat."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya hanya membaca Al-Qur'an, atau juga mengikutinya?\n• Ke mana hati saya lari pertama kali saat terdesak?"
     },
     {
      "judul": "Amal",
-     "isi": "Baca satu halaman dengan terjemahannya dan pilih satu perintah untuk diamalkan."
+     "isi": "• Baca beberapa ayat hari ini beserta maknanya.\n• Jalankan satu perintah dari yang dibaca.\n• Berdoa memohon perlindungan hanya kepada Allah."
     }
    ]
   },
@@ -131,11 +201,11 @@
     ],
     [
      1,
-     "menyeru"
+     "mereka menyeru"
     ],
     [
      1,
-     "Rabb mereka"
+     "Tuhan mereka"
     ],
     [
      1,
@@ -143,7 +213,7 @@
     ],
     [
      1,
-     "dan petang"
+     "dan petang hari"
     ],
     [
      1,
@@ -171,7 +241,7 @@
     ],
     [
      1,
-     "(karena) engkau menginginkan"
+     "engkau menginginkan"
     ],
     [
      1,
@@ -191,7 +261,7 @@
     ],
     [
      1,
-     "engkau mengikuti"
+     "engkau menaati"
     ],
     [
      1,
@@ -215,7 +285,7 @@
     ],
     [
      1,
-     "dan ia mengikuti"
+     "dan dia mengikuti"
     ],
     [
      1,
@@ -234,73 +304,186 @@
      "melampaui batas"
     ]
    ],
-   "cue_arab": [1, 2],
-   "cue_makna": "Sabar bersama orang saleh",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Bersabarlah bersama para penyeru",
    "mufradat": [
     {
      "kata": [
       1,
       2
      ],
-     "penjelasan": "Tahan diri untuk tetap duduk dan bergaul bersama mereka.",
+     "penjelasan": "Washbir nafsaka berarti sabarkanlah dirimu. Al-Baghawi: tahanlah dirimu untuk tetap bersama mereka.",
      "rujukan": [
-      "muyassar",
+      "baghawi",
       "saddi",
       "katsir"
      ]
     },
     {
      "kata": [
-      10,
-      1
+      3,
+      2
      ],
-     "penjelasan": "Ikhlas: yang dicari adalah Wajah Allah.",
+     "penjelasan": "Ma'al-ladzina berarti bersama orang-orang yang. Al-Muyassar: duduk dan bergaul dengan mereka.",
      "rujukan": [
       "muyassar",
+      "katsir"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      2
+     ],
+     "penjelasan": "Yad'una rabbahum berarti mereka menyeru Tuhan mereka. Ath-Thabari: dengan zikir, doa, shalat, dan amal saleh.",
+     "rujukan": [
+      "thabari",
+      "katsir"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      2
+     ],
+     "penjelasan": "Bil-ghadati wal-'asyiyyi berarti pada pagi dan petang, yaitu awal dan akhir hari.",
+     "rujukan": [
+      "saddi",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      2
+     ],
+     "penjelasan": "Yuriduna wajhahu berarti mereka mengharapkan wajah-Nya. Mereka ikhlas, bukan mencari keuntungan dunia.",
+     "rujukan": [
+      "saddi",
+      "thabari",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      11,
+      4
+     ],
+     "penjelasan": "Wa la ta'du 'ainaka 'anhum berarti janganlah kedua matamu melewati mereka. Ibnu Abbas: jangan mencari ganti mereka dengan orang terpandang dan kaya.",
+     "rujukan": [
+      "katsir",
+      "thabari",
+      "baghawi",
+      "saddi",
+      "gharib"
+     ]
+    },
+    {
+     "kata": [
+      15,
+      4
+     ],
+     "penjelasan": "Turidu zinatal-hayatid-dunya berarti karena menginginkan perhiasan kehidupan dunia.",
+     "rujukan": [
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      19,
+      3
+     ],
+     "penjelasan": "Wa la tuthi' man berarti janganlah engkau menaati orang yang.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      22,
+      4
+     ],
+     "penjelasan": "Aghfalna qalbahu 'an dzikrina berarti Kami lalaikan hatinya dari mengingat Kami. As-Sa'di: ia lalai dari Allah, lalu dibalas dengan dilalaikan dari mengingat-Nya.",
+     "rujukan": [
+      "saddi",
+      "baghawi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      26,
+      2
+     ],
+     "penjelasan": "Wattaba'a hawahu berarti dan mengikuti hawa nafsunya, yakni mendahulukannya atas ketaatan.",
+     "rujukan": [
+      "muyassar",
+      "thabari",
       "saddi"
      ]
     },
     {
      "kata": [
-      30,
-      1
+      28,
+      3
      ],
-     "penjelasan": "Sia-sia dan terbengkalai; urusan agama dan dunianya rusak.",
+     "penjelasan": "Wa kana amruhu furutha berarti urusannya sia-sia dan melampaui batas. Qatadah dan Mujahid: tersia-sia; Ath-Thabari memilih sia-sia dan binasa.",
      "rujukan": [
-      "muyassar",
-      "saddi",
-      "katsir"
+      "thabari",
+      "baghawi",
+      "katsir",
+      "gharib"
      ]
     }
    ],
-   "tadabbur": "Teman duduk menentukan arah hati.",
+   "tadabbur": "Pilih teman karena zikir dan keikhlasannya, bukan karena kedudukan. Jangan ikuti hati yang lalai.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di: perintah berteman dengan orang baik walaupun mereka fakir, dan berjuang melawan diri untuk itu."
+     "isi": "Perintah pertama: tetap bersama orang yang menyeru Allah pagi dan petang demi wajah-Nya. Ibnu Katsir menegaskan bahwa ini berlaku baik mereka miskin maupun kaya, lemah maupun kuat. As-Sa'di mencatat bahwa bergaul dengan mereka perlu kesungguhan melawan diri.\n\nAth-Thabari, Al-Baghawi, dan Ibnu Katsir menyebut riwayat bahwa sebagian pembesar meminta agar para sahabat yang lemah disingkirkan dari majelis. Allah memerintahkan Nabi ﷺ tetap bersama mereka.\n\nLalu pandangan tidak boleh berpindah dari mereka karena perhiasan dunia. As-Sa'di menjelaskan rangkaiannya: dunia yang memikat membuat hati terpaut, lupa akhirat, lalai dari zikir, dan waktu terbuang.\n\nPerintah terakhir: jangan menaati orang yang hatinya lalai, mengikuti hawa nafsu, dan urusannya tersia-sia. As-Sa'di menyimpulkan bahwa yang layak diikuti adalah orang yang hatinya penuh cinta kepada Allah, basah lisannya dengan zikir, dan mendahulukan rida-Nya atas hawa nafsu."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah memandang keikhlasan, bukan status. Dia pula yang menghidupkan atau melalaikan hati, sehingga hidayah diminta kepada-Nya."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Memandang perhiasan dunia terus-menerus membuat hati terikat padanya dan lalai dari zikir."
+     "isi": "Menilai orang dari harta dan kedudukan adalah tanda hati mulai tertarik pada perhiasan dunia. Ikhlas dan zikir menjaga hati dari lalai."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Para pemuda Kahfi saling menguatkan dalam iman. Ayat ini memerintahkan hal serupa: bertahan bersama orang-orang yang menyeru Allah."
+    },
+    {
+     "judul": "Ibrah",
+     "isi": "• Teman saleh bernilai tinggi walaupun tidak terpandang.\n• Kelalaian dan hawa nafsu membuat urusan berantakan."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Siapa yang saya ikuti: orang yang hatinya hidup dengan zikir, atau yang menuruti hawa nafsu?"
+     "isi": "• Dengan siapa saya paling betah duduk, dan karena apa?\n• Pernahkah saya meremehkan orang saleh karena penampilannya?\n• Apakah pagi dan petang saya berisi zikir?"
     },
     {
      "judul": "Amal",
-     "isi": "Jaga zikir pagi dan petang hari ini."
+     "isi": "• Rutinkan zikir pagi dan petang.\n• Hadiri satu majelis ilmu atau zikir.\n• Sapa dan muliakan orang yang sering terabaikan."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: perintah membaca wahyu, lalu bersabar bersama ahli ibadah dan tidak mengikuti orang yang lalai.",
+  "ringkasan": "Nabi ﷺ diperintah membaca dan mengikuti wahyu yang tidak dapat diubah, bertahan bersama para penyeru Allah, dan tidak menaati orang yang lalai serta mengikuti hawa nafsu.",
   "muhasabah": [
-   "Apakah lingkungan saya mendekatkan atau menjauhkan saya dari Al-Qur'an?"
+   "Apakah saya berpegang pada Al-Qur'an saat ditekan?",
+   "Apakah ukuran saya memilih teman adalah takwa atau dunia?"
   ],
   "amal": [
-   "Hadiri satu majelis ilmu atau zikir pekan ini."
+   "Rutinkan tilawah beserta zikir pagi dan petang.",
+   "Dekati teman yang mengingatkan kepada Allah.",
+   "Hafalkan ayat 27–28 dan sambungkan dengan ayat 25–26."
   ]
  }
 }
