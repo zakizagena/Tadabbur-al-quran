@@ -13,6 +13,7 @@ import peta_depag
 
 BATAS_HALAMAN = 1_000_000  # byte; di atas ini sarankan dipecah per part
 errors = []
+belum = []  # kata yang belum masuk mufradat (peringatan, bukan galat)
 def cek(ok, msg):
     if not ok:
         errors.append(msg)
@@ -73,6 +74,10 @@ def cek_materi(d, s, unit, nama):
             cek(r[0] >= 1 and r[1] >= 1 and r[0] + r[1] - 1 <= n, f"{tag}: indeks kata {r} di luar ayat")
         for k in ("cue_makna", "tadabbur", "mendalam", "mufradat"):
             cek(bool(a.get(k)), f"{tag}: '{k}' kosong")
+        ada = {i for m in a["mufradat"] for i in range(m["kata"][0], m["kata"][0] + m["kata"][1])}
+        sisa = [w for i, w in enumerate(kata_ayat(s, a["no"]), 1) if i not in ada]
+        if sisa:
+            belum.append(f"{tag}: {len(sisa)} dari {n} kata belum dibahas: {' · '.join(sisa)}")
 
 def lengkapi(d):
     """Tambahkan seluruh teks Arab & terjemahan dari data sumber (tidak pernah dari AI)."""
@@ -222,6 +227,14 @@ def main():
     if errors:
         print("GAGAL VALIDASI:\n- " + "\n- ".join(errors)); sys.exit(1)
 
+    # Di mode pratinjau hanya rentang yang ditinjau; di build penuh cukup jumlahnya.
+    if arg:
+        for x in belum:
+            nama_berkas, no = x.split(":")[0].split(" ayat ")
+            if int(nama_berkas[:3]) == arg[0] and arg[1] <= int(no) <= arg[2]:
+                print("BELUM DIBAHAS", x)
+    elif belum:
+        print(f"Catatan: {len(belum)} ayat punya kata yang belum masuk mufradat (rinciannya di mode pratinjau)")
     tpl = (ROOT / "template/halaman.html").read_text(encoding="utf-8")
     body = []
     acuan, kitab = baca_rujukan()

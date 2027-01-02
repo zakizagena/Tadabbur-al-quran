@@ -24,10 +24,10 @@ Satu berkas per unit hafalan (sub-tema atau pecahan): `data/tadabbur/NNN/aaa-bbb
 - **per_kata**: `[jumlah kata, arti]`, berurutan, totalnya harus sama dengan jumlah kata ayat. Gabungkan frasa hanya bila artinya tidak bisa dipisah. Huruf muqaththa'ah satu kesatuan.
 - **cue_arab** dan **mufradat.kata**: `[mulai dari kata ke-, banyaknya]`.
 - **cue_arab**: pembuka ayat yang paling membantu mengingat (1–3 kata). **cue_makna**: 2–5 kata.
-- **mufradat**: semua frasa penting. Jelaskan makna bahasa lalu kaitkan dengan tafsir.
+- **mufradat**: semua isim, fi'il, dan huruf yang memengaruhi makna. Jelaskan makna bahasa lalu kaitkan dengan tafsir.
 - **mufradat** tiap lafaz: 2–3 kalimat (akar kata dan makna asal, makna dalam ayat ini, faedahnya). Akar kata yang tidak didukung teks yang dibaca dilewati.
-- **tadabbur**: 1–2 kalimat inti.
-- **mendalam** (syarat kedalaman): tiap ayat wajib memuat Pesan Utama dan Amal. Ma'rifatullah, Dimensi Hati, dan Muhasabah dimuat bila relevan dan didukung tafsir. Tiap poin 2–4 kalimat. Cakupan tiap dimensi mengikuti "Pedoman Konten" di P2.
+- **tadabbur**: 2–4 kalimat inti.
+- **mendalam** (syarat kedalaman): tiap ayat wajib memuat Pesan Utama dan Amal. Ma'rifatullah, Dimensi Hati, dan Muhasabah dimuat bila relevan dan didukung tafsir. Pesan Utama 3–5 paragraf (tiap paragraf 2–4 kalimat, dipisah \n\n); poin lain satu paragraf, atau 3–5 butir (tiap butir satu baris diawali "• ", dipisah \n). Cakupan tiap dimensi mengikuti "Pedoman Konten" di P2.
   - Pesan Utama menyebut apa yang dijelaskan tafsir dan nama kitabnya.
   - Muhasabah berupa pertanyaan kepada diri; Amal konkret dan bisa dilakukan hari itu.
   - Tambahkan "Kaitan Ayat" untuk hubungan dengan ayat sebelum atau sesudahnya.

@@ -181,7 +181,13 @@ const ISI = {
   const a = UNIT[u].isi.ayat[i];
   const kata = `<div class="kata" dir="rtl">${a.per_kata.map(([k,v])=>`<div><div class="ar">${e(k)}</div><small dir="ltr">${e(v)}</small></div>`).join("")}</div>`;
   const muf = a.mufradat.map(m=>`<p>➡️ <span class="ar" dir="rtl">${e(m.lafaz)}</span> ${e(m.penjelasan)} ${m.rujukan.length?`<span class="ruj">(${e(m.rujukan.join(", "))})</span>`:""}</p>`).join("");
-  const dalam = a.mendalam.map(m=>`<p><b>${e(m.judul)}.</b> ${e(m.isi)}</p>`).join("");
+  // Baris yang semuanya diawali "• " ditampilkan sebagai daftar butir.
+  const dalam = a.mendalam.map(m=>m.isi.split(/\n\n+/).map((p,k)=>{
+    const judul = k?"":`<b>${e(m.judul)}.</b> `, baris = p.split("\n");
+    return baris.every(x=>x.startsWith("• "))
+      ? `${judul?`<p>${judul}</p>`:""}<ul>${baris.map(x=>`<li>${e(x.slice(2))}</li>`).join("")}</ul>`
+      : `<p>${judul}${e(p)}</p>`;
+  }).join("")).join("");
   return `<p class="ar" dir="rtl"><span class="hf">${e(a.arab)}</span></p><p>❝${e(a.terjemah)}❞</p>`
     + (a.catatan ? `<p class="ruj">Catatan Kemenag: ${e(a.catatan)}</p>` : "")
     + acc("💡💬 Per Kata", kata) + acc("✍️🔍 Intisari Tafsir Mufradat", muf)

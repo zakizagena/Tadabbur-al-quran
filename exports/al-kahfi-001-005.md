@@ -25,25 +25,45 @@
 * عِوَجَا = kebengkokan
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **ٱلْحَمْدُ** Al-hamd adalah pujian kepada Allah atas sifat-sifat-Nya yang seluruhnya sempurna. Di ayat ini pujian itu dikaitkan dengan nikmat diturunkannya Al-Qur'an, yang menurut As-Sa'di merupakan nikmat-Nya yang paling agung. _(muyassar, saddi)_
+➡️ Lafaz **ٱلْحَمْدُ** Al-hamd adalah pujian kepada Allah atas sifat-sifat-Nya yang seluruhnya sempurna dan atas nikmat-Nya yang lahir maupun batin, agama maupun dunia. _(muyassar, saddi)_
 
-➡️ Lafaz **عَبْدِهِ** 'Abd berarti hamba, dan di sini yang dimaksud adalah Nabi Muhammad ﷺ. Al-Baghawi menjelaskan beliau disebut secara khusus karena turunnya Al-Qur'an adalah nikmat khusus bagi beliau dan nikmat umum bagi seluruh manusia. _(muyassar, baghawi)_
+➡️ Lafaz **لِلَّهِ** Lillah berarti bagi Allah. Dia yang memuji diri-Nya sendiri, dan di dalamnya terkandung bimbingan agar hamba memuji-Nya. _(saddi, katsir)_
 
-➡️ Lafaz **عِوَجَا** 'Iwaj berarti kebengkokan atau kemiringan; Ath-Thabari menerangkan bentuk berkasrah ini dipakai untuk kebengkokan dalam agama dan hal yang tidak berdiri kasatmata. Maksudnya, Al-Qur'an tidak menyimpang dari kebenaran: beritanya tidak dusta, serta perintah dan larangannya tidak zalim dan tidak sia-sia. _(thabari, saddi, katsir)_
+➡️ Lafaz **ٱلَّذِىٓ أَنزَلَ عَلَىٰ** Alladzi anzala 'ala berarti yang telah menurunkan kepada. Bagian ini menyebut alasan pujian: Dia menurunkan Kitab. As-Sa'di menyebutnya nikmat Allah yang paling agung secara mutlak. _(saddi, katsir)_
+
+➡️ Lafaz **عَبْدِهِ** 'Abdihi berarti hamba-Nya, yaitu Nabi Muhammad ﷺ. Al-Baghawi menjelaskan beliau disebut khusus karena turunnya Al-Qur'an adalah nikmat khusus bagi beliau dan nikmat umum bagi seluruh manusia. _(baghawi, muyassar)_
+
+➡️ Lafaz **ٱلْكِتَٰبَ** Al-Kitab yang dimaksud adalah Al-Qur'an. Ibnu Katsir menyebutnya Kitab yang mulia, yang dengannya manusia dikeluarkan dari kegelapan menuju cahaya. _(muyassar, katsir)_
+
+➡️ Lafaz **وَلَمْ يَجْعَل لَّهُۥ** Wa lam yaj'al lahu berarti dan Dia tidak menjadikan padanya. Ini penafian: tidak ada sedikit pun penyimpangan yang Allah letakkan dalam Kitab-Nya. _(muyassar, katsir)_
+
+➡️ Lafaz **عِوَجَا** 'Iwaj berarti kebengkokan atau kemiringan. Ath-Thabari menerangkan bentuk berkasrah ini dipakai untuk kebengkokan dalam agama dan hal yang tidak berdiri kasatmata, dan ia menukil dari Ibnu 'Abbas: tidak dijadikan samar atau rancu. _(thabari, saddi, katsir)_
 
 #### **🧠💭 TADABBUR AYAT 1**
-Nikmat yang karenanya Allah ﷻ memuji diri-Nya di awal surah ini adalah Al-Qur'an. Pantaslah ia diterima sebagai nikmat terbesar, bukan sebagai beban hafalan.
+Surah ini dibuka dengan pujian, dan sebab pujian yang disebut adalah Al-Qur'an. Maka Al-Qur'an pantas disambut sebagai nikmat terbesar, bukan sebagai beban. Kitab yang tidak bengkok layak dijadikan ukuran untuk meluruskan diri.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** As-Sa'di dan Ibnu Katsir menjelaskan bahwa Allah memuji diri-Nya atas diturunkannya Al-Qur'an, nikmat paling agung bagi penduduk bumi. Dengannya manusia dikeluarkan dari kegelapan menuju cahaya.
+➡️ **Pesan Utama:** Allah membuka surah ini dengan memuji diri-Nya atas diturunkannya Al-Qur'an kepada Rasul-Nya. Ibnu Katsir menjelaskan bahwa Allah memuji diri-Nya pada awal dan akhir berbagai perkara, karena Dia terpuji dalam segala keadaan. As-Sa'di menambahkan bahwa pujian ini sekaligus mengajari hamba agar memuji-Nya atas diutusnya Rasul dan diturunkannya Kitab.
 
-➡️ **Ma'rifatullah:** Allah Maha Terpuji karena kesempurnaan sifat-Nya dan karena nikmat-Nya yang lahir maupun batin. Dia sendiri membimbing hamba-Nya cara memuji-Nya atas diutusnya Rasul dan diturunkannya Kitab.
+Kitab itu disifati dengan dua sifat yang menunjukkan kesempurnaannya: tidak ada kebengkokan padanya, dan ia lurus (disebut pada ayat 2). Menurut As-Sa'di, tidak bengkok berarti beritanya tidak dusta serta perintah dan larangannya tidak zalim dan tidak sia-sia.
 
-➡️ **Dimensi Hati:** Rasulullah ﷺ disebut sebagai "hamba-Nya" pada saat disebut menerima wahyu. Hati yang ingin dekat dengan Al-Qur'an perlu datang sebagai hamba yang butuh, bukan sebagai orang yang merasa sudah cukup.
+As-Sa'di merinci buah kelurusannya. Beritanya memenuhi hati dengan pengetahuan dan iman, seperti berita tentang nama, sifat, dan perbuatan Allah serta perkara gaib yang telah lalu dan yang akan datang. Perintah dan larangannya menyucikan jiwa karena memuat keadilan, keikhlasan, dan penghambaan kepada Allah semata.
 
-➡️ **Muhasabah:** Ketika membuka mushaf, apakah yang muncul di hati saya rasa syukur atau rasa terbebani? Adakah bagian Al-Qur'an yang saya terima dengan berat karena tidak sesuai keinginan saya?
+Tentang susunan kalimatnya ada dua pandangan. Ibnu Qutaibah dan Al-Baghawi menyebut adanya kata yang didahulukan dan diakhirkan: Dia menurunkan Kitab yang lurus dan tidak menjadikan padanya kebengkokan. Qatadah, sebagaimana dinukil Al-Baghawi, memahaminya tanpa itu: Dia tidak menjadikannya bengkok, tetapi menjadikannya lurus.
 
-➡️ **Amal:** Sebelum memulai hafalan hari ini, ucapkan hamdalah dengan sadar untuk nikmat Al-Qur'an. Sebutkan dalam doa satu perubahan pada diri yang datang karena Al-Qur'an.
+➡️ **Keutamaan:** Ibnu Katsir membawakan riwayat Muslim dan lainnya dari Abud Darda', bahwa Nabi ﷺ bersabda: siapa menghafal sepuluh ayat pertama surah Al-Kahfi akan dijaga dari Dajjal. Lima ayat pertama adalah separuh jalan menuju hafalan itu.
+
+➡️ **Ma'rifatullah:** Allah Maha Terpuji karena kesempurnaan sifat-Nya dan karena nikmat-Nya. Dia tidak membiarkan manusia tanpa petunjuk, tetapi menurunkan Kitab yang bersih dari penyimpangan. Siapa yang mengenal hal ini akan percaya penuh kepada berita-Nya dan tenang menerima hukum-Nya.
+
+➡️ **Dimensi Hati:** Nikmat sebesar ini mengundang syukur, dan syukur melahirkan cinta kepada Al-Qur'an. Nabi ﷺ disebut sebagai hamba-Nya ketika disebut menerima Kitab. Itu mengingatkan bahwa kemuliaan di hadapan wahyu ada pada penghambaan.
+
+➡️ **Muhasabah:** • Ketika membuka mushaf, apakah yang muncul rasa syukur atau rasa terbebani?
+• Adakah ketentuan Al-Qur'an yang saya anggap berat karena tidak sesuai keinginan saya?
+• Apakah saya meluruskan diri dengan Al-Qur'an, atau mencari pembenaran darinya?
+
+➡️ **Amal:** • Ucapkan hamdalah dengan sadar atas nikmat Al-Qur'an sebelum memulai hafalan.
+• Pilih satu perintah atau larangan yang Anda ketahui dari Al-Qur'an, lalu jalankan hari ini.
+• Sebutkan dalam doa satu perubahan pada diri yang datang karena Al-Qur'an.
 
 ---
 
@@ -71,29 +91,43 @@ Nikmat yang karenanya Allah ﷻ memuji diri-Nya di awal surah ini adalah Al-Qur'
 * حَسَنًا = yang baik
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **قَيِّمًا** Qayyim berarti lurus dan tegak. Ath-Thabari memilih makna lurus tanpa pertentangan, sebagian ayatnya membenarkan sebagian yang lain; disebut pula pendapat bahwa ia menjadi penjaga dan pembenar kitab-kitab sebelumnya. _(thabari, baghawi)_
+➡️ Lafaz **قَيِّمًا** Qayyim berarti lurus dan tegak. Ibnu 'Abbas memaknainya adil; Ath-Thabari memilih makna lurus tanpa pertentangan, sebagian ayatnya membenarkan sebagian yang lain. Al-Farra' berpendapat ia menjadi penegak atas kitab-kitab sebelumnya: membenarkan dan menghapus syariatnya. _(thabari, baghawi)_
 
-➡️ Lafaz **بَأْسًا** Ba's adalah hukuman atau azab yang keras. Ibnu Katsir dan As-Sa'di menjelaskan ia mencakup hukuman yang disegerakan di dunia dan azab yang ditangguhkan di akhirat. _(saddi, katsir)_
+➡️ Lafaz **لِّيُنذِرَ** Liyundzira berarti agar memberi peringatan. Ath-Thabari menerangkan sasaran peringatannya tidak disebut karena sudah dipahami, seolah-olah: agar memperingatkan kalian. _(thabari)_
 
-➡️ Lafaz **وَيُبَشِّرَ** Yubasysyir berarti menyampaikan kabar gembira. Kabar itu ditujukan kepada orang beriman yang membenarkan imannya dengan amal saleh, yaitu amal yang menurut As-Sa'di menghimpun keikhlasan dan mengikuti tuntunan. _(saddi, katsir)_
+➡️ Lafaz **بَأْسًا شَدِيدًا** Ba'san syadidan adalah hukuman yang keras. Ibnu Katsir memaknainya hukuman yang disegerakan di dunia dan yang ditangguhkan di akhirat, sedangkan Ath-Thabari memaknai ba's di ayat ini sebagai azab yang disegerakan. _(katsir, saddi, thabari)_
 
-➡️ Lafaz **أَجْرًا حَسَنًا** Ajran hasanan adalah balasan yang baik, yaitu surga. As-Sa'di menambahkan bahwa yang teragung di dalamnya adalah keridaan Allah, dan sifat "baik" menunjukkan tidak ada yang mengeruhkannya. _(muyassar, saddi, baghawi)_
+➡️ Lafaz **مِّن لَّدُنْهُ** Min ladunhu berarti dari sisi-Nya. Ibnu Katsir menegaskan tidak ada seorang pun yang mengazab seperti azab-Nya. _(katsir, baghawi)_
+
+➡️ Lafaz **وَيُبَشِّرَ ٱلْمُؤْمِنِينَ** Yubasysyiral-mu'minin berarti menyampaikan kabar gembira kepada orang beriman, yaitu yang membenarkan Allah, Rasul, dan kitab-kitab-Nya. _(saddi, thabari, muyassar)_
+
+➡️ Lafaz **ٱلَّذِينَ يَعْمَلُونَ ٱلصَّٰلِحَٰتِ** Alladzina ya'malunas-shalihat adalah orang yang mengerjakan kebajikan. Ath-Thabari menjelaskannya sebagai menjalankan perintah Allah dan menjauhi larangan-Nya; As-Sa'di menekankan bahwa amal itu, wajib maupun sunnah, menghimpun keikhlasan dan mengikuti tuntunan. _(thabari, saddi)_
+
+➡️ Lafaz **أَنَّ لَهُمْ** Anna lahum berarti bahwa bagi mereka. Ini isi kabar gembiranya: balasan yang sudah Allah tetapkan atas iman dan amal. _(saddi, thabari)_
+
+➡️ Lafaz **أَجْرًا حَسَنًا** Ajran hasanan adalah balasan yang baik, yaitu surga. As-Sa'di menambahkan bahwa yang teragung di dalamnya adalah keridaan Allah, dan sifat baik itu menunjukkan tidak ada yang mengeruhkannya. _(baghawi, saddi, muyassar)_
 
 #### **🧠💭 TADABBUR AYAT 2**
-Al-Qur'an yang lurus datang membawa peringatan dan kabar gembira sekaligus. Keduanya adalah rahmat: bahaya diberitahukan sebelum terjatuh, dan balasan dijanjikan agar hamba bersemangat.
+Al-Qur'an yang lurus membawa peringatan dan kabar gembira sekaligus. Keduanya rahmat: bahaya diberitahukan sebelum terjatuh, dan balasan dijanjikan agar hamba bersemangat. Kabar gembira itu ditujukan kepada iman yang dibuktikan dengan amal.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Al-Muyassar menerangkan bahwa Al-Qur'an adalah kitab yang lurus tanpa perselisihan dan pertentangan. Ia memperingatkan orang kafir akan azab yang keras dan memberi kabar gembira kepada orang beriman yang beramal saleh.
+➡️ **Pesan Utama:** Ayat 1 menafikan kebengkokan, lalu ayat ini menetapkan kelurusan. Al-Muyassar menerangkan bahwa Allah menjadikannya kitab yang lurus, tanpa perselisihan dan pertentangan. Ath-Thabari menguatkan makna ini: sebagiannya membenarkan dan menjadi saksi bagi sebagian yang lain, tanpa penyimpangan dari kebenaran.
 
-➡️ **Ma'rifatullah:** Azab itu datang dari sisi Allah, dan Ibnu Katsir menegaskan tidak ada yang mampu mengazab seperti azab-Nya. As-Sa'di menjelaskan bahwa peringatan-Nya termasuk kasih sayang, karena Dia menerangkan hukuman sekaligus sebab-sebab yang menjerumuskan ke dalamnya.
+Tujuan pertama yang disebut adalah peringatan akan hukuman yang keras dari sisi Allah bagi yang menyelisihi dan mendustakan. As-Sa'di memandang peringatan ini sebagai nikmat dan rahmat, karena Allah menerangkan hukuman sekaligus sebab-sebab yang menjerumuskan ke dalamnya. Dengan begitu hamba dapat menghindar.
 
-➡️ **Dimensi Hati:** Hati membutuhkan rasa takut dan harap bersama-sama. Takut menahan dari pelanggaran, sedangkan harap menggerakkan untuk beramal.
+Tujuan kedua adalah kabar gembira bagi orang beriman yang beramal saleh. Ibnu Katsir menyebut mereka sebagai orang yang membuktikan imannya dengan amal. Balasannya adalah surga, dan As-Sa'di menyebut keridaan Allah sebagai bagian yang paling agung darinya.
 
-➡️ **Muhasabah:** Saat membaca ayat ancaman, apakah saya merasa itu hanya untuk orang lain? Sudahkah iman saya tampak dalam amal yang ikhlas dan sesuai tuntunan?
+➡️ **Ma'rifatullah:** Allah memiliki hukuman yang tidak tertandingi, dan Dia pula yang menyediakan balasan yang baik. Dia tidak menghukum tanpa peringatan. Mengenal dua hal ini membuat hamba mengagungkan-Nya sekaligus berharap kepada-Nya.
 
-➡️ **Amal:** Pilih satu amal saleh hari ini, niatkan hanya untuk Allah, dan kerjakan sesuai sunnah. Tinggalkan juga satu perbuatan yang Anda tahu dilarang.
+➡️ **Dimensi Hati:** Hati membutuhkan rasa takut dan harap bersama-sama. Takut menahan dari pelanggaran, sedangkan harap menggerakkan untuk beramal. Bila hanya salah satu yang hidup, langkah mudah condong kepada lalai atau putus asa.
 
-➡️ **Kaitan Ayat:** Ayat 1 menafikan kebengkokan, lalu ayat 2 menetapkan kelurusan. Menurut Ibnu 'Abbas sebagaimana dinukil Ath-Thabari, susunan maknanya: Dia menurunkan Kitab yang lurus dan tidak menjadikan padanya kebengkokan.
+➡️ **Muhasabah:** • Saat membaca ayat ancaman, apakah saya merasa itu hanya untuk orang lain?
+• Sudahkah iman saya tampak dalam amal?
+• Apakah amal itu ikhlas dan sesuai tuntunan?
+
+➡️ **Amal:** • Pilih satu amal saleh hari ini dan niatkan hanya untuk Allah.
+• Periksa bahwa caranya sesuai sunnah sebelum mengerjakannya.
+• Tinggalkan satu perbuatan yang Anda tahu dilarang.
 
 ---
 
@@ -109,25 +143,33 @@ Al-Qur'an yang lurus datang membawa peringatan dan kabar gembira sekaligus. Kedu
 * أَبَدًا = selama-lamanya
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **مَّٰكِثِينَ** Makitsin berasal dari makna tinggal atau menetap. Ath-Thabari menjelaskannya: mereka kekal, tidak berpindah dan tidak dipindahkan dari balasan itu. _(thabari, baghawi)_
+➡️ Lafaz **مَّٰكِثِينَ** Makitsin berarti orang-orang yang tinggal menetap. Ath-Thabari menjelaskannya: mereka kekal, tidak berpindah dan tidak dipindahkan dari balasan itu. _(thabari, baghawi)_
 
-➡️ Lafaz **أَبَدًا** Abadan berarti selama-lamanya. Ibnu Katsir menerangkan balasan itu terus-menerus, tidak lenyap dan tidak berakhir. _(katsir)_
+➡️ Lafaz **فِيهِ** Fihi berarti di dalamnya, yaitu di dalam balasan yang baik pada ayat 2. Ibnu Katsir menyebutnya pahala di sisi Allah, yakni surga. _(katsir, thabari)_
+
+➡️ Lafaz **أَبَدًا** Abadan berarti selama-lamanya. Ibnu Katsir menerangkan balasan itu terus-menerus, tidak lenyap dan tidak berakhir. _(katsir, saddi)_
 
 #### **🧠💭 TADABBUR AYAT 3**
-Balasan bagi orang beriman tidak memiliki ujung. Ia pantas diperjuangkan melebihi kesenangan yang sebentar.
+Balasan bagi orang beriman tidak memiliki ujung. Amal yang dikerjakan dalam umur yang pendek dibalas dengan nikmat yang tidak terputus. Karena itu ia pantas diperjuangkan melebihi kesenangan yang sebentar.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Al-Muyassar, As-Sa'di, dan Ibnu Katsir menjelaskan bahwa balasan yang baik itu adalah surga yang kekal. As-Sa'di menambahkan bahwa nikmatnya bertambah setiap waktu.
+➡️ **Pesan Utama:** Ayat ini menyempurnakan kabar gembira pada ayat 2: balasan itu bukan hanya baik, tetapi juga kekal. Al-Muyassar menjelaskan bahwa mereka tinggal dalam kenikmatan itu dan tidak meninggalkannya. Ibnu Ishaq, sebagaimana dinukil Ath-Thabari, menyebutnya negeri keabadian yang penghuninya tidak mati.
 
-➡️ **Ma'rifatullah:** Allah Maha Pemurah: amal yang dikerjakan dalam umur yang terbatas dibalas dengan nikmat yang tidak terputus. Janji ini disampaikan-Nya dalam Kitab yang lurus, tanpa dusta di dalamnya.
+As-Sa'di menjelaskan kekekalan itu dari dua sisi: nikmatnya tidak hilang dari mereka dan mereka pun tidak berpisah darinya. Bahkan nikmat itu bertambah pada setiap waktu.
 
-➡️ **Dimensi Hati:** Lelah dalam ketaatan terasa ringan bila hati mengingat kekalnya balasan. Sebaliknya, kenikmatan yang melalaikan tampak kecil karena pasti berakhir.
+As-Sa'di juga menarik faedah dari penyebutan kabar gembira. Kabar gembira mengharuskan adanya penjelasan amal yang mengantarkan kepadanya. Karena itu Al-Qur'an memuat setiap amal saleh yang membuat jiwa layak bergembira.
 
-➡️ **Muhasabah:** Berapa banyak waktu saya hari ini habis untuk hal yang manfaatnya selesai hari ini juga? Apakah ada ketaatan yang saya tunda karena terasa berat?
+➡️ **Ma'rifatullah:** Allah Maha Pemurah: balasan-Nya jauh melampaui panjang amal hamba. Janji ini disampaikan dalam Kitab yang lurus, sehingga tidak ada keraguan padanya. Yakin kepada janji-Nya menguatkan hamba untuk bertahan di atas ketaatan.
 
-➡️ **Amal:** Kerjakan hari ini satu ketaatan yang biasa Anda tunda. Sesudahnya, mintalah surga kepada Allah dalam doa.
+➡️ **Dimensi Hati:** Lelah dalam ketaatan terasa ringan bila hati mengingat kekalnya balasan. Sebaliknya, kenikmatan yang melalaikan tampak kecil karena pasti berakhir. Rindu kepada surga menjadi pendorong yang tidak bergantung pada pujian manusia.
 
-➡️ **Kaitan Ayat:** Ayat 3 menyempurnakan kabar gembira pada ayat 2: balasan itu bukan hanya baik, tetapi juga kekal.
+➡️ **Muhasabah:** • Berapa banyak waktu saya hari ini habis untuk hal yang manfaatnya selesai hari ini juga?
+• Apakah ada ketaatan yang saya tunda karena terasa berat?
+• Apakah saya lebih sering merindukan kesenangan dunia daripada surga?
+
+➡️ **Amal:** • Kerjakan hari ini satu ketaatan yang biasa Anda tunda.
+• Mintalah surga kepada Allah dalam doa sesudahnya.
+• Kurangi satu kegiatan sia-sia dan isi waktunya dengan membaca Al-Qur'an.
 
 ---
 
@@ -146,25 +188,33 @@ Balasan bagi orang beriman tidak memiliki ujung. Ia pantas diperjuangkan melebih
 * وَلَدًا = seorang anak
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **وَيُنذِرَ** Yundzir berarti memberi peringatan, yaitu menyampaikan ancaman agar dijauhi. Kata ini sudah muncul pada ayat 2 secara umum, lalu diulang di sini khusus untuk orang yang mengatakan Allah mempunyai anak. _(muyassar, thabari)_
+➡️ Lafaz **وَيُنذِرَ** Wa yundzira berarti dan agar memberi peringatan. Kata ini sudah muncul pada ayat 2 secara umum, lalu diulang untuk satu golongan secara khusus. Ancamannya menurut Ath-Thabari mencakup hukuman yang disegerakan dan azab yang ditangguhkan. _(muyassar, thabari)_
 
-➡️ Lafaz **ٱتَّخَذَ ٱللَّهُ وَلَدًا** Maksudnya klaim bahwa Allah mengambil anak. Ibnu Katsir menukil Ibnu Ishaq bahwa mereka adalah musyrik Arab yang menyebut malaikat anak-anak perempuan Allah, sedangkan As-Sa'di memasukkan pula Yahudi dan Nasrani. _(thabari, saddi, katsir)_
+➡️ Lafaz **ٱلَّذِينَ قَالُوا۟** Alladzina qalu berarti orang-orang yang berkata. Ath-Thabari memaknainya kaum musyrik Quraisy dan selain mereka; As-Sa'di memasukkan Yahudi, Nasrani, dan musyrikin. _(thabari, saddi)_
+
+➡️ Lafaz **ٱتَّخَذَ ٱللَّهُ وَلَدًا** Ittakhadzallahu walada berarti Allah mengambil seorang anak. Ibnu Katsir dan Ath-Thabari menukil Ibnu Ishaq: ini ucapan musyrik Arab yang menyembah malaikat dan menyebutnya anak-anak perempuan Allah. _(katsir, thabari)_
 
 #### **🧠💭 TADABBUR AYAT 4**
-Peringatan diulang secara khusus untuk klaim bahwa Allah mempunyai anak. Ini menunjukkan betapa besar pelanggarannya terhadap tauhid.
+Peringatan diulang khusus untuk klaim bahwa Allah mempunyai anak. Ini menunjukkan betapa berat pelanggarannya terhadap tauhid. Menjaga kemurnian keyakinan tentang Allah didahulukan di awal surah.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Al-Muyassar menjelaskan bahwa Al-Qur'an memperingatkan orang-orang musyrik yang mengatakan Allah mengambil anak. Ath-Thabari menerangkan ancamannya mencakup hukuman yang disegerakan dan azab yang ditangguhkan.
+➡️ **Pesan Utama:** Setelah peringatan umum pada ayat 2, Al-Qur'an mengkhususkan peringatan bagi mereka yang mengatakan Allah mengambil anak. Pengulangan ini menonjolkan satu penyimpangan di antara semua yang diperingatkan.
 
-➡️ **Ma'rifatullah:** Allah Mahasempurna dan tidak membutuhkan anak. As-Sa'di menjelaskan bahwa klaim itu mengandung penisbatan kekurangan kepada-Nya serta anggapan ada yang berbagi kekhususan rububiyah dan uluhiyah.
+Para mufassir menyebut cakupan pelakunya dengan keluasan yang berbeda. Ibnu Ishaq menyebut musyrik Arab yang menganggap malaikat anak perempuan Allah. Ath-Thabari memasukkan musyrik dari kaum Nabi ﷺ dan selain mereka, sedangkan As-Sa'di menyebut Yahudi, Nasrani, dan musyrikin.
 
-➡️ **Dimensi Hati:** Tauhid perlu dijaga dengan rasa pengagungan. Hati yang mengagungkan Allah tidak rela disandarkan kepada-Nya sesuatu yang tidak layak.
+As-Sa'di menegaskan bahwa mereka tidak mengatakannya atas dasar ilmu dan keyakinan yang benar. Bantahannya dirinci pada ayat berikutnya.
 
-➡️ **Muhasabah:** Sejauh mana saya mengenal sifat-sifat Allah yang saya sembah? Adakah ucapan atau kebiasaan saya yang menggantungkan diri kepada selain-Nya?
+➡️ **Ma'rifatullah:** Allah Mahasempurna dan tidak membutuhkan anak. As-Sa'di menjelaskan bahwa klaim itu menisbatkan kekurangan kepada-Nya dan menganggap ada yang berbagi kekhususan rububiyah serta uluhiyah. Tauhid berarti mengesakan-Nya dalam keduanya.
 
-➡️ **Amal:** Baca surah Al-Ikhlas hari ini sambil memperhatikan penafian anak bagi Allah. Pelajari makna satu ayatnya dari kitab tafsir.
+➡️ **Dimensi Hati:** Hati yang mengagungkan Allah tidak rela sesuatu yang tidak layak disandarkan kepada-Nya. Rasa pengagungan ini menjaga tauhid dari dalam. Ia juga membuat hamba ingin orang lain mengenal Allah dengan benar.
 
-➡️ **Kaitan Ayat:** Ayat 2 memperingatkan secara umum, ayat 4 mengkhususkan satu penyimpangan yang paling berat.
+➡️ **Muhasabah:** • Sejauh mana saya mengenal sifat-sifat Allah yang saya sembah?
+• Adakah ucapan atau kebiasaan saya yang menggantungkan hati kepada selain-Nya?
+• Apakah saya menganggap ringan ucapan yang merusak tauhid?
+
+➡️ **Amal:** • Baca surah Al-Ikhlas sambil memperhatikan penafian anak bagi Allah.
+• Pelajari satu nama Allah beserta maknanya dari sumber yang tepercaya.
+• Berdoalah agar dijauhkan dari syirik yang disadari maupun tidak.
 
 ---
 
@@ -192,26 +242,44 @@ Peringatan diulang secara khusus untuk klaim bahwa Allah mempunyai anak. Ini men
 * كَذِبًا = kebohongan
 
 #### **✍️🔍 INTISARI TAFSIR MUFRADAT**
-➡️ Lafaz **مِنْ عِلْمٍ** 'Ilm berarti pengetahuan; susunan ini menafikan pengetahuan sama sekali. Al-Baghawi menjelaskan mereka mengucapkannya karena kebodohan, bukan berdasarkan ilmu, demikian pula leluhur yang mereka ikuti. _(saddi, baghawi)_
+➡️ Lafaz **مَّا لَهُم بِهِۦ** Ma lahum bihi berarti mereka tidak mempunyai tentang itu. Ibnu Katsir mengembalikan kata ganti bihi kepada ucapan yang mereka ada-adakan, sedangkan Ath-Thabari mengembalikannya kepada Allah. _(katsir, thabari)_
 
-➡️ Lafaz **كَبُرَتْ كَلِمَةً** Kaburat kalimatan berarti alangkah besar perkataan itu. Ibnu Katsir menjelaskan ungkapan ini menggambarkan buruknya ucapan mereka dan besarnya kedustaan yang mereka buat. _(saddi, katsir, thabari)_
+➡️ Lafaz **مِنْ عِلْمٍ** Min 'ilmin berarti pengetahuan sedikit pun; susunan ini menafikan ilmu sama sekali. Al-Baghawi menjelaskan mereka mengucapkannya karena kebodohan. _(baghawi, saddi)_
 
-➡️ Lafaz **كَذِبًا** Kadzib adalah dusta, lawan dari kejujuran. Menurut As-Sa'di, yang mereka ucapkan adalah dusta murni tanpa kebenaran sedikit pun. _(saddi)_
+➡️ Lafaz **وَلَا لِـَٔابَآئِهِمْ** Wa la li-aba'ihim berarti dan tidak pula nenek moyang mereka, yaitu para pendahulu yang mereka ikuti. _(katsir, saddi, thabari)_
+
+➡️ Lafaz **كَبُرَتْ كَلِمَةً** Kaburat kalimatan berarti alangkah besar perkataan itu. Ibnu Katsir menyebut kalimatan dibaca nashab sebagai penjelas, atau sebagai ungkapan takjub. Sebagian qari Makkah membacanya rafa', tetapi Ath-Thabari menguatkan nashab karena disepakati para qari yang menjadi hujah. _(katsir, thabari, baghawi)_
+
+➡️ Lafaz **تَخْرُجُ مِنْ أَفْوَٰهِهِمْ** Takhruju min afwahihim berarti keluar dari mulut mereka. Ibnu Katsir menjelaskan ucapan itu tidak punya sandaran selain perkataan mereka sendiri. _(katsir, baghawi)_
+
+➡️ Lafaz **إِن يَقُولُونَ إِلَّا** In yaquluna illa berarti mereka tidak mengatakan kecuali. Susunan ini membatasi isi ucapan mereka hanya pada apa yang disebut sesudahnya. _(baghawi, thabari)_
+
+➡️ Lafaz **كَذِبًا** Kadziba adalah dusta. As-Sa'di menyebutnya dusta murni tanpa kebenaran sedikit pun; Ath-Thabari menyebutnya kebohongan yang diada-adakan terhadap Allah. _(saddi, thabari)_
 
 #### **🧠💭 TADABBUR AYAT 5**
-Berbicara tentang Allah ﷻ harus dengan ilmu. Mengikuti ucapan leluhur tidak mengubah dusta menjadi kebenaran.
+Berbicara tentang Allah ﷻ harus dengan ilmu. Mengikuti ucapan leluhur tidak mengubah dusta menjadi kebenaran. Ucapan yang ringan di lisan bisa sangat besar di sisi Allah.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** As-Sa'di menunjukkan bantahan yang bertahap: ucapan itu tanpa ilmu, lalu sangat buruk, lalu dusta. Ibnu Katsir menambahkan bahwa mereka tidak punya sandaran selain ucapan mereka sendiri.
+➡️ **Pesan Utama:** Ayat sebelumnya menyebut klaim bahwa Allah mempunyai anak, dan ayat ini membongkar nilainya. Al-Muyassar menjelaskan bahwa mereka tidak memiliki ilmu atas klaim itu, demikian pula para pendahulu yang mereka tiru.
 
-➡️ **Ma'rifatullah:** Keagungan Allah membuat ucapan dusta tentang-Nya menjadi perkara yang sangat besar. Ath-Thabari menjelaskan bahwa mereka mengucapkannya karena tidak mengenal Allah dan keagungan-Nya.
+As-Sa'di menunjukkan bantahan yang bertahap. Pertama, ucapan itu tanpa ilmu, dan berkata tentang Allah tanpa ilmu jelas terlarang. Kedua, ia sangat buruk dan berat hukumannya. Ketiga, ia dusta yang bertentangan dengan kebenaran.
 
-➡️ **Dimensi Hati:** Lisan mencerminkan apa yang diterima hati tanpa diperiksa. Rasa takut berkata tentang Allah tanpa ilmu membuat seorang hamba berani mengatakan "saya belum tahu".
+As-Sa'di menambahkan bahwa mereka hanya mengikuti dugaan dan hawa nafsu. Ath-Thabari menjelaskan akarnya: mereka tidak mengenal Allah dan keagungan-Nya, begitu pula leluhur mereka.
 
-➡️ **Muhasabah:** Pernahkah saya berbicara tentang agama hanya karena kebiasaan atau "kata orang"? Apakah saya memeriksa dalilnya sebelum meneruskannya kepada orang lain?
+➡️ **Ma'rifatullah:** Keagungan Allah membuat kedustaan tentang-Nya menjadi perkara yang sangat besar. Mengenal Allah menjaga lisan dari berbicara sembarangan tentang-Nya. Apa yang ditetapkan bagi-Nya harus bersandar pada ilmu.
 
-➡️ **Amal:** Hari ini, tahan satu ucapan atau kiriman tentang agama yang belum Anda ketahui dasarnya. Periksa dahulu kepada sumber atau orang yang berilmu.
+➡️ **Dimensi Hati:** Lisan menampakkan apa yang diterima hati tanpa diperiksa. Rasa takut berkata tentang Allah tanpa ilmu membuat hamba tidak malu mengatakan belum tahu. Kesetiaan kepada kebenaran harus lebih kuat daripada kesetiaan kepada kebiasaan.
 
-➡️ **Kaitan Ayat:** Ayat 4 menyebut ucapannya, ayat 5 membongkar nilainya.
+➡️ **Ibrah:** • Banyaknya atau tuanya orang yang mengatakan sesuatu tidak menjadikannya benar.
+• Keyakinan tentang Allah wajib berdiri di atas ilmu.
+• Kebodohan yang diwariskan tetaplah kebodohan.
+
+➡️ **Muhasabah:** • Pernahkah saya berbicara tentang agama hanya karena kebiasaan atau kata orang?
+• Apakah saya memeriksa dalil sebelum meneruskannya?
+• Beranikah saya berkata belum tahu?
+
+➡️ **Amal:** • Tahan satu ucapan atau kiriman tentang agama yang belum Anda ketahui dasarnya.
+• Periksa dasarnya kepada sumber atau orang yang berilmu.
+• Bila pernah meneruskan hal yang keliru, luruskan dengan baik.
 
 ---
