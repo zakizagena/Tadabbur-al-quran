@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 82,
  "sampai": 82,
- "inti_tema": "Hikmah ketiga: harta anak yatim dijaga karena kesalehan ayahnya, dan semua itu atas perintah Allah ﷻ.",
+ "inti_tema": "Dinding ditegakkan untuk menjaga harta dua anak yatim yang ayahnya saleh, dan semua dilakukan atas perintah Allah.",
  "ayat": [
   {
    "no": 82,
@@ -17,15 +17,15 @@
     ],
     [
      1,
-     "maka adalah"
+     "maka ia milik"
     ],
     [
      1,
-     "milik dua anak"
+     "dua anak"
     ],
     [
      1,
-     "yatim"
+     "yang yatim"
     ],
     [
      1,
@@ -61,7 +61,7 @@
     ],
     [
      1,
-     "orang saleh"
+     "seorang saleh"
     ],
     [
      1,
@@ -69,7 +69,7 @@
     ],
     [
      1,
-     "Rabbmu"
+     "Tuhanmu"
     ],
     [
      1,
@@ -81,7 +81,7 @@
     ],
     [
      1,
-     "usia dewasa keduanya"
+     "kedewasaan"
     ],
     [
      1,
@@ -101,7 +101,7 @@
     ],
     [
      1,
-     "Rabbmu"
+     "Tuhanmu"
     ],
     [
      1,
@@ -113,7 +113,7 @@
     ],
     [
      1,
-     "menurut"
+     "dari"
     ],
     [
      1,
@@ -137,11 +137,11 @@
     ],
     [
      1,
-     "engkau sanggup"
+     "engkau mampu"
     ],
     [
      1,
-     "atasnya"
+     "terhadapnya"
     ],
     [
      1,
@@ -149,61 +149,179 @@
     ]
    ],
    "cue_arab": [
-    12,
+    1,
     3
    ],
-   "cue_makna": "Ayah yang saleh",
+   "cue_makna": "Adapun dinding itu",
    "mufradat": [
     {
      "kata": [
-      10,
-      1
+      1,
+      2
      ],
-     "penjelasan": "Muyassar: emas dan perak; sebagian salaf: ilmu. Ibnu Katsir menyebut makna harta lebih tampak dan pilihan Ibnu Jarir.",
+     "penjelasan": "Wa ammal-jidar berarti adapun dinding itu.",
      "rujukan": [
       "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      3
+     ],
+     "penjelasan": "Fa kana lighulamaini yatimain berarti milik dua anak yatim.",
+     "rujukan": [
+      "muyassar",
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      2
+     ],
+     "penjelasan": "Fil-madinah berarti di kota itu. Ibnu Katsir: negeri pada ayat 77 disebut juga kota.",
+     "rujukan": [
       "katsir"
      ]
     },
     {
      "kata": [
-      33,
-      1
+      8,
+      4
      ],
-     "penjelasan": "Pada ayat 78 memakai \"tastathi'\", di sini \"tasthi'\" yang lebih ringan setelah perkara dijelaskan.",
+     "penjelasan": "Wa kana tahtahu kanzun lahuma berarti di bawahnya ada simpanan milik keduanya. Ath-Thabari menguatkan berupa harta; ada pendapat berupa ilmu.",
      "rujukan": [
-      "katsir"
+      "thabari",
+      "katsir",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      12,
+      3
+     ],
+     "penjelasan": "Wa kana abuhuma shaliha berarti ayah keduanya orang saleh.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      15,
+      2
+     ],
+     "penjelasan": "Fa arada rabbuka berarti maka Tuhanmu menghendaki.",
+     "rujukan": [
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      17,
+      3
+     ],
+     "penjelasan": "An yablugha asyuddahuma berarti agar keduanya dewasa dan kuat.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      20,
+      2
+     ],
+     "penjelasan": "Wa yastakhrija kanzahuma berarti lalu keduanya mengeluarkan simpanan mereka.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      22,
+      3
+     ],
+     "penjelasan": "Rahmatan min rabbik berarti sebagai rahmat dari Tuhanmu.",
+     "rujukan": [
+      "saddi",
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      25,
+      4
+     ],
+     "penjelasan": "Wa ma fa'altuhu 'an amri berarti aku tidak melakukannya atas kemauanku sendiri, tetapi atas perintah Allah.",
+     "rujukan": [
+      "muyassar",
+      "thabari",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      29,
+      7
+     ],
+     "penjelasan": "Dzalika ta'wilu ma lam tasthi' 'alaihi shabra berarti itulah hakikat perkara yang engkau tidak mampu bersabar atasnya.",
+     "rujukan": [
+      "saddi",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Kesalehan orang tua membawa penjagaan bagi keturunannya.",
+   "tadabbur": "Kesalehan seorang ayah menjadi sebab penjagaan bagi anaknya.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "As-Sa'di memetik adab: cacat disandarkan pada diri (ayat 79), kebaikan disandarkan kepada Allah (ayat ini)."
+     "isi": "Dinding yang diperbaiki tanpa upah menjaga hak dua anak yatim sampai mereka cukup kuat untuk mengambilnya.\n\nAs-Sa'di menyebut bahwa keadaan mereka sebagai yatim mengundang belas kasih, dan Allah menjaga mereka karena kesalehan ayahnya.\n\nKhidhr menegaskan bahwa ia tidak bertindak dari dirinya. As-Sa'di menilai hal itu rahmat dan perintah Allah, dan memandangnya sebagai ilham, bukan bukti kenabian.\n\nBeliau menyimpulkan bahwa ketiga kejadian ini contoh kelembutan takdir: Allah dapat menetapkan hal yang tidak disukai demi kebaikan agama atau dunia hamba, agar hamba mengenal-Nya dan ridha."
     },
     {
      "judul": "Ma'rifatullah",
-     "isi": "Rahmat Allah menjaga orang lemah lewat cara yang tidak mereka sadari."
+     "isi": "Allah Maha Penyayang, Maha Lembut, dan memelihara keturunan orang saleh."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Tenang lahir dari percaya bahwa di balik takdir ada rahmat, walau belum terlihat."
+    },
+    {
+     "judul": "Kaitan Ayat",
+     "isi": "Kisah ini dibuka dengan tekad mencari ilmu dan ditutup dengan pengakuan bahwa hikmah Allah lebih luas daripada yang tampak."
+    },
+    {
+     "judul": "Ibrah",
+     "isi": "• Perhatikan adab lafaz: cacat perahu disandarkan Khidhr kepada dirinya, sedangkan kebaikan kepada Tuhannya.\n• Manfaat amal saleh dapat sampai kepada anak."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Warisan apa yang saya siapkan: harta saja, atau kesalehan?"
+     "isi": "• Apakah kesalehan saya cukup menjadi bekal bagi orang yang saya tinggalkan?\n• Takdir mana yang perlu saya terima dengan baik sangka?"
     },
     {
      "judul": "Amal",
-     "isi": "Bantu anak yatim atau doakan mereka."
+     "isi": "• Jaga amanah harta milik orang lain.\n• Perbaiki satu ibadah demi diri dan keluarga."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Satu ayat panjang: pemilik dinding, harta, ayah saleh, kehendak Rabb, bukan kemauan sendiri, penutup kisah.",
+  "ringkasan": "Dinding itu milik dua anak yatim dan menyimpan harta mereka. Ayah mereka saleh, maka Tuhan menghendaki keduanya dewasa lalu mengambilnya. Semua itu bukan kemauan Khidhr sendiri.",
   "muhasabah": [
-   "Apakah amal saya akan menjadi kebaikan bagi keluarga?"
+   "Warisan apa yang saya siapkan untuk keluarga?",
+   "Apakah saya bersabar menunggu hikmah?"
   ],
   "amal": [
-   "Rutinkan satu amal saleh dan libatkan keluarga."
+   "Lakukan satu amal saleh dengan niat kebaikan bagi keluarga.",
+   "Santuni atau bantu anak yatim.",
+   "Hafalkan ayat 82 dan sambungkan dengan ayat 80–81."
   ]
  }
 }

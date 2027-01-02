@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 77,
  "sampai": 77,
- "inti_tema": "Dinding ditegakkan tanpa upah di negeri yang enggan menjamu.",
+ "inti_tema": "Kebaikan diberikan kepada penduduk yang kikir tanpa meminta upah.",
  "ayat": [
   {
    "no": 77,
@@ -13,7 +13,7 @@
     ],
     [
      1,
-     "sehingga"
+     "hingga"
     ],
     [
      1,
@@ -33,11 +33,11 @@
     ],
     [
      1,
-     "keduanya meminta makanan"
+     "keduanya meminta makan"
     ],
     [
      1,
-     "dari penduduknya"
+     "penduduknya"
     ],
     [
      1,
@@ -61,11 +61,11 @@
     ],
     [
      1,
-     "dinding"
+     "sebuah dinding"
     ],
     [
      1,
-     "yang hendak"
+     "ingin"
     ],
     [
      1,
@@ -77,11 +77,11 @@
     ],
     [
      1,
-     "lalu ia menegakkannya"
+     "lalu dia menegakkannya"
     ],
     [
      1,
-     "ia berkata"
+     "dia berkata"
     ],
     [
      1,
@@ -93,60 +93,151 @@
     ],
     [
      1,
-     "tentu engkau mengambil"
+     "niscaya engkau mengambil"
     ],
     [
      1,
-     "untuk itu"
+     "atasnya"
     ],
     [
      1,
      "upah"
     ]
    ],
-   "cue_arab": [16, 3],
-   "cue_makna": "Menegakkan dinding",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Dinding negeri kikir",
    "mufradat": [
+    {
+     "kata": [
+      1,
+      4
+     ],
+     "penjelasan": "Fanthalaqa hatta idza ataya berarti keduanya berjalan hingga mendatangi.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      2
+     ],
+     "penjelasan": "Ahla qaryah berarti penduduk suatu negeri. Ada yang menyebut Ailah; ayat tidak menyebut namanya.",
+     "rujukan": [
+      "katsir",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      2
+     ],
+     "penjelasan": "Istath'ama ahlaha berarti meminta jamuan kepada penduduknya.",
+     "rujukan": [
+      "muyassar",
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      3
+     ],
+     "penjelasan": "Fa abau an yudhayyifuhuma berarti mereka enggan menjamu keduanya.",
+     "rujukan": [
+      "katsir",
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      12,
+      3
+     ],
+     "penjelasan": "Fa wajada fiha jidara berarti keduanya mendapati sebuah dinding di sana.",
+     "rujukan": [
+      "thabari",
+      "muyassar"
+     ]
+    },
     {
      "kata": [
       15,
       3
      ],
-     "penjelasan": "Dinding miring yang hampir jatuh.",
+     "penjelasan": "Yuridu an yanqadhdha berarti hampir roboh. Ibnu Katsir: kata ingin bermakna condong.",
      "rujukan": [
+      "katsir",
+      "gharib",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      18,
+      1
+     ],
+     "penjelasan": "Fa aqamahu berarti lalu menegakkannya kembali.",
+     "rujukan": [
+      "saddi",
       "muyassar",
       "katsir"
      ]
+    },
+    {
+     "kata": [
+      19,
+      6
+     ],
+     "penjelasan": "Qala lau syi'ta lattakhadzta 'alaihi ajra berarti bila mau, engkau bisa meminta upah atasnya, untuk membeli makanan.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
+     ]
     }
    ],
-   "tadabbur": "Berbuat baik tidak bergantung pada baiknya perlakuan orang.",
+   "tadabbur": "Penolakan orang tidak menghentikan kebaikannya.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Ibnu Katsir: penduduknya kikir; As-Sa'di: padahal menjamu wajib atas mereka."
+     "isi": "Keduanya lapar dan ditolak. Dalam hadis yang dinukil Ibnu Katsir, penduduk negeri itu disebut kikir.\n\nDi sana Khidhr memperbaiki dinding tanpa diminta dan tanpa upah.\n\nMusa heran karena upahnya bisa memenuhi kebutuhan mereka. As-Sa'di menyebut menjamu itu wajib atas penduduk negeri tersebut.\n\nUcapan itu kembali mempertanyakan perbuatan Khidhr, sehingga syarat pada ayat 76 berlaku."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah mengatur kebaikan bagi hamba-Nya lewat jalan yang tidak mereka ketahui."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Lapang memberi walau tidak diberi."
+     "isi": "Ikhlas terlihat saat berbuat baik kepada orang yang tidak ramah."
     },
     {
      "judul": "Muhasabah",
-     "isi": "Apakah saya hanya baik kepada yang baik kepada saya?"
+     "isi": "• Apakah saya menahan bantuan karena pernah diabaikan?"
     },
     {
      "judul": "Amal",
-     "isi": "Bantu seseorang tanpa mengharap balasan."
+     "isi": "• Perbaiki satu hal yang rusak di lingkungan tanpa menunggu imbalan."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Satu ayat: minta jamuan, ditolak, dinding hampir roboh, ditegakkan, usul upah.",
+  "ringkasan": "Keduanya meminta dijamu penduduk suatu negeri tetapi ditolak. Khidhr tetap menegakkan dinding yang hampir roboh, dan Musa berkata upah bisa diminta untuk itu.",
   "muhasabah": [
-   "Kebaikan apa yang saya tahan karena kecewa?"
+   "Apakah kebaikan saya bergantung pada balasan?",
+   "Bagaimana saya memperlakukan tamu?"
   ],
   "amal": [
-   "Lakukan satu kebaikan tersembunyi."
+   "Berbuat baik kepada orang yang tidak membalas.",
+   "Muliakan tamu atau berbagi makanan.",
+   "Hafalkan ayat 77 dan sambungkan dengan ayat 74–76."
   ]
  }
 }

@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 71,
  "sampai": 73,
- "inti_tema": "Perahu dilubangi; Musa mengingkari, lalu mengakui kelupaannya.",
+ "inti_tema": "Perahu dilubangi, Musa mengingkari yang tampak mungkar, lalu meminta maaf atas kelupaannya.",
  "ayat": [
   {
    "no": 71,
@@ -13,7 +13,7 @@
     ],
     [
      1,
-     "sehingga"
+     "hingga"
     ],
     [
      1,
@@ -21,11 +21,11 @@
     ],
     [
      1,
-     "keduanya naik"
+     "keduanya menaiki"
     ],
     [
      1,
-     "di"
+     "dalam"
     ],
     [
      1,
@@ -33,11 +33,11 @@
     ],
     [
      1,
-     "ia melubanginya"
+     "dia melubanginya"
     ],
     [
      1,
-     "ia berkata"
+     "dia berkata"
     ],
     [
      1,
@@ -65,34 +65,105 @@
     ],
     [
      1,
-     "yang sangat besar (kesalahannya)"
+     "yang besar"
     ]
    ],
-   "cue_arab": [6, 2],
-   "cue_makna": "Perahu dilubangi",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Perahu itu dilubangi",
    "mufradat": [
     {
      "kata": [
-      15,
-      1
+      1,
+      3
      ],
-     "penjelasan": "Perkara besar yang diingkari.",
+     "penjelasan": "Fanthalaqa hatta idza berarti keduanya berjalan hingga ketika. Al-Muyassar: berjalan di tepi pantai mencari tumpangan.",
      "rujukan": [
       "muyassar",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      3
+     ],
+     "penjelasan": "Rakiba fis-safinah berarti keduanya naik perahu. Ibnu Katsir: pemiliknya mengenal Khidhr lalu mengangkut mereka tanpa upah.",
+     "rujukan": [
+      "katsir",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      1
+     ],
+     "penjelasan": "Kharaqaha berarti ia melubanginya, dengan mencabut satu papan.",
+     "rujukan": [
       "saddi",
+      "katsir",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      2
+     ],
+     "penjelasan": "Qala akharaqtaha berarti Musa berkata: apakah engkau melubanginya.",
+     "rujukan": [
+      "thabari",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      10,
+      2
+     ],
+     "penjelasan": "Litughriqa ahlaha berarti untuk menenggelamkan penumpangnya. Ibnu Katsir: lam itu menunjukkan akibat, bukan tujuan.",
+     "rujukan": [
       "katsir"
+     ]
+    },
+    {
+     "kata": [
+      12,
+      4
+     ],
+     "penjelasan": "Laqad ji'ta syai'an imra berarti sungguh engkau melakukan perkara yang besar. Mujahid: mungkar; Qatadah: mengherankan.",
+     "rujukan": [
+      "katsir",
+      "saddi",
+      "gharib",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Yang tampak merusak ternyata dapat menjadi penyelamat (lihat ayat 79).",
+   "tadabbur": "Lahirnya merusak. Penjelasannya belum datang.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Hadis Bukhari yang dibawakan Ibnu Katsir: pemilik perahu mengangkut keduanya tanpa upah, sehingga Musa makin heran."
+     "isi": "Ujian pertama terjadi di laut. Khidhr merusak perahu milik orang yang telah berbaik hati mengangkut mereka.\n\nMusa tidak tahan diam. As-Sa'di menjelaskan bahwa secara lahir perbuatan itu mungkar, karena merusak perahu dan membahayakan penumpang.\n\nMusa mengkhawatirkan penumpang lain, bukan dirinya. Pengingkarannya lahir dari kepedulian, tetapi mendahului penjelasan yang dijanjikan."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah mengetahui maslahat yang tersembunyi di balik kerusakan yang tampak."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Peduli pada orang lain itu mulia. Ia perlu disertai ketenangan untuk mencari tahu."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya sering menuduh niat buruk dari yang baru tampak?"
     },
     {
      "judul": "Amal",
-     "isi": "Jangan tergesa menyimpulkan suatu musibah sebagai keburukan semata."
+     "isi": "• Saat melihat hal yang janggal, tanyakan dengan baik sebelum menyimpulkan."
     }
    ]
   },
@@ -101,7 +172,7 @@
    "per_kata": [
     [
      1,
-     "ia berkata"
+     "dia berkata"
     ],
     [
      1,
@@ -109,7 +180,7 @@
     ],
     [
      1,
-     "sudah aku katakan"
+     "aku katakan"
     ],
     [
      1,
@@ -133,32 +204,67 @@
     ]
    ],
    "cue_arab": [
-    2,
-    2
+    1,
+    3
    ],
    "cue_makna": "Bukankah sudah kukatakan",
    "mufradat": [
     {
      "kata": [
-      3,
-      1
+      1,
+      3
      ],
-     "penjelasan": "Pengingat atas syarat yang disepakati.",
+     "penjelasan": "Qala alam aqul berarti ia berkata: bukankah sudah aku katakan.",
      "rujukan": [
       "muyassar",
-      "katsir"
+      "saddi",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      3
+     ],
+     "penjelasan": "Innaka lan tastathi'a berarti sesungguhnya engkau tidak akan sanggup.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      2
+     ],
+     "penjelasan": "Ma'iya shabra berarti bersabar bersamaku.",
+     "rujukan": [
+      "muyassar",
+      "thabari"
      ]
     }
    ],
-   "tadabbur": "Mengingatkan janji cukup dengan kalimat singkat.",
+   "tadabbur": "Teguran itu mengingatkan janji, tanpa menambah celaan.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Teguran pertama, tanpa memutus persahabatan."
+     "isi": "Khidhr mengingatkan peringatan yang sudah disampaikan di awal. As-Sa'di memaknainya: terjadilah seperti yang kukabarkan.\n\nAs-Sa'di menambahkan bahwa pelanggaran Musa kali ini karena lupa."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Manusia lemah dan pelupa, sedangkan ilmu Allah sempurna."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Menerima teguran dengan lapang menjaga persahabatan belajar."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Bagaimana saya menanggapi saat diingatkan pada janji sendiri?"
     },
     {
      "judul": "Amal",
-     "isi": "Tegur dengan singkat dan tanpa merendahkan."
+     "isi": "• Ingatkan teman dengan singkat dan tanpa merendahkan."
     }
    ]
   },
@@ -167,7 +273,7 @@
    "per_kata": [
     [
      1,
-     "ia berkata"
+     "dia berkata"
     ],
     [
      1,
@@ -179,11 +285,11 @@
     ],
     [
      1,
-     "karena apa yang"
+     "karena apa"
     ],
     [
      1,
-     "aku lupa"
+     "yang aku lupa"
     ],
     [
      1,
@@ -206,46 +312,98 @@
      "kesulitan"
     ]
    ],
-   "cue_arab": [2, 3],
-   "cue_makna": "Maafkan karena lupa",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Jangan hukum kelupaanku",
    "mufradat": [
     {
      "kata": [
-      10,
-      1
+      1,
+      3
      ],
-     "penjelasan": "Kesulitan; mintalah dipermudah.",
+     "penjelasan": "Qala la tu'akhidzni berarti Musa berkata: jangan hukum aku.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      4,
+      2
+     ],
+     "penjelasan": "Bima nasitu berarti karena kelupaanku. Hadis Ubay: yang pertama dari Musa adalah lupa. Ada pula yang memaknainya meninggalkan janji.",
+     "rujukan": [
+      "baghawi",
+      "thabari",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      2
+     ],
+     "penjelasan": "Wa la turhiqni berarti jangan membebani atau menimpakan kepadaku.",
+     "rujukan": [
+      "gharib",
+      "baghawi"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      3
+     ],
+     "penjelasan": "Min amri 'usra berarti kesulitan dalam urusanku. Al-Muyassar: perlakukan aku dengan mudah dan lembut.",
      "rujukan": [
       "muyassar",
       "saddi",
-      "katsir"
+      "baghawi"
      ]
     }
    ],
-   "tadabbur": "Akui kesalahan, sebutkan uzurnya, lalu mohon kemudahan.",
+   "tadabbur": "Ia mengaku, menyebut uzurnya, lalu meminta kemudahan.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Hadis dalam Bukhari yang dibawakan Ibnu Katsir: pelanggaran pertama Musa adalah karena lupa."
+     "isi": "Musa meminta maaf dengan jelas. As-Sa'di menilai ia menggabungkan pengakuan dan uzur.\n\nIa meminta agar tidak dipersulit. Menurut As-Sa'di, sahabat tidak sepatutnya keras pada kekeliruan pertama, dan Khidhr pun memaafkannya.\n\nDalam hadis Al-Bukhari yang dinukil Ibnu Katsir, Nabi ﷺ bersabda bahwa pelanggaran pertama itu karena Musa lupa."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah Maha Lembut dan menyukai kemudahan."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Rendah hati saat ditegur."
+     "isi": "Meminta maaf tidak menurunkan derajat."
+    },
+    {
+     "judul": "Ibrah",
+     "isi": "• Terimalah dari orang apa yang mudah bagi mereka, jangan membebani di luar kemampuan."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya menuntut orang lain lebih keras daripada diri sendiri?"
     },
     {
      "judul": "Amal",
-     "isi": "Minta maaf tanpa berbelit hari ini bila ada salah."
+     "isi": "• Beri kesempatan kedua kepada seseorang."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: naik perahu, dilubangi, diingkari, diingatkan, lalu minta maaf.",
+  "ringkasan": "Keduanya menaiki perahu dan Khidhr melubanginya. Musa menegur karena khawatir penumpang tenggelam. Khidhr mengingatkan syaratnya, dan Musa memohon agar tidak dihukum karena lupa.",
   "muhasabah": [
-   "Apakah saya mudah memaafkan orang yang lupa?"
+   "Bagaimana cara saya meminta maaf?",
+   "Apakah saya memberi uzur kepada orang yang lupa?"
   ],
   "amal": [
-   "Permudah satu urusan orang lain."
+   "Minta maaf dengan mengakui kesalahan tanpa membela diri.",
+   "Maafkan satu kekhilafan orang lain.",
+   "Hafalkan ayat 71–73 dan sambungkan dengan ayat 69–70."
   ]
  }
 }

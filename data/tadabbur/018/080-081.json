@@ -2,7 +2,7 @@
  "surah": 18,
  "dari": 80,
  "sampai": 81,
- "inti_tema": "Hikmah kedua: menjaga iman kedua orang tua, dan Allah menggantinya dengan yang lebih baik.",
+ "inti_tema": "Anak itu diambil demi menjaga iman kedua orang tuanya, dan diharapkan diganti yang lebih baik.",
  "ayat": [
   {
    "no": 80,
@@ -45,38 +45,95 @@
     ],
     [
      1,
-     "dan kekufuran"
+     "dan kekafiran"
     ]
    ],
-   "cue_arab": [6, 3],
-   "cue_makna": "Iman orang tua terjaga",
+   "cue_arab": [
+    1,
+    2
+   ],
+   "cue_makna": "Adapun anak itu",
    "mufradat": [
     {
      "kata": [
-      8,
-      1
+      1,
+      2
      ],
-     "penjelasan": "Mendorong keduanya karena cinta atau butuh kepada anaknya.",
+     "penjelasan": "Wa ammal-ghulam berarti adapun anak itu.",
+     "rujukan": [
+      "muyassar",
+      "saddi"
+     ]
+    },
+    {
+     "kata": [
+      3,
+      3
+     ],
+     "penjelasan": "Fa kana abawahu mu'minain berarti kedua orang tuanya beriman.",
      "rujukan": [
       "muyassar",
       "saddi",
-      "katsir"
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      6,
+      1
+     ],
+     "penjelasan": "Fa khasyina berarti maka kami khawatir. Sebagian ahli bahasa memaknainya: kami tidak menyukai.",
+     "rujukan": [
+      "thabari",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      7,
+      2
+     ],
+     "penjelasan": "An yurhiqahuma berarti bahwa ia akan membawa atau menimpakan atas keduanya.",
+     "rujukan": [
+      "saddi",
+      "katsir",
+      "thabari"
+     ]
+    },
+    {
+     "kata": [
+      9,
+      2
+     ],
+     "penjelasan": "Thughyanan wa kufra berarti kedurhakaan dan kekafiran. Ibnu Katsir: cinta membuat keduanya mengikutinya.",
+     "rujukan": [
+      "katsir",
+      "saddi",
+      "muyassar"
      ]
     }
    ],
-   "tadabbur": "Agama lebih berharga daripada apa yang paling dicintai.",
+   "tadabbur": "Yang disayangi bisa menjadi jalan tergelincir, dan Allah tahu itu sebelum terjadi.",
    "mendalam": [
     {
      "judul": "Pesan Utama",
-     "isi": "Muyassar: dalam ilmu Allah anak itu kafir. Pengetahuan ini khusus dari Allah, sehingga tidak boleh dijadikan alasan bertindak oleh siapa pun."
+     "isi": "Anak itu dalam ilmu Allah adalah kafir. Ibnu Katsir menukil hadis Ubay bahwa ia sejak ditetapkan sebagai kafir.\n\nBila dewasa, kecintaan atau kebutuhan orang tua kepadanya dapat membawa mereka mengikutinya. Iman keduanya dijaga.\n\nIbnu Katsir menukil Qatadah: orang tuanya gembira saat ia lahir dan sedih saat ia mati, padahal bila ia hidup keduanya binasa. Maka hendaklah orang ridha pada ketetapan Allah.\n\nIni perintah khusus kepada Khidhr. Tidak ada orang yang boleh berbuat demikian berdasarkan dugaan tentang masa depan."
+    },
+    {
+     "judul": "Ma'rifatullah",
+     "isi": "Allah mengetahui apa yang akan terjadi dan menjaga iman hamba-Nya."
     },
     {
      "judul": "Dimensi Hati",
-     "isi": "Cinta kepada anak tidak boleh mengalahkan cinta kepada Allah."
+     "isi": "Ridha tumbuh dari yakin bahwa ketetapan Allah bagi mukmin mengandung kebaikan."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Adakah yang saya cintai sampai mengendurkan ketaatan?"
     },
     {
      "judul": "Amal",
-     "isi": "Doakan keteguhan iman keluarga."
+     "isi": "• Dahulukan perintah Allah pada satu urusan yang menyangkut orang tercinta."
     }
    ]
   },
@@ -85,7 +142,7 @@
    "per_kata": [
     [
      1,
-     "maka kami menghendaki"
+     "maka kami ingin"
     ],
     [
      1,
@@ -93,11 +150,11 @@
     ],
     [
      1,
-     "menggantikan bagi keduanya"
+     "mengganti bagi keduanya"
     ],
     [
      1,
-     "Rabb keduanya"
+     "Tuhan keduanya"
     ],
     [
      1,
@@ -105,11 +162,11 @@
     ],
     [
      1,
-     "darinya"
+     "daripadanya"
     ],
     [
      1,
-     "kesuciannya"
+     "dalam kesucian"
     ],
     [
      1,
@@ -117,57 +174,98 @@
     ],
     [
      1,
-     "kasih sayangnya"
+     "kasih sayang"
     ]
    ],
-   "cue_arab": [5, 3],
-   "cue_makna": "Pengganti yang lebih baik",
+   "cue_arab": [
+    1,
+    3
+   ],
+   "cue_makna": "Diganti yang lebih baik",
    "mufradat": [
     {
      "kata": [
-      7,
-      1
+      1,
+      3
      ],
-     "penjelasan": "Kesucian dan kesalehan.",
+     "penjelasan": "Fa aradna an yubdilahuma berarti kami ingin agar diberikan pengganti kepada keduanya.",
      "rujukan": [
       "muyassar",
       "saddi",
-      "katsir"
+      "baghawi"
      ]
     },
     {
      "kata": [
-      9,
+      4,
       1
      ],
-     "penjelasan": "Kasih sayang dan bakti kepada orang tua.",
+     "penjelasan": "Rabbuhuma berarti Tuhan keduanya.",
      "rujukan": [
-      "muyassar",
       "saddi",
-      "katsir"
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      5,
+      3
+     ],
+     "penjelasan": "Khairan minhu zakah berarti yang lebih baik daripadanya dalam kesalehan dan takwa.",
+     "rujukan": [
+      "baghawi",
+      "saddi",
+      "muyassar"
+     ]
+    },
+    {
+     "kata": [
+      8,
+      2
+     ],
+     "penjelasan": "Wa aqraba ruhma berarti lebih dekat kasih sayangnya dan lebih berbakti.",
+     "rujukan": [
+      "gharib",
+      "baghawi",
+      "saddi"
      ]
     }
    ],
-   "tadabbur": "Yang Allah ambil dapat diganti dengan yang lebih baik.",
+   "tadabbur": "Yang diambil Allah dari orang beriman diharapkan diganti dengan yang lebih baik.",
    "mendalam": [
     {
+     "judul": "Pesan Utama",
+     "isi": "Kehilangan itu disertai harapan pengganti yang lebih saleh dan lebih menyayangi orang tuanya.\n\nAs-Sa'di menjelaskan bahwa anak yang terbunuh, bila dewasa, akan sangat durhaka dengan menyeret keduanya kepada kekafiran."
+    },
+    {
      "judul": "Ma'rifatullah",
-     "isi": "Ibnu Katsir menukil Qatadah: ketetapan Allah bagi mukmin yang tidak disukai lebih baik baginya daripada yang disukai."
+     "isi": "Allah Maha Pemurah dalam mengganti."
+    },
+    {
+     "judul": "Dimensi Hati",
+     "isi": "Harapan pada ganti dari Allah meringankan duka."
+    },
+    {
+     "judul": "Muhasabah",
+     "isi": "• Apakah saya mengukur anak atau orang terdekat dari kesalehannya?"
     },
     {
      "judul": "Amal",
-     "isi": "Terima satu ketetapan yang berat dengan doa."
+     "isi": "• Berdoa memohon keturunan dan keluarga yang saleh serta penyayang."
     }
    ]
   }
  ],
  "penutup": {
-  "ringkasan": "Alurnya: anak dengan orang tua beriman, lalu pengganti yang lebih suci dan penyayang.",
+  "ringkasan": "Kedua orang tua anak itu beriman, dan dikhawatirkan ia akan menyeret mereka kepada kedurhakaan dan kekafiran. Diinginkan agar Allah menggantinya dengan yang lebih suci dan lebih sayang.",
   "muhasabah": [
-   "Apa yang belum saya relakan?"
+   "Apakah cinta kepada seseorang pernah mengalahkan ketaatan?",
+   "Bagaimana saya menerima takdir yang pahit?"
   ],
   "amal": [
-   "Ucapkan inna lillahi wa inna ilaihi raji'un saat kehilangan."
+   "Doakan iman keluarga.",
+   "Terima satu ketetapan yang berat dengan sabar.",
+   "Hafalkan ayat 80–81 dan sambungkan dengan ayat 78–79."
   ]
  }
 }
