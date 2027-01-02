@@ -27,7 +27,7 @@ Satu berkas per unit hafalan (sub-tema atau pecahan): `data/tadabbur/NNN/aaa-bbb
 - **mufradat**: semua isim, fi'il, dan huruf yang memengaruhi makna. Jelaskan makna bahasa lalu kaitkan dengan tafsir.
 - **mufradat** tiap lafaz: 2–3 kalimat (akar kata dan makna asal, makna dalam ayat ini, faedahnya). Akar kata yang tidak didukung teks yang dibaca dilewati.
 - **tadabbur**: 2–4 kalimat inti.
-- **mendalam** (syarat kedalaman): tiap ayat wajib memuat Pesan Utama dan Amal. Ma'rifatullah, Dimensi Hati, dan Muhasabah dimuat bila relevan dan didukung tafsir. Pesan Utama 3–5 paragraf (tiap paragraf 2–4 kalimat, dipisah \n\n); poin lain satu paragraf, atau 3–5 butir (tiap butir satu baris diawali "• ", dipisah \n). Cakupan tiap dimensi mengikuti "Pedoman Konten" di P2.
+- **mendalam** (syarat kedalaman): tiap ayat wajib memuat Pesan Utama dan Amal. Ma'rifatullah, Dimensi Hati, dan Muhasabah dimuat bila relevan dan didukung tafsir. Pesan Utama 3–5 paragraf (tiap paragraf 2–4 kalimat, dipisah \n\n; cukup 1–2 paragraf bila bahan tafsirnya sedikit); poin lain satu paragraf, atau 3–5 butir (tiap butir satu baris diawali "• ", dipisah \n). Cakupan tiap dimensi mengikuti "Pedoman Konten" di P2.
   - Pesan Utama menyebut apa yang dijelaskan tafsir dan nama kitabnya.
   - Muhasabah berupa pertanyaan kepada diri; Amal konkret dan bisa dilakukan hari itu.
   - Tambahkan "Kaitan Ayat" untuk hubungan dengan ayat sebelum atau sesudahnya.

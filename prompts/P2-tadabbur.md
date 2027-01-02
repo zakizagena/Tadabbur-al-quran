@@ -53,7 +53,7 @@ Sebelum menulis tiap ayat, daftar semua faedah, penjelasan lafaz, dan perbedaan 
 - Arti per kata, terjemahan Kemenag, dan mufradat harus selaras.
 
 ### Tadabbur Mendalam
-- Wajib: Pesan Utama (3–5 paragraf: konteks, makna, kaitan ayat, perbedaan pendapat) serta Amal.
+- Wajib: Pesan Utama (3–5 paragraf: konteks, makna, kaitan ayat, perbedaan pendapat) serta Amal. Bila bahan tafsir untuk suatu ayat sedikit, Pesan Utama cukup 1–2 paragraf; jangan dipanjangkan.
 - Poin lain: satu paragraf, atau 3–5 butir (tiap butir satu baris diawali "• ", dipisah \n).
 - Bila relevan dan didukung tafsir:
   - Ma'rifatullah dan Aqidah: Nama dan Sifat Allah, keadilan-Nya, tauhid, iman, hari akhir.

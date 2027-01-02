@@ -153,11 +153,9 @@ Tujuan kedua adalah kabar gembira bagi orang beriman yang beramal saleh. Ibnu Ka
 Balasan bagi orang beriman tidak memiliki ujung. Amal yang dikerjakan dalam umur yang pendek dibalas dengan nikmat yang tidak terputus. Karena itu ia pantas diperjuangkan melebihi kesenangan yang sebentar.
 
 **🔎 Tadabbur Mendalam**
-➡️ **Pesan Utama:** Ayat ini menyempurnakan kabar gembira pada ayat 2: balasan itu bukan hanya baik, tetapi juga kekal. Al-Muyassar menjelaskan bahwa mereka tinggal dalam kenikmatan itu dan tidak meninggalkannya. Ibnu Ishaq, sebagaimana dinukil Ath-Thabari, menyebutnya negeri keabadian yang penghuninya tidak mati.
+➡️ **Pesan Utama:** Ayat ini menyempurnakan kabar gembira pada ayat 2: balasan itu bukan hanya baik, tetapi juga kekal. Al-Muyassar menjelaskan bahwa mereka tinggal dalam kenikmatan itu dan tidak meninggalkannya, dan Ibnu Ishaq, sebagaimana dinukil Ath-Thabari, menyebutnya negeri keabadian yang penghuninya tidak mati.
 
-As-Sa'di menjelaskan kekekalan itu dari dua sisi: nikmatnya tidak hilang dari mereka dan mereka pun tidak berpisah darinya. Bahkan nikmat itu bertambah pada setiap waktu.
-
-As-Sa'di juga menarik faedah dari penyebutan kabar gembira. Kabar gembira mengharuskan adanya penjelasan amal yang mengantarkan kepadanya. Karena itu Al-Qur'an memuat setiap amal saleh yang membuat jiwa layak bergembira.
+As-Sa'di menambahkan bahwa nikmat itu tidak hilang dari mereka, bahkan bertambah pada setiap waktu. Kabar gembira ini juga menuntut adanya amal yang mengantarkan kepadanya, dan Al-Qur'an memuat semua amal saleh itu.
 
 ➡️ **Ma'rifatullah:** Allah Maha Pemurah: balasan-Nya jauh melampaui panjang amal hamba. Janji ini disampaikan dalam Kitab yang lurus, sehingga tidak ada keraguan padanya. Yakin kepada janji-Nya menguatkan hamba untuk bertahan di atas ketaatan.
 
